@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-19",
+  "phase": "audit",
+  "screen": "install-flow",
+  "state": "offline",
+  "overlay": null,
+  "url": "/install-flow?state=offline",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:36ccf66fe9a3bbccbe056ef4beb9e128cf10e3b49a50e5555cd4705a1e8836fc",
+  "measuredAt": "2026-11-11T04:26:54.462Z",
+  "screenshot": "design/04-build/evidence/rv-19--install-flow--offline--audit.png",
+  "elements": [
+    {
+      "selector": ".b-row.is-next .b-row-btn",
+      "index": 0,
+      "tag": "button.b-row-btn.press",
+      "text": "천장 다음 차례",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 499,
+        "width": 350,
+        "height": 68
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 533
+          },
+          "rgb": "rgb(226, 226, 226)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 533
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.3
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-08",
+  "phase": "audit",
+  "screen": "issue-report",
+  "state": "as-detail",
+  "overlay": null,
+  "url": "/issue-report?state=as-detail",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:08fae99a887ee3fbb009e124bf8c442e272d734647bb8511c5b0d33a9288bfdf",
+  "measuredAt": "2026-11-11T02:03:46.702Z",
+  "screenshot": "design/04-build/evidence/rv-08--issue-report--as-detail--audit.png",
+  "elements": [
+    {
+      "selector": ".i-pay img",
+      "index": 0,
+      "tag": "img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 190,
+        "width": 32,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 206
+          },
+          "rgb": "rgb(255, 220, 201)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 206
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    }
+  ]
+}

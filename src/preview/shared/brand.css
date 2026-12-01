@@ -1,0 +1,73 @@
+/* OPK 브랜드 테마 (2026-11-10 개정) — 포인트 주황 #F57231 · 서브 그린 #51B95E · 무채색(그래파이트 #3D4143), 비율 1 : 2 : 7.
+   carrot 램프 = 주황 (500 = #F57231 강조 면·아이콘·선택 / 600 = #C9480F 버튼 배경·주황 글자, 흰 바탕 4.75:1).
+   green 램프 = 서브 그린 (500 = #51B95E 면·그래픽 / 600 = 의미 그래픽 3:1 / 700 = #2E7D38 그린 글자 5.11:1 → SEED positive 의미 토큰이 700 을 참조). */
+:root,
+:root[data-seed-color-mode="light-only"],
+:root [data-seed-color-mode="light-only"] {
+  --seed-color-palette-carrot-100: #fff1ea;
+  --seed-color-palette-carrot-200: #ffe2d3;
+  --seed-color-palette-carrot-300: #ffc8ad;
+  --seed-color-palette-carrot-400: #ffa074;
+  --seed-color-palette-carrot-500: #f57231;
+  --seed-color-palette-carrot-600: #c9480f;
+  --seed-color-palette-carrot-700: #a63a0b;
+  --seed-color-palette-carrot-800: #832e0a;
+  --seed-color-palette-carrot-900: #5e2209;
+  --seed-color-palette-carrot-1000: #3a1506;
+  --seed-color-palette-green-100: #eef8ef;
+  --seed-color-palette-green-200: #daf0dd;
+  --seed-color-palette-green-300: #b5e1ba;
+  --seed-color-palette-green-400: #86cd8f;
+  --seed-color-palette-green-500: #51b95e;
+  --seed-color-palette-green-600: #3c9c49;
+  --seed-color-palette-green-700: #2e7d38;
+  --seed-color-palette-green-800: #23632c;
+  --seed-color-palette-green-900: #184720;
+  --seed-color-palette-green-1000: #0e2b13;
+  /* 주의(warning)는 노랑 계열 + 아이콘(▲) + 문구 병행. 글자는 흰 바탕 AA 가 되도록 한 단계 진하게(yellow-700 4.1:1 → 800 6.4:1) */
+  --seed-color-fg-warning: var(--seed-color-palette-yellow-800);
+  /* 서체 — Pretendard Variable(OFL 오픈소스)을 맨 앞에. Windows 에서 Segoe UI 로 떨어지지 않게 한다 */
+  --seed-font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+}
+
+html, body, #root { margin: 0; min-height: 100%; }
+body {
+  background: var(--seed-color-bg-layer-default);
+  color: var(--seed-color-fg-neutral);
+  font-family: var(--seed-font-family);
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; }
+/* 한글은 단어 단위로 줄바꿈 — 마지막 한두 글자만 다음 줄로 넘어가지 않게 (ui-detail G) */
+body { word-break: keep-all; overflow-wrap: break-word; }
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+
+/* 누름 피드백 — scale 0.97 + 배경 톤 (motion.project: 100ms) */
+.press {
+  transition: transform var(--seed-duration-d2) var(--seed-timing-function-easing),
+              background-color var(--seed-duration-d2) var(--seed-timing-function-easing);
+  -webkit-tap-highlight-color: transparent;
+}
+.ph-l { transform: scale(1.7); transform-origin: 8% 60%; }
+.ph-r { transform: scale(1.7); transform-origin: 94% 55%; }
+.press:active { transform: scale(0.97); }
+:focus-visible { outline: 2px solid var(--seed-color-stroke-focus-ring); outline-offset: 2px; }
+
+/* 주 버튼 56px (장갑 · 한 손 — SEED large(52px) 를 x14 로 키움) */
+.cta-56 { min-height: var(--seed-dimension-x14); height: var(--seed-dimension-x14); width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
+  .press:active { transform: none; }
+}
+
+/* 첫 프레임이 늦게 오는 환경(느린 기기 · 첫 로드 · 캡처)에서는 진입 모션을 건너뛰고 끝 상태로 보여 준다 — main.tsx 가 첫 프레임이 400ms 보다 늦으면 이 클래스를 단다.
+   (정지 캡처에서도 최종 상태가 깨지지 않아야 한다 — motion.project) */
+.no-entrance *, .no-entrance *::before, .no-entrance *::after { animation: none !important; }
+.no-entrance .a-tick.is-done::after { transform: none; }
+.no-entrance .b-seg.is-cur::before { animation: none; }
+
+/* 큰 금액 — 줄바꿈 · 말줄임 금지, 폭에 맞춰 단계 축소 (FitAmount · DR-39) */
+.fit-amt { position: relative; width: 100%; }
+.fit-amt-text { margin: 0; white-space: nowrap; font-weight: var(--seed-font-weight-bold); letter-spacing: -0.035em; }
+.fit-amt-sizer { position: absolute; left: 0; top: 0; width: max-content; visibility: hidden; pointer-events: none; line-height: 1.2; }

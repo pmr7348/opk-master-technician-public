@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-flow-touch-time",
+  "phase": "audit",
+  "screen": "activity-settings",
+  "state": "notify-edit",
+  "overlay": null,
+  "url": "/activity-settings?state=notify-edit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:18:06.606Z",
+  "screenshot": "design/04-build/evidence/fq-flow-touch-time--activity-settings--notify-edit--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=notify-time-pick]",
+      "index": 0,
+      "tag": "button.k-chip.press",
+      "text": "오전 9시",
+      "disabled": false,
+      "rect": {
+        "x": 209.8,
+        "y": 466,
+        "width": 87.4,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 215.8,
+            "y": 486
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 205.8,
+            "y": 486
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

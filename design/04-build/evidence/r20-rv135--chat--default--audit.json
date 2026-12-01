@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r20-rv135",
+  "phase": "audit",
+  "screen": "chat",
+  "state": "default",
+  "overlay": null,
+  "url": "/chat?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:a8e92c3ebb307afcea75d4a89d817143cc227128700607d283232236b2d6ea77",
+  "measuredAt": "2026-11-13T04:26:01.722Z",
+  "screenshot": "design/04-build/evidence/r20-rv135--chat--default--audit.png",
+  "elements": [
+    {
+      "selector": ".b-bar",
+      "index": 0,
+      "tag": "footer.n-input.b-bar",
+      "text": "빠른 문구",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 712,
+        "width": 390,
+        "height": 132
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 778
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 778
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-107",
+  "phase": "after",
+  "screen": "job-detail",
+  "state": "measuring",
+  "overlay": null,
+  "url": "/job-detail?state=measuring",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:20:50.987Z",
+  "screenshot": "design/04-build/evidence/rv-107--job-detail--measuring--after.png",
+  "elements": [
+    {
+      "selector": ".seed-badge__root >> nth=0",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_large",
+      "text": "실측 진행 중",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 64,
+        "width": 83.3,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(166, 58, 11)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_large",
+      "backgroundColor": "rgb(255, 241, 234)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 241, 234)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 78
+          },
+          "rgb": "rgb(255, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 78
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.89,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

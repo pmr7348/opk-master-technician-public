@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 168" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img"><title>사진 가이드 — 천장 쪽 문틀 윗부분</title>
+<rect width="342" height="30" fill="#E9EAEC"/>
+<path d="M0 30h342" stroke="#D1D3D8" stroke-width="3"/>
+<ellipse cx="160" cy="152" rx="116" ry="8" fill="#E3E5E8"/>
+<rect x="120" y="48" width="84" height="102" fill="#FFFFFF"/>
+<path d="M120 150V46M204 150V46" stroke="#3D4143" stroke-width="7"/>
+<path d="M115 46h94" stroke="#53B548" stroke-width="9"/>
+<circle cx="190" cy="104" r="3.5" fill="#3D4143"/>
+<path d="M150 22l10-9 10 9" stroke="#53B548" stroke-width="5"/>
+<path d="M252 86L206 50M252 86L118 50" stroke="#53B548" stroke-width="3" stroke-dasharray="0.5 8"/>
+<g transform="rotate(-12 266 128)">
+<rect x="244" y="86" width="46" height="80" rx="11" fill="#3D4143"/>
+<rect x="249" y="94" width="36" height="64" rx="6" fill="#FFFFFF"/>
+<path d="M253 107v-6h6M279 101h6v6M253 145v6h6M279 151h6v-6" stroke="#53B548" stroke-width="2.5"/>
+<path d="M260 142v-28h14v28" stroke="#B0B3BA" stroke-width="2.5"/>
+<path d="M258 114h18" stroke="#53B548" stroke-width="3"/>
+<circle cx="267" cy="90" r="1.8" fill="#868B94"/>
+</g>
+</svg>

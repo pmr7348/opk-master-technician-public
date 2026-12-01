@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-105",
+  "phase": "after",
+  "screen": "activity-settings",
+  "state": "region-edit",
+  "overlay": "save-toast",
+  "url": "/activity-settings?state=region-edit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:20:44.074Z",
+  "screenshot": "design/04-build/evidence/rv-105--activity-settings--region-edit--save-toast--after.png",
+  "elements": [
+    {
+      "selector": ".b-bar button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "저장하기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 780,
+        "width": 350,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(201, 72, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "footer.b-bar"
+      },
+      "surface": "rgb(201, 72, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 808
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.75,
+        "surfaceOnBackdrop": 4.75,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    }
+  ]
+}

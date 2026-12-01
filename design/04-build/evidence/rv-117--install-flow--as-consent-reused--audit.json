@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-117",
+  "phase": "audit",
+  "screen": "install-flow",
+  "state": "as-consent-reused",
+  "overlay": null,
+  "url": "/install-flow?state=as-consent-reused",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:45:42.698Z",
+  "screenshot": "design/04-build/evidence/rv-117--install-flow--as-consent-reused--audit.png",
+  "elements": [
+    {
+      "selector": "button:has-text('이번엔 사진 없이')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "이번엔 사진 없이",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 264,
+        "width": 123.2,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 288
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 288
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

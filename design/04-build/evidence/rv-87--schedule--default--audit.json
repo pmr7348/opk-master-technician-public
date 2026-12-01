@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-87",
+  "phase": "audit",
+  "screen": "schedule",
+  "state": "default",
+  "overlay": null,
+  "url": "/schedule?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:02108cd2e4258623c100fee74c905ab689ed44a1065b0802f9dcd7783919eaca",
+  "measuredAt": "2026-11-12T04:15:26.057Z",
+  "screenshot": "design/04-build/evidence/rv-87--schedule--default--audit.png",
+  "elements": [
+    {
+      "selector": ".s-sec",
+      "index": 0,
+      "tag": "section.s-sec.b-in",
+      "text": "12일 목요일 오늘 일정 3건 오전 9시 실측 분당구 정자동 여닫이문 1",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 138.4,
+        "width": 390,
+        "height": 270
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t7Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 273.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 273.4
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-sec",
+      "index": 1,
+      "tag": "section.s-sec.b-in",
+      "text": "13일 금요일 오전 9시 ~ 12시 점검 요청 분당구 야탑동 여닫이문 1",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 408.4,
+        "width": 390,
+        "height": 184
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t7Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 500.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 500.4
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "script": "check-prd",
+  "gate": "G0",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-10T15:16:03+09:00"
+}

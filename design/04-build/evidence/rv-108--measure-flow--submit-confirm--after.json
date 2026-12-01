@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-108",
+  "phase": "after",
+  "screen": "measure-flow",
+  "state": "submit-confirm",
+  "overlay": null,
+  "url": "/measure-flow?state=submit-confirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:23:06.592Z",
+  "screenshot": "design/04-build/evidence/rv-108--measure-flow--submit-confirm--after.png",
+  "elements": [
+    {
+      "selector": ".s-amt-bold",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "1,285,000원",
+      "disabled": false,
+      "rect": {
+        "x": 261.8,
+        "y": 540,
+        "width": 108.2,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 267.8,
+            "y": 552
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 257.8,
+            "y": 552
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    }
+  ]
+}

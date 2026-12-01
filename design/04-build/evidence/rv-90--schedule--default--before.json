@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "rv-90",
+  "phase": "before",
+  "screen": "schedule",
+  "state": "default",
+  "overlay": null,
+  "url": "/schedule?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:9767ffa96ccf203c94263bd4cbf18161edcc7d8577920a410bc7c46b4f0805c9",
+  "measuredAt": "2026-11-12T05:55:45.476Z",
+  "screenshot": "design/04-build/evidence/rv-90--schedule--default--before.png",
+  "elements": [
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 0,
+      "tag": "button.s-row.press",
+      "text": "오전 9시 실측 분당구 정자동 여닫이문 1짝 다음 일정",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 190.4,
+        "width": 366,
+        "height": 86
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 233.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 233.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 1,
+      "tag": "button.s-row.press",
+      "text": "오전 11시 점검 요청 분당구 이매동 여닫이문 1짝",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 276.4,
+        "width": 366,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 308.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 308.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 2,
+      "tag": "button.s-row.press",
+      "text": "오후 2시 시공 분당구 서현동 미닫이문 1짝",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 340.4,
+        "width": 366,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 372.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 372.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 3,
+      "tag": "button.s-row.press",
+      "text": "오전 9시 ~ 12시 점검 요청 분당구 야탑동 여닫이문 1짝",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 460.4,
+        "width": 366,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 492.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 492.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 4,
+      "tag": "button.s-row.press",
+      "text": "오후 1시 ~ 4시 실측 분당구 정자동 여닫이문 1짝",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 524.4,
+        "width": 366,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 556.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 556.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

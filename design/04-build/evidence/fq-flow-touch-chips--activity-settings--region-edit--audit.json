@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "fq-flow-touch-chips",
+  "phase": "audit",
+  "screen": "activity-settings",
+  "state": "region-edit",
+  "overlay": null,
+  "url": "/activity-settings?state=region-edit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:18:03.905Z",
+  "screenshot": "design/04-build/evidence/fq-flow-touch-chips--activity-settings--region-edit--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=region-district-pick]",
+      "index": 0,
+      "tag": "button.k-chip.press",
+      "text": "중원구",
+      "disabled": false,
+      "rect": {
+        "x": 183,
+        "y": 372,
+        "width": 73.5,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 189,
+            "y": 392
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 179,
+            "y": 392
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=selected-region]",
+      "index": 0,
+      "tag": "button.a-tag.press",
+      "text": "성남시 분당구",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 186,
+        "width": 140.7,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.a-tag.press",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 206
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 206
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    },
+    {
+      "selector": "[data-testid=selected-region]",
+      "index": 1,
+      "tag": "button.a-tag.press",
+      "text": "성남시 수정구",
+      "disabled": false,
+      "rect": {
+        "x": 168.7,
+        "y": 186,
+        "width": 140.7,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.a-tag.press",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 174.7,
+            "y": 206
+          },
+          "rgb": "rgb(42, 48, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 164.7,
+            "y": 206
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 13.31,
+        "pixelSurfaceOnBackdrop": 13.31
+      }
+    }
+  ]
+}

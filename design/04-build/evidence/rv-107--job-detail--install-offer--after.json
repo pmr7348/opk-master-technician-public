@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-107",
+  "phase": "after",
+  "screen": "job-detail",
+  "state": "install-offer",
+  "overlay": null,
+  "url": "/job-detail?state=install-offer",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:22:43.263Z",
+  "screenshot": "design/04-build/evidence/rv-107--job-detail--install-offer--after.png",
+  "elements": [
+    {
+      "selector": ".k-badge",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_large",
+      "text": "시공 제안",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 64,
+        "width": 67.8,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_large",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 78
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 78
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

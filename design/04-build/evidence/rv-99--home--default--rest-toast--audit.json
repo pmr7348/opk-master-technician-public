@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-99",
+  "phase": "audit",
+  "screen": "home",
+  "state": "default",
+  "overlay": "rest-toast",
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:8f98baa77f5fa5a7bc4f6295cabc8e743293b01e2411ed509118f2b7be4ff966",
+  "measuredAt": "2026-11-12T07:20:56.810Z",
+  "screenshot": "design/04-build/evidence/rv-99--home--default--rest-toast--audit.png",
+  "elements": [
+    {
+      "selector": ".b-toast",
+      "index": 0,
+      "tag": "div.b-toast.is-low",
+      "text": "오늘은 쉬어요. 새 주문 알림은 멈춰요",
+      "disabled": false,
+      "rect": {
+        "x": 46.5,
+        "y": 723,
+        "width": 297,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 52.5,
+            "y": 747
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 42.5,
+            "y": 747
+          },
+          "rgb": "rgb(205, 234, 211)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    },
+    {
+      "selector": ".s-tabbar",
+      "index": 0,
+      "tag": "nav.s-tabbar",
+      "text": "홈 일정 작업 정산 마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 787,
+        "width": 390,
+        "height": 57
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 815.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 815.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "rv-90",
+  "phase": "before",
+  "screen": "job-list",
+  "state": "tab-done",
+  "overlay": null,
+  "url": "/job-list?state=tab-done",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:9767ffa96ccf203c94263bd4cbf18161edcc7d8577920a410bc7c46b4f0805c9",
+  "measuredAt": "2026-11-12T05:55:39.865Z",
+  "screenshot": "design/04-build/evidence/rv-90--job-list--tab-done--before.png",
+  "elements": [
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 0,
+      "tag": "button.s-row.press",
+      "text": "시공 · 정자동 11월 8일 여닫이문 1짝 83,500원 받을 돈",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 134,
+        "width": 366,
+        "height": 72
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 170
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 170
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 1,
+      "tag": "button.s-row.press",
+      "text": "실측 · 구미동 11월 6일 여닫이문 1짝 고객이 기한 안에 결제하지 않",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 206,
+        "width": 366,
+        "height": 110
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 261
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 261
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 2,
+      "tag": "button.s-row.press",
+      "text": "시공 · 이매동 11월 3일 미닫이문 2짝 126,000원 받았어요",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 316,
+        "width": 366,
+        "height": 72
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 352
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 352
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 3,
+      "tag": "button.s-row.press",
+      "text": "시공 · 서현동 11월 2일 여닫이문 1짝 98,000원 받았어요",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 388,
+        "width": 366,
+        "height": 72
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 424
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 424
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

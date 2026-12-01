@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 168" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img"><title>비어 있어요</title>
+<rect width="280" height="168" rx="20" fill="#EEF8EC"/>
+<ellipse cx="140" cy="146" rx="84" ry="8" fill="#DDF0D9"/>
+<rect x="94" y="28" width="92" height="114" rx="10" fill="#FFFFFF" stroke="#3D4143" stroke-width="6"/>
+<rect x="118" y="20" width="44" height="18" rx="6" fill="#53B548" stroke="#3D4143" stroke-width="5"/>
+<path d="M112 70h56M112 92h56M112 114h34" stroke="#B8DFB1" stroke-width="6"/>
+<path d="M196 52l6-12M206 64l12-6M204 78l14 2" stroke="#2B8024" stroke-width="5"/>
+</svg>

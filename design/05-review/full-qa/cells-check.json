@@ -1,0 +1,19 @@
+{
+ "total": 313,
+ "bad": [],
+ "counts": {
+  "empty": 0,
+  "keys": 0,
+  "missing": 0,
+  "shifts": 0,
+  "badDates": 0,
+  "blank": 0,
+  "future": 0,
+  "jobBad": 0,
+  "stepFuture": 0,
+  "doorBad": 0,
+  "moneyBad": 0,
+  "rowBad": 0,
+  "other": 0
+ }
+}

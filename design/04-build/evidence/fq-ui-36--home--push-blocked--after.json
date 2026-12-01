@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-36",
+  "phase": "after",
+  "screen": "home",
+  "state": "push-blocked",
+  "overlay": null,
+  "url": "/home?state=push-blocked",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:4266c6cdf32f671e8dc197a3ad072951c4e69c7017cfe00c7597a1e61281b18a",
+  "measuredAt": "2026-11-11T13:12:47.150Z",
+  "screenshot": "design/04-build/evidence/fq-ui-36--home--push-blocked--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=open-push-settings]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandOutline",
+      "text": "알림 설정 열기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 168,
+        "width": 350,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "color": "rgb(201, 72, 15)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 192
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 192
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.75,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

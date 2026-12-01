@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "r19-cam",
+  "phase": "audit",
+  "screen": "opk-camera",
+  "state": "default",
+  "overlay": null,
+  "url": "/opk-camera?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:ff9a2faeaa8224550e725c77510d7ebb4b69d955347f42a141422ceee4e2dee1",
+  "measuredAt": "2026-11-13T03:34:31.929Z",
+  "screenshot": "design/04-build/evidence/r19-cam--opk-camera--default--audit.png",
+  "elements": [
+    {
+      "selector": ".c-view",
+      "index": 0,
+      "tag": "main.c-view",
+      "text": "얼굴과 서류를 자동으로 가려요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 64,
+        "width": 350,
+        "height": 624
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(42, 48, 56)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(26, 28, 32)",
+        "from": "div.b-screen.c-cam"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 376
+          },
+          "rgb": "rgb(158, 145, 133)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 376
+          },
+          "rgb": "rgb(26, 28, 32)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1.28,
+        "pixelSurfaceOnBackdrop": 5.56
+      }
+    },
+    {
+      "selector": ".c-corner",
+      "index": 0,
+      "tag": "span.c-corner.is-tl",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 44,
+        "y": 112,
+        "width": 32,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.c-corner.is-tl",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "main.c-view"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 50,
+            "y": 128
+          },
+          "rgb": "rgb(196, 191, 185)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 40,
+            "y": 128
+          },
+          "rgb": "rgb(198, 193, 187)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.02
+      }
+    },
+    {
+      "selector": ".c-corner",
+      "index": 1,
+      "tag": "span.c-corner.is-tr",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 314,
+        "y": 112,
+        "width": 32,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.c-corner.is-tr",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "main.c-view"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 320,
+            "y": 128
+          },
+          "rgb": "rgb(197, 192, 188)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 310,
+            "y": 128
+          },
+          "rgb": "rgb(197, 192, 188)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".c-corner",
+      "index": 2,
+      "tag": "span.c-corner.is-bl",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 44,
+        "y": 632,
+        "width": 32,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.c-corner.is-bl",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "main.c-view"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 50,
+            "y": 648
+          },
+          "rgb": "rgb(152, 129, 113)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 40,
+            "y": 648
+          },
+          "rgb": "rgb(148, 123, 101)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.08
+      }
+    },
+    {
+      "selector": ".c-corner",
+      "index": 3,
+      "tag": "span.c-corner.is-br",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 314,
+        "y": 632,
+        "width": 32,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.c-corner.is-br",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(42, 48, 56)",
+        "from": "main.c-view"
+      },
+      "surface": "rgb(42, 48, 56)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 320,
+            "y": 648
+          },
+          "rgb": "rgb(159, 133, 108)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 310,
+            "y": 648
+          },
+          "rgb": "rgb(156, 130, 105)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.31,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.04
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+/* 화면 디자인 단계 — 상태 부품(k-*) + 1차 묶음 수정 + 2차 묶음(알림 · 교육 · 접수 · 마이 · 활동 설정). 모든 값은 SEED 토큰. 주황 #F57231 = 점 · 링 · 그래픽 / 글자는 carrot-600 이상 */
+
+/* ── 1차 묶음 수정 ───────────────────────────────── */
+/* DR-48 행 끝 꺾쇠 — 값 · 칩은 꺾쇠 왼쪽 */
+.s-chev { margin-left: calc(var(--seed-dimension-x1) * -1); }
+.s-row-end + .s-chev { margin-left: 0; }
+.s-row .s-row-end { margin-left: var(--seed-dimension-x1); }
+.s-row-text { flex: 1 1 0; }
+/* DR-47 정산 배지 — 흰 테두리 원 3종 */
+.s-tile-badge { border-radius: var(--seed-radius-full); box-shadow: 0 0 0 var(--seed-dimension-x0_5) var(--seed-color-bg-layer-default); background: var(--seed-color-bg-layer-default); }
+.s-badge-now { display: block; color: var(--seed-color-palette-gray-700); }
+.s-badge-now svg { display: block; width: 100%; height: 100%; }
+/* DR-17 영수증 면 — 흰 바탕과 구분되는 한 단계 진한 연회색 + 톱니도 같은 색 */
+
+/* 줄바꿈 — 말 묶음 단위로 (ui-detail G) */
+.s-holdnote, .s-hold-desc, .k-wrap { word-break: keep-all; text-wrap: balance; }
+.s-holdnote span { display: block; }
+/* 거름 버튼 글자 포함 (40대) */
+.s-muted-val { color: var(--seed-color-fg-neutral-muted) !important; font-weight: var(--seed-font-weight-medium) !important; }
+.s-nextpay { position: relative; }
+.s-rc-box { position: relative; }
+
+/* ── 상태 부품 ─────────────────────────────────── */
+.k-skel { display: grid; gap: var(--seed-dimension-x4); align-content: start; }
+.k-skel-note { margin: 0; }
+.k-skel-row { display: flex; align-items: center; gap: var(--seed-dimension-x3); min-height: var(--seed-dimension-x16); }
+.k-skel-text { display: grid; gap: var(--seed-dimension-x2); }
+
+/* 승인 전 */
+.k-pend { display: grid; justify-items: center; text-align: center; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x8) var(--seed-dimension-x5) var(--seed-dimension-x6); word-break: keep-all; }
+.k-pend .s-empty-cta { margin-top: var(--seed-dimension-x4); }
+.k-pend-card { box-sizing: border-box; width: 100%; margin-top: var(--seed-dimension-x4); padding: var(--seed-dimension-x4) var(--seed-dimension-x4) var(--seed-dimension-x2); border-radius: var(--seed-radius-r5); background: var(--seed-color-bg-layer-basement); text-align: left; }
+.k-pend-head { margin-bottom: var(--seed-dimension-x1); }
+.k-steps { list-style: none; margin: 0; padding: 0; display: grid; }
+.k-steps li { display: flex; align-items: center; gap: var(--seed-dimension-x3); min-height: var(--seed-dimension-x14); }
+.k-step-dot { flex: none; display: grid; place-items: center; width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); border-radius: var(--seed-radius-full); box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) var(--seed-color-palette-gray-700); color: var(--seed-color-palette-static-white); }
+.k-steps .is-done .k-step-dot { background: var(--seed-color-palette-green-600); box-shadow: none; }
+.k-steps .is-cur .k-step-dot { box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) var(--seed-color-palette-carrot-500); }
+.k-step-dot svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); stroke-width: 3; }
+.k-step-state { margin-left: auto; white-space: nowrap; }
+
+/* 팝오버 · 확인 창 */
+
+/* 값 행 · 입력 칸 · 칩 */
+.k-set .s-row-title { white-space: normal !important; }
+.k-set .s-row-text { gap: var(--seed-dimension-x0_5); }
+.k-chips { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); }
+.k-chips-scroll { flex: none; display: flex; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x1) var(--seed-dimension-x5) var(--seed-dimension-x3); overflow-x: auto; scrollbar-width: none; }
+.k-chips-scroll::-webkit-scrollbar { display: none; }
+
+/* ── 알림함 ─────────────────────────────────── */
+.n-grp { padding: var(--seed-dimension-x3) var(--seed-dimension-x5) var(--seed-dimension-x1); }
+.n-row { align-items: flex-start; }
+.n-row .s-row-text { gap: var(--seed-dimension-x1); }
+.n-row .s-row-text > * { white-space: normal !important; overflow: visible; text-overflow: clip; }
+.n-top { display: flex; align-items: baseline; gap: var(--seed-dimension-x2); }
+.n-time { margin-left: auto; flex: none; white-space: nowrap; padding-left: var(--seed-dimension-x2); }
+.n-dot { flex: none; width: var(--seed-dimension-x2_5); height: var(--seed-dimension-x2_5); border-radius: var(--seed-radius-full); background: var(--seed-color-palette-carrot-500); align-self: center; }
+.n-row.is-read .s-tile { opacity: .55; }
+.n-body { text-wrap: pretty; word-break: keep-all; }
+.n-kind { color: var(--seed-color-fg-neutral-muted); }
+.n-mark { min-height: var(--seed-dimension-x12); }
+
+/* ── 교육 · 자격 ─────────────────────────────── */
+.t-scope { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x4) var(--seed-dimension-x5) var(--seed-dimension-x5); }
+.t-scope-i { display: grid; justify-items: start; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x4); border-radius: var(--seed-radius-r5); background: var(--seed-color-bg-layer-basement); }
+.t-scope-i.is-on { background: var(--seed-color-bg-positive-weak); }
+.t-scope-ico { display: grid; place-items: center; width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); border-radius: var(--seed-radius-full); background: var(--seed-color-palette-gray-300); color: var(--seed-color-palette-static-white); }
+.t-scope-i.is-on .t-scope-ico { background: var(--seed-color-palette-green-600); }
+.t-scope-ico svg { width: var(--seed-dimension-x4_5); height: var(--seed-dimension-x4_5); stroke-width: 3; }
+.t-scope-i.is-on .t-scope-ico svg { stroke: var(--seed-color-palette-static-white); }
+.t-scope-sub { margin: 0; }
+.t-done-hero { display: grid; justify-items: center; text-align: center; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x8) var(--seed-dimension-x5) var(--seed-dimension-x4); word-break: keep-all; }
+.t-done-hero img { width: calc(var(--seed-dimension-x16) * 2.5); height: calc(var(--seed-dimension-x16) * 2.5); object-fit: contain; animation: b-done-pop 640ms cubic-bezier(0.34, 1.56, 0.64, 1) 120ms both; }
+.t-done-hero p { margin: 0; }
+
+/* ── 접수(issue-report) ───────────────────────── */
+.i-hero { display: grid; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x3) var(--seed-dimension-x5) var(--seed-dimension-x4); word-break: keep-all; }
+.i-hero p { margin: 0; }
+.i-pay { display: flex; align-items: center; gap: var(--seed-dimension-x3); margin: 0 var(--seed-dimension-x5) var(--seed-dimension-x4); padding: var(--seed-dimension-x4); border-radius: var(--seed-radius-r5); background: var(--seed-color-bg-layer-basement); word-break: keep-all; }
+.i-pay img { width: var(--seed-dimension-x10); height: var(--seed-dimension-x10); }
+.i-tl { list-style: none; margin: 0; padding: 0; display: grid; }
+.i-tl li { position: relative; display: grid; grid-template-columns: var(--seed-dimension-x6) 1fr; column-gap: var(--seed-dimension-x3); padding-bottom: var(--seed-dimension-x5); }
+.i-tl li::before { content: ""; position: absolute; left: calc(var(--seed-dimension-x3) - 1px); top: var(--seed-dimension-x6); bottom: 0; width: var(--seed-dimension-x0_5); background: var(--seed-color-stroke-neutral-muted); }
+.i-tl li:last-child { padding-bottom: 0; }
+.i-tl li:last-child::before { display: none; }
+.i-tl .k-step-dot { align-self: start; }
+.i-tl .is-done .k-step-dot { background: var(--seed-color-palette-green-600); }
+.i-tl .is-done::before { background: var(--seed-color-palette-green-400); }
+.i-tl-text { display: grid; gap: var(--seed-dimension-x0_5); }
+.i-text { display: grid; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x2) var(--seed-dimension-x5) var(--seed-dimension-x4); }
+.i-area { min-height: calc(var(--seed-dimension-x16) * 2.5); align-items: flex-start; padding: var(--seed-dimension-x4); }
+.i-wait { display: grid; justify-items: center; text-align: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x16) var(--seed-dimension-x5); }
+.i-wait p { margin: 0; }
+.i-spin { width: var(--seed-dimension-x12); height: var(--seed-dimension-x12); border-radius: var(--seed-radius-full); border: var(--seed-dimension-x1) solid var(--seed-color-bg-neutral-weak); border-top-color: var(--seed-color-palette-carrot-500); animation: i-rot 900ms linear infinite; }
+@keyframes i-rot { to { transform: rotate(360deg); } }
+.i-photos { display: flex; gap: var(--seed-dimension-x2); padding: 0 var(--seed-dimension-x5); }
+.i-photo-add { width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x4)); height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x4)); display: grid; place-items: center; gap: var(--seed-dimension-x1); align-content: center; border: 0; border-radius: var(--seed-radius-r4); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral-muted); font: inherit; }
+
+/* ── 마이 ─────────────────────────────────── */
+.m-prof { display: flex; align-items: center; gap: var(--seed-dimension-x4); padding: var(--seed-dimension-x3) var(--seed-dimension-x5) var(--seed-dimension-x4); }
+.m-ava { flex: none; width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2)); height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2)); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); display: grid; place-items: center; overflow: hidden; }
+.m-ava img { width: 100%; height: 100%; }
+.m-prof-text { display: grid; gap: var(--seed-dimension-x1); justify-items: start; min-width: 0; }
+.m-prof-text p { margin: 0; letter-spacing: calc(var(--seed-font-size-t8) * -0.03); }
+.m-stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seed-dimension-x3); padding: 0 var(--seed-dimension-x5) var(--seed-dimension-x5); }
+.m-stat { display: grid; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x4); border-radius: var(--seed-radius-r5); background: var(--seed-color-bg-layer-basement); }
+.m-gauge { margin: 0 var(--seed-dimension-x5) var(--seed-dimension-x5); padding: var(--seed-dimension-x4); border-radius: var(--seed-radius-r5); background: var(--seed-color-bg-layer-basement); display: grid; gap: var(--seed-dimension-x3); word-break: keep-all; }
+.m-gauge p { margin: 0; }
+.m-gauge-head { display: flex; align-items: center; gap: var(--seed-dimension-x3); }
+.m-gauge-head img { width: var(--seed-dimension-x10); height: var(--seed-dimension-x10); }
+.m-gauge-foot { display: flex; justify-content: space-between; }
+.m-menu .s-row { min-height: var(--seed-dimension-x16); }
+.m-menu .s-row-title { white-space: normal !important; }
+.m-logout .s-row-title { color: var(--seed-color-fg-neutral-muted); font-weight: var(--seed-font-weight-medium); }
+.m-co { display: flex; align-items: center; gap: var(--seed-dimension-x2); margin: 0 var(--seed-dimension-x5) var(--seed-dimension-x4); padding: var(--seed-dimension-x3) var(--seed-dimension-x4); border-radius: var(--seed-radius-r4); background: var(--seed-color-bg-layer-basement); }
+.m-co img { width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); }
+
+/* ── 활동 설정 ────────────────────────────── */
+.a-desc { margin: 0; padding: var(--seed-dimension-x1) var(--seed-dimension-x5) var(--seed-dimension-x4); word-break: keep-all; text-wrap: pretty; }
+.a-sw { display: flex; align-items: center; justify-content: space-between; gap: var(--seed-dimension-x3); min-height: var(--seed-dimension-x16); }
+.a-sw-t { display: grid; gap: var(--seed-dimension-x0_5); }
+.a-region { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); margin: var(--seed-dimension-x1) 0 var(--seed-dimension-x3); }
+.a-range { display: grid; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) 0 var(--seed-dimension-x3); }
+.a-range-row { display: flex; justify-content: space-between; }
+.a-two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seed-dimension-x3); }
+.a-hint { margin: 0; }
+.a-ok { display: grid; justify-items: center; text-align: center; gap: var(--seed-dimension-x2); padding: var(--seed-dimension-x12) var(--seed-dimension-x5) var(--seed-dimension-x6); word-break: keep-all; }
+.a-ok p { margin: 0; }
+.k-months { display: grid; }
+/* DR-17 영수증 면 — 흰 바탕과 구분되는 한 단계 진한 연회색, 톱니도 같은 색 (pv-58) */
+.s-receipt { background: var(--seed-color-bg-neutral-weak); }
+.s-receipt::after { content: none; } /* 톱니 없음 — 면은 띠로 끝난다 (pv-58) */
+.k-chips-scroll .k-chips { flex-wrap: nowrap; }
+.n-row .s-chev, .n-row .n-dot { align-self: center; }
+.s-infobtn.s-rc-info { margin: calc(var(--seed-dimension-x2) * -1) 0 calc(var(--seed-dimension-x2) * -1) calc(var(--seed-dimension-x2) * -1); flex: none; }
+.s-empty p, .k-pend p, .a-ok p, .t-done-hero p, .i-wait p { text-wrap: balance; word-break: keep-all; }
+.b-bar .b-cta.b-disabled:disabled { background: var(--seed-color-bg-disabled); color: var(--seed-color-fg-neutral-muted); }
+.i-tl { margin-top: var(--seed-dimension-x3); }
+.i-tl .is-cur .k-step-dot { box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) var(--seed-color-palette-carrot-500); }
+.a-region { margin-bottom: var(--seed-dimension-x5); } .s-band + .k-chips, .s-sec .k-chips { margin-top: var(--seed-dimension-x2); }
+.m-gauge-head img { width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); margin: 0; flex: none; } /* 2D 아이콘 단계 — 같은 화면 목록 그릇과 한 단계 (pv-71) */
+
+/* DR-4 · DR-40 — 낮은 화면(높이 700 이하, 360×640)에서 하단 버튼 두 개가 날짜 줄을 반쯤 자르지 않게 위 여백을 줄인다 (pv-56) */
+@media (max-height: 700px) {
+  .b-screen:has(.b-amount) .b-lead { padding-top: 0; padding-bottom: 0; }
+  .b-screen:has(.b-amount) .b-amount { padding-top: var(--seed-dimension-x1); padding-bottom: var(--seed-dimension-x2); }
+  .b-screen:has(.b-amount) .b-band { height: var(--seed-dimension-x2); }
+  .b-screen:has(.b-amount) .b-sec { padding-top: var(--seed-dimension-x2); }
+}
+
+.s-link { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); min-height: var(--seed-dimension-x12); margin: 0 calc(var(--seed-dimension-x2) * -1) 0 0; padding: 0 var(--seed-dimension-x2); border: 0; border-radius: var(--seed-radius-r3); background: transparent; cursor: pointer; font: inherit; font-size: var(--seed-font-size-t6); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.s-link-chev { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral-muted); }
+.s-rc-note { margin-bottom: var(--seed-dimension-x2); }
+
+/* 교육 범위 칸 — 가로 한 줄 (아이콘 + 제목 + 한 줄 설명) */
+.t-scope { align-items: start; }
+.t-scope-i { display: grid; align-content: start; justify-items: start; gap: var(--seed-dimension-x1); padding: var(--seed-dimension-x3) var(--seed-dimension-x4); min-width: 0; }
+.t-scope-head { display: flex; align-items: center; gap: var(--seed-dimension-x2); min-height: var(--seed-dimension-x8); }
+.t-scope-ico { flex: none; width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+.t-scope-desc { white-space: nowrap; }
+.t-scope { padding-top: var(--seed-dimension-x2); padding-bottom: var(--seed-dimension-x4); }
+@media (max-height: 700px) { .t-done-hero img { width: calc(var(--seed-dimension-x14) * 2); height: calc(var(--seed-dimension-x14) * 2); } .t-done-hero { padding-top: var(--seed-dimension-x4); } }
+@media (min-width: 600px) { .b-screen:has(.b-amount) .b-lead { padding-top: 0; } }
+.s-row-text { grid-template-columns: minmax(0, 1fr); }
+.s-row .s-row-end { margin-left: var(--seed-dimension-x2); }
+/* 행 글자 한 줄 말줄임 — SEED Text 의 overflow 기본값을 이긴다(DR-59) */
+.s-row .s-row-text > .seed-text { overflow: hidden; text-overflow: ellipsis; }
+.n-row.s-row .s-row-text > .seed-text, .k-set.s-row .s-row-text > .seed-text { overflow: visible; text-overflow: clip; white-space: normal !important; }
+.k-set.s-row .s-row-text > .seed-text { white-space: nowrap !important; }
+/* 좁은 폭(≤380)에서는 메타 줄을 줄바꿈으로 끝까지 보인다 — 상태 말('지급 예정') · 문 짝 수가 말줄임으로 잘리지 않게 (DR-45 · DR-59) */
+@media (max-width: 380px) {
+  .s-row .s-row-text > .s-row-meta { white-space: normal !important; overflow: visible; text-overflow: clip; text-wrap: pretty; }
+}
+.s-nb { white-space: nowrap; }
+
+/* ── 회차 13 ───────────────────────────────── */
+/* DR-59 목록 줄 메타: 의미 덩어리(날짜 · 문 종류)는 쪼개지지 않고, 넘치면 덩어리째 다음 줄. 가운뎃점은 같은 줄일 때만 보인다(줄 머리로 간 점은 잘려 안 보임). 모든 폭 같은 방식 · 말줄임 없음 */
+.s-row .s-row-text > .s-row-meta.s-meta { display: flex; flex-wrap: wrap; column-gap: var(--seed-dimension-x3); white-space: normal !important; overflow: hidden; text-overflow: clip; max-width: 100%; }
+.s-meta-g { position: relative; white-space: nowrap; max-width: 100%; }
+.s-meta-g + .s-meta-g::before { content: "·"; position: absolute; left: calc(var(--seed-dimension-x3) * -1); width: var(--seed-dimension-x3); text-align: center; }
+/* 보류 배지 = 주의 노랑 원 + ▲ */
+.s-badge-warn { display: block; color: var(--seed-color-palette-yellow-300); }
+.s-badge-warn svg { display: block; width: 100%; height: 100%; }
+.s-badge-warn-tri { fill: var(--seed-color-palette-yellow-900); }
+/* 고른 상태 = 그래파이트 (칩 · 슬라이더 · 시트 라디오). 주황은 주 버튼과 Switch 만 (DR-11) */
+.a-count { display: flex; align-items: baseline; justify-content: space-between; gap: var(--seed-dimension-x3); margin: 0; }
+/* 팝오버가 요약 띠를 덮지 않게 줄 안에서 펼친다 (pv-68) */
+.s-lead-blk .s-nextpay { flex-wrap: wrap; }
+
+/* ── 회차 14 (pv-74 ~ 77 · 79) ─────────────────────────────────
+   면 상자 안쪽 들임 한 값(--b-inset = x4, 위아래 x4) · 상자 첫 요소(아이콘 · 원 · 머리글 · 막대)는 같은 안쪽 선에서 시작.
+   그림 그릇(2D 타일)은 글리프 둘레 여백만큼 왼쪽으로 당겨 보이는 왼쪽 끝을 안쪽 선에 맞춘다. */
+.i-pay, .m-co, .m-gauge, .m-stat, .k-pend-card { padding: var(--seed-dimension-x4); }
+.i-pay, .m-co { gap: var(--seed-dimension-x3); }
+.i-pay img, .m-co img, .m-gauge-head img { width: var(--seed-dimension-x8); height: var(--seed-dimension-x8); margin: 0 0 0 calc(var(--seed-dimension-x2) * -1); }
+.m-gauge-head { gap: var(--seed-dimension-x2); }
+.k-pend-card { padding-bottom: var(--seed-dimension-x2); }
+.k-pend-head { margin: 0 0 var(--seed-dimension-x1); text-align: left; }
+
+/* pv-76 수락 완료 — 다른 완료 화면(t-done-hero)과 같은 짜임: 가운데 · 같은 크기 · 같은 위치 규칙 */
+.b-lead.t-done-hero { padding: var(--seed-dimension-x8) var(--seed-dimension-x5) var(--seed-dimension-x4); gap: var(--seed-dimension-x2); }
+.b-lead.t-done-hero .b-lead-h { text-align: center; }
+@media (max-height: 700px) { .b-screen:has(.b-amount) .b-lead.t-done-hero { padding-top: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x3); } }
+/* pv-78 머리 오른쪽 글자 버튼 — 보이는 글자 끝 = 오른쪽 여백선, 터치 영역(x2)은 바깥으로 */
+.s-top { padding-right: var(--seed-dimension-x5); }
+.s-top-right { margin-right: calc(var(--seed-dimension-x2) * -1); }
+
+/* pv-92 막힌 '모두 읽음' — 다른 offline 화면 막힌 버튼처럼 회색 */
+
+/* pv-91 면 상자 첫 아이콘 칸 = 한 값(x8 = 32px) · 간격 0 → 글자 시작선 = 상자 안쪽 선 + 32px 모든 상자 같음 (DR-17) */
+.i-pay, .m-co { gap: 0; }
+.i-pay img, .m-co img, .m-gauge-head img { margin: 0 var(--seed-dimension-x2) 0 calc(var(--seed-dimension-x2) * -1); flex: none; }
+.m-gauge-head { gap: 0; }
+/* pv-91 '빼는 돈' 상자 — 닫혀 있을 때는 면 없이 다른 줄과 같은 금액 열, 펼치면 풀린 내용만 흰 면 */
+.s-rc-box { padding: 0; background: transparent; }
+.s-rc-box.is-open .s-rc-more > div { background: var(--seed-color-bg-layer-default); border-radius: var(--seed-radius-r4); padding-inline: var(--seed-dimension-x4); }

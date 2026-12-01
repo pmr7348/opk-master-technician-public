@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "rv-27",
+  "phase": "audit",
+  "screen": "measure-flow",
+  "state": "photos-incomplete",
+  "overlay": null,
+  "url": "/measure-flow?state=photos-incomplete",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:1c952564babdbf3b2c7249a45c6baf3c471c9df7484799034cb52d01ff274204",
+  "measuredAt": "2026-11-11T03:31:48.245Z",
+  "screenshot": "design/04-build/evidence/rv-27--measure-flow--photos-incomplete--audit.png",
+  "elements": [
+    {
+      "selector": ".b-row",
+      "index": 0,
+      "tag": "li.b-row.is-done",
+      "text": "정면 찍었어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 484,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 516
+          },
+          "rgb": "rgb(181, 176, 171)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 516
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.15
+      }
+    },
+    {
+      "selector": ".b-row",
+      "index": 1,
+      "tag": "li.b-row.is-done",
+      "text": "왼쪽 찍었어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 552,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 584
+          },
+          "rgb": "rgb(183, 175, 164)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 584
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.17
+      }
+    },
+    {
+      "selector": ".b-row",
+      "index": 2,
+      "tag": "li.b-row.is-done",
+      "text": "오른쪽 찍었어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 620,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 652
+          },
+          "rgb": "rgb(202, 205, 210)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 652
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.59
+      }
+    },
+    {
+      "selector": ".b-row",
+      "index": 3,
+      "tag": "li.b-row.is-next",
+      "text": "천장 다음 차례",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 746,
+        "width": 350,
+        "height": 68
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 780
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 780
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".b-row",
+      "index": 4,
+      "tag": "li.b-row",
+      "text": "바닥 남았어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 818,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 850
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 850
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "footer.b-bar",
+      "index": 0,
+      "tag": "footer.b-bar",
+      "text": "사진을 다 찍으면 다음으로 갈 수 있어요 천장 사진 찍으러 가기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 742,
+        "width": 390,
+        "height": 102
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 793
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 793
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

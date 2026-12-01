@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r30-rv135",
+  "phase": "after",
+  "screen": "job-detail",
+  "state": "install-offer",
+  "overlay": null,
+  "url": "/job-detail?state=install-offer",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:a8e92c3ebb307afcea75d4a89d817143cc227128700607d283232236b2d6ea77",
+  "measuredAt": "2026-11-13T04:01:51.666Z",
+  "screenshot": "design/04-build/evidence/r30-rv135--job-detail--install-offer--after.png",
+  "elements": [
+    {
+      "selector": ".b-bar",
+      "index": 0,
+      "tag": "footer.b-bar.is-raised",
+      "text": "시공 수락하고 날짜 고르기 이번 시공은 넘길게요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 696,
+        "width": 390,
+        "height": 148
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 770
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 770
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

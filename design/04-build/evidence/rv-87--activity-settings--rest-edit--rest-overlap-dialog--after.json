@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-87",
+  "phase": "after",
+  "screen": "activity-settings",
+  "state": "rest-edit",
+  "overlay": "rest-overlap-dialog",
+  "url": "/activity-settings?state=rest-edit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T04:53:29.469Z",
+  "screenshot": "design/04-build/evidence/rv-87--activity-settings--rest-edit--rest-overlap-dialog--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=rest-overlap-dialog]",
+      "index": 0,
+      "tag": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false",
+      "text": "확정된 작업이 있어요 겹치는 작업 2건은 그대로 진행돼요. 그래도 저장할",
+      "disabled": false,
+      "rect": {
+        "x": 59,
+        "y": 327.5,
+        "width": 272,
+        "height": 189
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_2_-title.seed-dialog__title.seed-dialog__title--skipAnimation_false",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 65,
+            "y": 422
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 55,
+            "y": 422
+          },
+          "rgb": "rgb(139, 139, 139)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.41
+      }
+    }
+  ]
+}

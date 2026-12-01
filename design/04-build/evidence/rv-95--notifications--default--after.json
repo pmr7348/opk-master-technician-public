@@ -1,0 +1,921 @@
+{
+  "tool": "measure",
+  "tag": "rv-95",
+  "phase": "after",
+  "screen": "notifications",
+  "state": "default",
+  "overlay": null,
+  "url": "/notifications?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:22:13.938Z",
+  "screenshot": "design/04-build/evidence/rv-95--notifications--default--after.png",
+  "elements": [
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 0,
+      "tag": "span.s-row-text",
+      "text": "새 주문이 왔어요 실측 · 분당구 정자동 · 6.4km 6분 전",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 159,
+        "width": 234,
+        "height": 73
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 195.5
+          },
+          "rgb": "rgb(101, 102, 105)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 195.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 5.74
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 1,
+      "tag": "span.s-row-text",
+      "text": "일정 변경 요청이 왔어요 11월 18일로 바꿔 달라는 요청이에요 1시간 ",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 248,
+        "width": 234,
+        "height": 73
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 284.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 284.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 2,
+      "tag": "span.s-row-text",
+      "text": "새 정산이 생겼어요 83,500원을 받을 예정이에요 3시간 전",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 337,
+        "width": 258,
+        "height": 73
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 373.5
+          },
+          "rgb": "rgb(251, 251, 251)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 373.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 3,
+      "tag": "span.s-row-text",
+      "text": "새 주문이 왔어요 시공 · 분당구 서현동 · 3.1km 2일 전",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 473,
+        "width": 258,
+        "height": 73
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 509.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 509.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 4,
+      "tag": "span.s-row-text",
+      "text": "126,000원이 들어왔어요 정산이 끝났어요. 정산에서 자세히 볼 수 있",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 562,
+        "width": 258,
+        "height": 95
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 609.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 609.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 5,
+      "tag": "span.s-row-text",
+      "text": "분당구 구미동 견적 결제 기한이 지났어요 실측비는 정산돼요 3일 전",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 673,
+        "width": 258,
+        "height": 97
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 721.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 721.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 6,
+      "tag": "span.s-row-text",
+      "text": "견적 결과가 나왔어요 분당구 구미동 견적이 결제됐는지 확인해 보세요 5일",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 786,
+        "width": 258,
+        "height": 95
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 833.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 833.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 7,
+      "tag": "span.s-row-text",
+      "text": "정산이 잠시 보류됐어요 74,000원은 문제가 풀리면 지급돼요 7일 전",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 897,
+        "width": 258,
+        "height": 73
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 933.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 933.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".n-row .s-row-text",
+      "index": 8,
+      "tag": "span.s-row-text",
+      "text": "분당구 정자동 고객이 견적을 결제했어요 시공 제안이 곧 와요 10일 전",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 986,
+        "width": 258,
+        "height": 97
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1034.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1034.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".n-dot",
+      "index": 0,
+      "tag": "span.n-dot",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 326,
+        "y": 167,
+        "width": 8,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.n-dot",
+      "backgroundColor": "rgb(201, 72, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(201, 72, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 328,
+            "y": 171
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 322,
+            "y": 171
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.59,
+        "surfaceOnBackdrop": 4.75,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    },
+    {
+      "selector": ".n-dot",
+      "index": 1,
+      "tag": "span.n-dot",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 326,
+        "y": 256,
+        "width": 8,
+        "height": 8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.n-dot",
+      "backgroundColor": "rgb(201, 72, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(201, 72, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 328,
+            "y": 260
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 322,
+            "y": 260
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.59,
+        "surfaceOnBackdrop": 4.75,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 0,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 149,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 171
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 171
+          },
+          "rgb": "rgb(201, 72, 15)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 1,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 238,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 260
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 260
+          },
+          "rgb": "rgb(201, 72, 15)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 2,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 327,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 349
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 349
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 3,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 463,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 485
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 485
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 4,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 552,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 574
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 574
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 5,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 663,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 685
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 685
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 6,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 776,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 798
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 798
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 7,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 887,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 909
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 909
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".n-more",
+      "index": 8,
+      "tag": "button.n-more.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 976,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.n-more.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 998
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 998
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

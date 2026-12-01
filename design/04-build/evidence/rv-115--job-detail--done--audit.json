@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-115",
+  "phase": "audit",
+  "screen": "job-detail",
+  "state": "done",
+  "overlay": null,
+  "url": "/job-detail?state=done",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:46:23.311Z",
+  "screenshot": "design/04-build/evidence/rv-115--job-detail--done--audit.png",
+  "elements": [
+    {
+      "selector": "h1",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t5Medium",
+      "text": "작업 상세",
+      "disabled": false,
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "width": 306,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "header.b-top"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 70,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 60,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "h1",
+      "index": 1,
+      "tag": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "text": "시공을 마쳤어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 64,
+        "width": 138.2,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 79
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 79
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "p:has-text('83,500')",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "이 작업으로 83,500원을 받아요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 132,
+        "width": 283.6,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 147
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 147
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

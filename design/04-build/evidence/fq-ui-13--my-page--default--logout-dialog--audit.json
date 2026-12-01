@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-13",
+  "phase": "audit",
+  "screen": "my-page",
+  "state": "default",
+  "overlay": "logout-dialog",
+  "url": "/my-page?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:06:20.726Z",
+  "screenshot": "design/04-build/evidence/fq-ui-13--my-page--default--logout-dialog--audit.png",
+  "elements": [
+    {
+      "selector": "button:text-is('로그아웃')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "로그아웃",
+      "disabled": false,
+      "rect": {
+        "x": 55,
+        "y": 438,
+        "width": 136,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.k-dlg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 61,
+            "y": 466
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 51,
+            "y": 466
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "button:text-is('취소')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "취소",
+      "disabled": false,
+      "rect": {
+        "x": 199,
+        "y": 438,
+        "width": 136,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(201, 72, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.k-dlg"
+      },
+      "surface": "rgb(201, 72, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 205,
+            "y": 466
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 195,
+            "y": 466
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.75,
+        "surfaceOnBackdrop": 4.75,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    }
+  ]
+}

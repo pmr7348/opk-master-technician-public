@@ -1,0 +1,1371 @@
+{
+  "tool": "measure",
+  "tag": "rv-90",
+  "phase": "audit",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:42:32.880Z",
+  "screenshot": "design/04-build/evidence/rv-90--home--default--audit.png",
+  "elements": [
+    {
+      "selector": ".s-tile-wrap",
+      "index": 0,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 269,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 291
+          },
+          "rgb": "rgb(255, 220, 201)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 291
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 1,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 454,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 476
+          },
+          "rgb": "rgb(255, 220, 201)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 476
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 2,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 635,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "button.s-row.press"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 657
+          },
+          "rgb": "rgb(230, 233, 236)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 657
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.93,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.14
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 3,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 723,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "button.s-row.press"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 745
+          },
+          "rgb": "rgb(255, 220, 201)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 745
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.93,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.2
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 4,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 803,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 825
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 825
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 5,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 867,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 889
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 889
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 6,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 931,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 953
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 953
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 7,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 995,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 1017
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 1017
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 8,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 1154,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 1176
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 1176
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-tile-wrap",
+      "index": 9,
+      "tag": "span.s-tile-wrap",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 1218,
+        "width": 44,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.s-tile-wrap",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 1240
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 1240
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "오전 9시 실측",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 255,
+        "width": 97.7,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 267
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 267
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "실측 · 성남시 분당구 정자동",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 438,
+        "width": 192.8,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 450
+          },
+          "rgb": "rgb(232, 232, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 450
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.22
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "견적을 아직 보내지 못했어요",
+      "disabled": false,
+      "rect": {
+        "x": 92,
+        "y": 633,
+        "width": 221.2,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "button.s-row.press"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 98,
+            "y": 645
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88,
+            "y": 645
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.93,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "일정 변경 요청에 답해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 92,
+        "y": 721,
+        "width": 225.3,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "button.s-row.press"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 98,
+            "y": 733
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 88,
+            "y": 733
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.93,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 4,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "서류를 보완해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 801,
+        "width": 148.3,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 813
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 813
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 5,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "견적을 보관했어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 865,
+        "width": 128.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 877
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 877
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 6,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "정자동 시공 제안이 왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 929,
+        "width": 183.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 941
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 941
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 7,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "영통동 시공 후 점검 요청이 왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 993,
+        "width": 238.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1005
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1005
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 8,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "받을 돈 117,500원",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 1164,
+        "width": 135.7,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1176
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1176
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row-title",
+      "index": 9,
+      "tag": "span.seed-text.seed-text--textStyle_t6Bold",
+      "text": "받은 돈 224,000원",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 1228,
+        "width": 144.1,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1240
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1240
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 0,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 281,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 291
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 291
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 1,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 466,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 476
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 476
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 2,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 647,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "button.s-row.press"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 339,
+            "y": 657
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 657
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.18,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 3,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 735,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "button.s-row.press"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 339,
+            "y": 745
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 745
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.18,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 4,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 815,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 825
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 825
+          },
+          "rgb": "rgb(228, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.32
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 5,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 879,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 889
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 889
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 6,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 943,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 953
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 953
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 7,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 1007,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 1017
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 1017
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 8,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 1166,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 1176
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 1176
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".s-row .b-row-chev",
+      "index": 9,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 350,
+        "y": 1230,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 355,
+            "y": 1240
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 346,
+            "y": 1240
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-110",
+  "phase": "after",
+  "screen": "signup-review",
+  "state": "verify-failed",
+  "overlay": null,
+  "url": "/signup-review?state=verify-failed",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:22:52.539Z",
+  "screenshot": "design/04-build/evidence/rv-110--signup-review--verify-failed--after.png",
+  "elements": [
+    {
+      "selector": ".k-banner",
+      "index": 0,
+      "tag": "div.seed-page-banner__root.seed-page-banner__root--tone_warning",
+      "text": "글자가 흐리거나 잘렸을 수 있어요. 밝은 곳에서 전체가 보이게 다시 올려",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 140,
+        "width": 350,
+        "height": 58
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__description.seed-page-banner__description--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 169
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 169
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.07,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    }
+  ]
+}

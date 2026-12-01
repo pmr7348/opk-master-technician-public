@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-34",
+  "phase": "after",
+  "screen": "install-flow",
+  "state": "damage-reported",
+  "overlay": "resident-confirm-dialog",
+  "url": "/install-flow?state=damage-reported",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:4266c6cdf32f671e8dc197a3ad072951c4e69c7017cfe00c7597a1e61281b18a",
+  "measuredAt": "2026-11-11T13:12:42.374Z",
+  "screenshot": "design/04-build/evidence/fq-ui-34--install-flow--damage-reported--resident-confirm-dialog--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=resident-confirm-dialog] button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "돌아가기",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 486,
+        "width": 232,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 514
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 514
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=resident-confirm-dialog] button",
+      "index": 1,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "확인했어요, 계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 422,
+        "width": 232,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(201, 72, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(201, 72, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 450
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 450
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.75,
+        "surfaceOnBackdrop": 4.75,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    }
+  ]
+}

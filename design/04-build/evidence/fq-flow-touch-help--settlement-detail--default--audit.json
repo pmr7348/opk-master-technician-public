@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-flow-touch-help",
+  "phase": "audit",
+  "screen": "settlement-detail",
+  "state": "default",
+  "overlay": null,
+  "url": "/settlement-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:18:09.247Z",
+  "screenshot": "design/04-build/evidence/fq-flow-touch-help--settlement-detail--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=deduction-help-button]",
+      "index": 0,
+      "tag": "button.s-infobtn.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 87.5,
+        "y": 394.6,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.s-infobtn.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.s-receipt.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 93.5,
+            "y": 414.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 83.5,
+            "y": 414.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

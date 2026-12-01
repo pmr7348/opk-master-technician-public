@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-38",
+  "phase": "after",
+  "screen": "measure-flow",
+  "state": "quote",
+  "overlay": null,
+  "url": "/measure-flow?state=quote",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:4266c6cdf32f671e8dc197a3ad072951c4e69c7017cfe00c7597a1e61281b18a",
+  "measuredAt": "2026-11-11T13:13:01.670Z",
+  "screenshot": "design/04-build/evidence/fq-ui-38--measure-flow--quote--after.png",
+  "elements": [
+    {
+      "selector": ".jd-face",
+      "index": 0,
+      "tag": "div.jd-face",
+      "text": "제품값 980,000원 시공비 250,000원 추가 작업 55,000원",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 296,
+        "width": 350,
+        "height": 188
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 390
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 390
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=add-extra-work-button]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "추가 작업 넣기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 496,
+        "width": 350,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 524
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 524
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

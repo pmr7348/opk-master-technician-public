@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-119",
+  "phase": "audit",
+  "screen": "record-view",
+  "state": "offline",
+  "overlay": null,
+  "url": "/record-view?state=offline",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:452ec7abdea3cec6bfa74c16d3faced0831b925dbb9706789ce1163e8f7028b7",
+  "measuredAt": "2026-11-12T08:46:14.368Z",
+  "screenshot": "design/04-build/evidence/rv-119--record-view--offline--audit.png",
+  "elements": [
+    {
+      "selector": ".n-ph-note",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t5Regular",
+      "text": "연결되면 사진을 볼 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 263,
+        "width": 350,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 274
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 274
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

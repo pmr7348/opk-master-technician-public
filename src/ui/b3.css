@@ -1,0 +1,12 @@
+/* 3묶음 보정 — 정본 시안 CSS 에 없는 것만. 모든 값은 SEED 토큰. */
+
+/* 말풍선을 줄 안에서 펼친다 — 아래 합계 줄을 가리지 않는다 (pv-86) */
+
+/* 영수증 '빼는 돈' 줄 — 펼침 버튼과 뜻 풀이 버튼을 나란히 (뜻 풀이 버튼이 접힌 안쪽에 숨지 않게) */
+.s-rc-tog { cursor: default; }
+.s-rc-tog dt { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); }
+.s-rc-tog .s-infobtn { margin: calc(var(--seed-dimension-x2) * -1) 0 calc(var(--seed-dimension-x2) * -1) calc(var(--seed-dimension-x1) * -1); }
+.s-rc-note-inline { padding: 0 0 var(--seed-dimension-x2); }
+
+/* 시안 s3.css 의 전역 .is-hold(노랑 칠)가 '보류된 돈' 칸 전체에 번지는 것을 막는다 — 칠은 돈의 흐름 막대 · 범례 점에만 */
+.s-sum-i.is-hold { background: transparent; }

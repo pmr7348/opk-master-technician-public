@@ -1,0 +1,59 @@
+{
+ "rows": [
+  {
+   "key": "offer-preview.default",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 736,
+   "scrollTop": 0
+  },
+  {
+   "key": "offer-preview.offline",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 738,
+   "scrollTop": 0
+  },
+  {
+   "key": "job-detail.install-offer",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 709,
+   "scrollTop": 0
+  },
+  {
+   "key": "job-detail.company-install-offer",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 542,
+   "scrollTop": 0
+  },
+  {
+   "key": "settlement-detail.offline",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 202,
+   "scrollTop": 0
+  }
+ ],
+ "none": [],
+ "bottom": {
+  "key": "offer-preview.default",
+  "raised": false,
+  "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+  "beforeOpacity": "0",
+  "afterOpacity": "1",
+  "remain": 0,
+  "scrollTop": 736
+ }
+}

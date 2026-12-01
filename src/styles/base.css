@@ -1,0 +1,39 @@
+html, body, #root { margin: 0; min-height: 100%; }
+body {
+  background: var(--seed-color-bg-layer-default);
+  color: var(--seed-color-fg-neutral);
+  font-family: var(--seed-font-family);
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; }
+/* 한글은 단어 단위로 줄바꿈 — 마지막 한두 글자만 다음 줄로 넘어가지 않게 (ui-detail G) */
+body { word-break: keep-all; overflow-wrap: break-word; }
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+
+/* 누름 피드백 — scale 0.97 + 배경 톤 (motion.project: 100ms) */
+.press {
+  transition: transform var(--seed-duration-d2) var(--seed-timing-function-easing),
+              background-color var(--seed-duration-d2) var(--seed-timing-function-easing);
+  -webkit-tap-highlight-color: transparent;
+}
+.ph-l { transform: scale(1.7); transform-origin: 8% 60%; }
+.ph-r { transform: scale(1.7); transform-origin: 94% 55%; }
+.press:active { transform: scale(0.97); }
+:focus-visible { outline: var(--seed-dimension-x0_5) solid var(--seed-color-stroke-focus-ring); outline-offset: var(--seed-dimension-x0_5); }
+
+/* 주 버튼 56px 은 app.css .cta-56 한 곳 */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
+  .press:active { transform: none; }
+}
+
+/* 첫 프레임이 늦게 오는 환경(느린 기기 · 첫 로드 · 캡처)에서는 진입 모션을 건너뛰고 끝 상태로 보여 준다 — main.tsx 가 첫 프레임이 400ms 보다 늦으면 이 클래스를 단다.
+   (정지 캡처에서도 최종 상태가 깨지지 않아야 한다 — motion.project) */
+.no-entrance *, .no-entrance *::before, .no-entrance *::after { animation: none !important; }
+.no-entrance .a-tick.is-done::after { transform: none; }
+
+/* 큰 금액 — 줄바꿈 · 말줄임 금지, 폭에 맞춰 단계 축소 (FitAmount · DR-39) */
+.fit-amt { position: relative; width: 100%; }
+.fit-amt-text { margin: 0; white-space: nowrap; font-weight: var(--seed-font-weight-bold); letter-spacing: calc(var(--seed-font-size-t8) * -0.035); }
+.fit-amt-sizer { position: absolute; left: 0; top: 0; width: max-content; visibility: hidden; pointer-events: none; line-height: 1.2; }

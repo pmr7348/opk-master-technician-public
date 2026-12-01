@@ -1,0 +1,49 @@
+{
+  "previewHash": "sha256:c69cca99037a1e319fc3bf39a60501316b3a9f2a2301f7444de24377f483365d",
+  "capturedAt": "2026-11-10T14:09:33.606Z",
+  "screens": [
+    "offer-preview",
+    "measure-flow"
+  ],
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "baseUrl": "http://localhost:5331",
+  "captures": [
+    {
+      "variant": "A",
+      "screen": "offer-preview",
+      "url": "/src/preview/a/index.html?screen=offer-preview",
+      "file": "design/05-review/preview/a--offer-preview.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "variant": "A",
+      "screen": "measure-flow",
+      "url": "/src/preview/a/index.html?screen=measure-flow",
+      "file": "design/05-review/preview/a--measure-flow.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "variant": "B",
+      "screen": "offer-preview",
+      "url": "/src/preview/b/index.html?screen=offer-preview",
+      "file": "design/05-review/preview/b--offer-preview.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "variant": "B",
+      "screen": "measure-flow",
+      "url": "/src/preview/b/index.html?screen=measure-flow",
+      "file": "design/05-review/preview/b--measure-flow.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    }
+  ]
+}

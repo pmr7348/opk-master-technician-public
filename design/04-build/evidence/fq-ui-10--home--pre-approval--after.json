@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-10",
+  "phase": "after",
+  "screen": "home",
+  "state": "pre-approval",
+  "overlay": null,
+  "url": "/home?state=pre-approval",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:4266c6cdf32f671e8dc197a3ad072951c4e69c7017cfe00c7597a1e61281b18a",
+  "measuredAt": "2026-11-11T13:12:34.262Z",
+  "screenshot": "design/04-build/evidence/fq-ui-10--home--pre-approval--after.png",
+  "elements": [
+    {
+      "selector": ".s-empty-h",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "승인되면 새 주문을 받을 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 55.5,
+        "y": 288,
+        "width": 279.1,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 61.5,
+            "y": 303
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 51.5,
+            "y": 303
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    }
+  ]
+}

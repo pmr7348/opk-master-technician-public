@@ -1,0 +1,39 @@
+/* 라운드 28 · 섹션 제목 ↔ 첫 내용 · 하단 고정 영역 리듬 (사용자 지적 2026-11-13) — 맨 마지막 */
+
+/* 섹션 제목 → 첫 내용 = x4(16). 섹션이 grid gap x1(4) 을 가지므로 제목 아래 여백은 x3(12) 로 두어 합이 16 */
+.b-sec > .b-sec-title,
+.b-sec.b-tight > .b-sec-title { margin: 0 0 var(--seed-dimension-x3); }
+.b-sec > .b-sec-head,
+.b-sec.b-tight > .b-sec-head { margin: 0 0 var(--seed-dimension-x3); }
+.b-sec > .b-sec-title-row { margin-bottom: var(--seed-dimension-x3); }
+/* 같은 제목 짜임의 다른 이름(.s-sec-h · 블록 배치) — 제목 아래 x4(16). 단계 표시가 붙은 제목(.stp)은 기존 x6 유지 */
+.s-sec > .s-sec-h { margin: 0 0 var(--seed-dimension-x4); }
+.s-sec:has(.stp) > .s-sec-h { margin-bottom: var(--seed-dimension-x6); }
+.s-sec-h + .k-radios { margin-top: 0; }
+
+/* 하단 고정 영역 — 위 안쪽 x3(12) · 버튼 사이 x3(12) · 아래 x5(20) + 안전 영역. 바탕 흰색 꽉 채움 + 위 흰 페이드 x6(24)는 항상(스크롤 뒤 선 · 그림자만 is-raised) */
+.b-bar { gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x3) var(--seed-dimension-x5) calc(var(--seed-dimension-x5) + var(--seed-safe-area-bottom)); background-color: var(--seed-color-bg-layer-default); }
+.b-bar .b-actions { gap: var(--seed-dimension-x3); }
+.b-bar::after { height: var(--seed-dimension-x6); background: linear-gradient(to top, var(--seed-color-bg-layer-default) 0%, transparent 100%); }
+.b-bar.is-raised::after { opacity: 1; }
+
+/* ───────── 라운드 29 (fix-list r18) ───────── */
+/* rv-130 — 위쪽 여백은 줄이지 않는다(띠 24 · 12 · 28 · 금액 블록 · 머리 글 · 카드 모두 원래 값). 하단 영역 위 흰 페이드는 x1(4)로 줄이고,
+   하단 영역 윗변에 얇은 구분선(항상)을 둬서 첫 화면 끝에서 글이 잘려도 면 경계가 분명하게 읽힌다 */
+.b-bar::after { height: var(--seed-dimension-x1); }
+.b-bar { box-shadow: 0 calc(var(--seed-dimension-x0_5) / -2) 0 var(--seed-color-stroke-neutral-muted); }
+/* rv-130 (사용자 결정 2026-11-13) — 첫 화면 끝에 섹션 제목이 걸리는 5칸만 '제목 한 줄 더 아래로': 구분 띠 아래 ↔ 제목 여백(기본 28)을 늘려
+   첫 화면에서는 띠까지만 보이고 제목은 하단 영역 뒤로 완전히 숨는다(제목 윗변 ≥ 하단 영역 윗변). 늘리는 양 = 하단 영역 윗변 − 제목 윗변(실측) 올림 · 다른 화면의 28 은 그대로 */
+.b-screen .b-band + .b-sec.fold-24 { padding-top: calc(var(--seed-dimension-x7) + var(--seed-dimension-x6)); }
+.b-screen .b-band + .b-sec.fold-12 { padding-top: calc(var(--seed-dimension-x7) + var(--seed-dimension-x3)); }
+.b-screen .b-band + .b-sec.fold-28 { padding-top: calc(var(--seed-dimension-x7) + var(--seed-dimension-x7)); }
+.s-sec.s-after-receipt.fold-20 { padding-top: calc(var(--seed-dimension-x3) + var(--seed-dimension-x5)); }
+/* rv-132 — 제목 끝 → 보이는 첫 줄 글자 16 통일: 안쪽 위 여백(행 높이 48 가운데 정렬 ≈ 14.5)이 있는 줄 목록 앞은 제목 아래를 x0_5 로 */
+.s-receipt > .s-rc-h { margin: 0 0 var(--seed-dimension-x0_5); }
+.s-sec > .s-sec-h:has(+ .s-info) { margin-bottom: var(--seed-dimension-x0_5); }
+/* rv-131 — 묶음 이름(위 · 가운데 · 아래)은 자기 입력 줄에 x2 로 붙이고 묶음 사이는 x6 (근접의 법칙) */
+.s-sec.m-grp { padding-top: var(--seed-dimension-x5); }
+.s-sec.m-grp > .s-sec-h { margin-bottom: var(--seed-dimension-x2); }
+
+/* rv-129 처리 중 카드는 사진 틀 아래 모서리 표시(x6 + x8) 위로 x3 띄움 — 겹치지 않게 */
+.c-proc { bottom: calc(var(--seed-dimension-x6) + var(--seed-dimension-x8) + var(--seed-dimension-x3)); }

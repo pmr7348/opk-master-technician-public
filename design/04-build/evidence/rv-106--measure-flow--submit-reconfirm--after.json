@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-106",
+  "phase": "after",
+  "screen": "measure-flow",
+  "state": "submit-reconfirm",
+  "overlay": null,
+  "url": "/measure-flow?state=submit-reconfirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:22:11.614Z",
+  "screenshot": "design/04-build/evidence/rv-106--measure-flow--submit-reconfirm--after.png",
+  "elements": [
+    {
+      "selector": ".jd-compare-row",
+      "index": 0,
+      "tag": "div.jd-compare-row",
+      "text": "1,200,000원 1,285,000원",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 208,
+        "width": 350,
+        "height": 32
+      },
+      "fontSize": "20px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t7Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 224
+          },
+          "rgb": "rgb(200, 203, 208)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 224
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.63
+      }
+    },
+    {
+      "selector": ".jd-compare-diff",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t5Bold",
+      "text": "85,000원 늘었어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 244,
+        "width": 350,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(117, 91, 34)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 255
+          },
+          "rgb": "rgb(187, 174, 146)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 255
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.41,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.19
+      }
+    }
+  ]
+}

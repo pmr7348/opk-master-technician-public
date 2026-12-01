@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-48",
+  "phase": "audit",
+  "screen": "settlement-detail",
+  "state": "on-hold",
+  "overlay": null,
+  "url": "/settlement-detail?state=on-hold",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:07:59.830Z",
+  "screenshot": "design/04-build/evidence/fq-ui-48--settlement-detail--on-hold--audit.png",
+  "elements": [
+    {
+      "selector": "text=83,500원 >> nth=0",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t14Bold",
+      "text": "83,500원",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 143,
+        "width": 350,
+        "height": 57.6
+      },
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t14Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 171.8
+          },
+          "rgb": "rgb(86, 94, 110)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 171.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.52
+      }
+    }
+  ]
+}

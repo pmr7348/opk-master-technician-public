@@ -1,0 +1,206 @@
+{
+  "tool": "measure",
+  "tag": "rv-90",
+  "phase": "after",
+  "screen": "settlement",
+  "state": "default",
+  "overlay": null,
+  "url": "/settlement?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:64cd35d0726ca4308369955cb8b04be99b9bf4bdfd73d4a76d8c6a97be8017ff",
+  "measuredAt": "2026-11-12T06:15:55.800Z",
+  "screenshot": "design/04-build/evidence/rv-90--settlement--default--after.png",
+  "elements": [
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 0,
+      "tag": "button.s-row.press",
+      "text": "시공 · 정자동 11월 8일 완료 12월 5일 입금 예정 83,500원",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 431.6,
+        "width": 366,
+        "height": 86
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 474.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 474.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 1,
+      "tag": "button.s-row.press",
+      "text": "실측 · 구미동 11월 6일 완료 12월 5일 입금 예정 34,000원",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 517.6,
+        "width": 366,
+        "height": 86
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 560.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 560.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 2,
+      "tag": "button.s-row.press",
+      "text": "시공 · 이매동 11월 3일 완료 11월 10일 입금 126,000원",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 650.6,
+        "width": 366,
+        "height": 86
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 693.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 693.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 3,
+      "tag": "button.s-row.press",
+      "text": "시공 · 서현동 11월 2일 완료 11월 5일 입금 98,000원",
+      "disabled": false,
+      "rect": {
+        "x": 12,
+        "y": 736.6,
+        "width": 366,
+        "height": 86
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 18,
+            "y": 779.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 8,
+            "y": 779.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-90--settlement--default--before.json",
+    "beforeCodeHash": "sha256:9767ffa96ccf203c94263bd4cbf18161edcc7d8577920a410bc7c46b4f0805c9",
+    "changes": []
+  }
+}

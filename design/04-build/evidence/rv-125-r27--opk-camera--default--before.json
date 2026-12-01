@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-125-r27",
+  "phase": "before",
+  "screen": "opk-camera",
+  "state": "default",
+  "overlay": null,
+  "url": "/opk-camera?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:6e1fb4c6306fb69aeda613cc6b28aca3eb6e740854046996a40edee5deca350d",
+  "measuredAt": "2026-11-12T08:54:36.464Z",
+  "screenshot": "design/04-build/evidence/rv-125-r27--opk-camera--default--before.png",
+  "elements": [
+    {
+      "selector": ".c-shutter",
+      "index": 0,
+      "tag": "button.c-shutter.press",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 157,
+        "y": 708,
+        "width": 76,
+        "height": 76
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.c-shutter.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(26, 28, 32)",
+        "from": "div.b-screen.c-cam"
+      },
+      "surface": "rgb(26, 28, 32)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 163,
+            "y": 746
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 153,
+            "y": 746
+          },
+          "rgb": "rgb(26, 28, 32)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "app-gate.default.check-again": "",
+ "app-gate.default.continue-work": "",
+ "app-gate.default.kept-note": "",
+ "app-gate.default.go-login": "",
+ "app-gate.default.call-ops": "",
+ "app-gate.account-suspended.open-store": "",
+ "app-gate.account-suspended.version-note": "",
+ "app-gate.account-suspended.check-again": "",
+ "app-gate.account-suspended.continue-work": "",
+ "app-gate.account-suspended.kept-note": "",
+ "app-gate.account-suspended.go-login": "",
+ "app-gate.maintenance.open-store": "",
+ "app-gate.maintenance.version-note": "",
+ "app-gate.maintenance.go-login": "",
+ "app-gate.maintenance.call-ops": "",
+ "app-gate.session-expired.open-store": "",
+ "app-gate.session-expired.version-note": "",
+ "app-gate.session-expired.check-again": "",
+ "app-gate.session-expired.continue-work": "",
+ "app-gate.session-expired.call-ops": ""
+}

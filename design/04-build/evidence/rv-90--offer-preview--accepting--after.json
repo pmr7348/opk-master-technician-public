@@ -1,0 +1,192 @@
+{
+  "tool": "measure",
+  "tag": "rv-90",
+  "phase": "after",
+  "screen": "offer-preview",
+  "state": "accepting",
+  "overlay": null,
+  "url": "/offer-preview?state=accepting",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:64cd35d0726ca4308369955cb8b04be99b9bf4bdfd73d4a76d8c6a97be8017ff",
+  "measuredAt": "2026-11-12T06:16:02.803Z",
+  "screenshot": "design/04-build/evidence/rv-90--offer-preview--accepting--after.png",
+  "elements": [
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 0,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "11월 12일 목요일 오전 9시 ~ 12시 내 일정과 겹쳐요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 394.6,
+        "width": 350,
+        "height": 62
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 425.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 425.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 1,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "11월 13일 금요일 오후 1시 ~ 4시",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 464.6,
+        "width": 350,
+        "height": 62
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 241, 234)",
+        "from": "div.k-pick-wrap.is-locked"
+      },
+      "surface": "rgb(255, 241, 234)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 495.6
+          },
+          "rgb": "rgb(255, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 495.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.45,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 2,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "11월 14일 토요일 오전 9시 ~ 12시",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 534.6,
+        "width": 350,
+        "height": 62
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 565.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 565.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-90--offer-preview--accepting--before.json",
+    "beforeCodeHash": "sha256:58f43f8ee84e65c8e0240114e33656986adacc42173cdacde5539be5c9c79617",
+    "changes": [
+      {
+        "element": ".s-row, label.k-pick, .s3-sl-card[0]",
+        "field": "rect.height",
+        "before": 56,
+        "after": 62
+      },
+      {
+        "element": ".s-row, label.k-pick, .s3-sl-card[1]",
+        "field": "rect.height",
+        "before": 56,
+        "after": 62
+      },
+      {
+        "element": ".s-row, label.k-pick, .s3-sl-card[1]",
+        "field": "rect.y",
+        "before": 458.6,
+        "after": 464.6
+      },
+      {
+        "element": ".s-row, label.k-pick, .s3-sl-card[2]",
+        "field": "rect.height",
+        "before": 56,
+        "after": 62
+      },
+      {
+        "element": ".s-row, label.k-pick, .s3-sl-card[2]",
+        "field": "rect.y",
+        "before": 522.6,
+        "after": 534.6
+      }
+    ]
+  }
+}

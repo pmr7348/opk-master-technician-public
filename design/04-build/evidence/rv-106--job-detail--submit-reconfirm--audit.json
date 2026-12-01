@@ -1,0 +1,201 @@
+{
+  "tool": "measure",
+  "tag": "rv-106",
+  "phase": "audit",
+  "screen": "job-detail",
+  "state": "submit-reconfirm",
+  "overlay": null,
+  "url": "/job-detail?state=submit-reconfirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:46:16.272Z",
+  "screenshot": "design/04-build/evidence/rv-106--job-detail--submit-reconfirm--audit.png",
+  "elements": [
+    {
+      "selector": "text=+7,000",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "+7,000",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 218,
+        "width": 56.9,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(117, 91, 34)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 229
+          },
+          "rgb": "rgb(117, 91, 34)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 229
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.41,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.41
+      }
+    },
+    {
+      "selector": "text=92,000원",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t13Bold",
+      "text": "92,000원",
+      "disabled": false,
+      "rect": {
+        "x": 141.3,
+        "y": 158,
+        "width": 176.8,
+        "height": 52
+      },
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t13Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 147.3,
+            "y": 184
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 137.3,
+            "y": 184
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "text=85,000원",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t7Medium",
+      "text": "85,000원",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 170.5,
+        "width": 85.3,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t7Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 184
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 184
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "text=85,000원",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "85,000원",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 1181,
+        "width": 294,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1192
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1192
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

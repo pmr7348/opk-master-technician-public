@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-98",
+  "phase": "audit",
+  "screen": "support",
+  "state": "error",
+  "overlay": null,
+  "url": "/support?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:44:18.200Z",
+  "screenshot": "design/04-build/evidence/rv-98--support--error--audit.png",
+  "elements": [
+    {
+      "selector": "img.s-empty-art, .s-empty img, main img, section img",
+      "index": 0,
+      "tag": "img.s-empty-art",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 115,
+        "y": 300,
+        "width": 160,
+        "height": 120
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.s-empty-art",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 121,
+            "y": 360
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 111,
+            "y": 360
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-empty-h, .b-lead-h, h1, h2",
+      "index": 0,
+      "tag": "h1.seed-text.seed-text--textStyle_t5Medium",
+      "text": "운영팀 문의",
+      "disabled": false,
+      "rect": {
+        "x": 64,
+        "y": 16,
+        "width": 79.3,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 70,
+            "y": 28
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 60,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".s-empty-h, .b-lead-h, h1, h2",
+      "index": 1,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "문의 내역을 불러오지 못했어요",
+      "disabled": false,
+      "rect": {
+        "x": 69.1,
+        "y": 436,
+        "width": 251.9,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 75.1,
+            "y": 451
+          },
+          "rgb": "rgb(52, 53, 57)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 65.1,
+            "y": 451
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 12.25
+      }
+    }
+  ]
+}

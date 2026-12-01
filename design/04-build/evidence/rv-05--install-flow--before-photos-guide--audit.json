@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-05",
+  "phase": "audit",
+  "screen": "install-flow",
+  "state": "before-photos-guide",
+  "overlay": null,
+  "url": "/install-flow?state=before-photos-guide",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:1c952564babdbf3b2c7249a45c6baf3c471c9df7484799034cb52d01ff274204",
+  "measuredAt": "2026-11-11T02:45:23.745Z",
+  "screenshot": "design/04-build/evidence/rv-05--install-flow--before-photos-guide--audit.png",
+  "elements": [
+    {
+      "selector": ".b-row.is-next .b-row-pill",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Bold",
+      "text": "다음 차례",
+      "disabled": false,
+      "rect": {
+        "x": 80,
+        "y": 548,
+        "width": 75,
+        "height": 26
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(166, 58, 11)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Bold",
+      "backgroundColor": "rgb(255, 226, 211)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 226, 211)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 86,
+            "y": 561
+          },
+          "rgb": "rgb(255, 226, 211)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 76,
+            "y": 561
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.28,
+        "surfaceOnBackdrop": 1.23,
+        "pixelSurfaceOnBackdrop": 1.23
+      }
+    }
+  ]
+}

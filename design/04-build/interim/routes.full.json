@@ -1,0 +1,3974 @@
+{
+  "baseUrl": "http://localhost:5331",
+  "routes": [
+    {
+      "screen": "onboarding",
+      "state": "default",
+      "url": "/onboarding?state=default",
+      "scenario": "onboarding.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "step-2",
+      "url": "/onboarding?state=step-2",
+      "scenario": "onboarding.step-2",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "step-3",
+      "url": "/onboarding?state=step-3",
+      "scenario": "onboarding.step-3",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "splash",
+      "url": "/login?state=splash",
+      "scenario": "login.splash",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "default",
+      "url": "/login?state=default",
+      "scenario": "login.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "login-help-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "login-help-button"
+              }
+            ],
+            "waitFor": "login-help-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "code-sent",
+      "url": "/login?state=code-sent",
+      "scenario": "login.code-sent",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "resend-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "resend-code-button"
+              }
+            ],
+            "waitFor": "resend-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "code-failed",
+      "url": "/login?state=code-failed",
+      "scenario": "login.code-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "not-registered",
+      "url": "/login?state=not-registered",
+      "scenario": "login.not-registered",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "loading",
+      "url": "/login?state=loading",
+      "scenario": "login.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "error",
+      "url": "/login?state=error",
+      "scenario": "login.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "offline",
+      "url": "/login?state=offline",
+      "scenario": "login.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "default",
+      "url": "/home?state=default",
+      "scenario": "home.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "rest-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-toggle"
+              }
+            ],
+            "waitFor": "rest-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "home",
+      "state": "loading",
+      "url": "/home?state=loading",
+      "scenario": "home.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "empty",
+      "url": "/home?state=empty",
+      "scenario": "home.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "error",
+      "url": "/home?state=error",
+      "scenario": "home.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "offline",
+      "url": "/home?state=offline",
+      "scenario": "home.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "pre-approval",
+      "url": "/home?state=pre-approval",
+      "scenario": "home.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "resting",
+      "url": "/home?state=resting",
+      "scenario": "home.resting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "company",
+      "url": "/home?state=company",
+      "scenario": "home.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "push-blocked",
+      "url": "/home?state=push-blocked",
+      "scenario": "home.push-blocked",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "default",
+      "url": "/offer-preview?state=default",
+      "scenario": "offer-preview.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "accept-button"
+              }
+            ],
+            "waitFor": "slot-sheet"
+          }
+        },
+        {
+          "id": "propose-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "propose-button"
+              }
+            ],
+            "waitFor": "propose-sheet"
+          }
+        },
+        {
+          "id": "customer-photo-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "customer-photo-0"
+              }
+            ],
+            "waitFor": "customer-photo-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "offer-preview",
+      "state": "accepting",
+      "url": "/offer-preview?state=accepting",
+      "scenario": "offer-preview.accepting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "loading",
+      "url": "/offer-preview?state=loading",
+      "scenario": "offer-preview.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "error",
+      "url": "/offer-preview?state=error",
+      "scenario": "offer-preview.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "offline",
+      "url": "/offer-preview?state=offline",
+      "scenario": "offer-preview.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "company",
+      "url": "/offer-preview?state=company",
+      "scenario": "offer-preview.company",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "accept-button"
+              }
+            ],
+            "waitFor": "slot-sheet"
+          }
+        },
+        {
+          "id": "propose-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "propose-button"
+              }
+            ],
+            "waitFor": "propose-sheet"
+          }
+        },
+        {
+          "id": "customer-photo-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "customer-photo-0"
+              }
+            ],
+            "waitFor": "customer-photo-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "offer-preview",
+      "state": "success",
+      "url": "/offer-preview?state=success",
+      "scenario": "offer-preview.success",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-taken",
+      "url": "/offer-preview?state=fail-taken",
+      "scenario": "offer-preview.fail-taken",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-limit",
+      "url": "/offer-preview?state=fail-limit",
+      "scenario": "offer-preview.fail-limit",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-resting",
+      "url": "/offer-preview?state=fail-resting",
+      "scenario": "offer-preview.fail-resting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-region",
+      "url": "/offer-preview?state=fail-region",
+      "scenario": "offer-preview.fail-region",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-skill",
+      "url": "/offer-preview?state=fail-skill",
+      "scenario": "offer-preview.fail-skill",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "expired",
+      "url": "/offer-preview?state=expired",
+      "scenario": "offer-preview.expired",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "default",
+      "url": "/job-detail?state=default",
+      "scenario": "job-detail.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "reschedule-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reschedule-request-button"
+              }
+            ],
+            "waitFor": "reschedule-sheet"
+          }
+        },
+        {
+          "id": "give-up-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "give-up-button"
+              }
+            ],
+            "waitFor": "give-up-sheet"
+          }
+        },
+        {
+          "id": "give-up-confirm",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "give-up-button"
+              },
+              {
+                "click": "give-up-reason-schedule"
+              }
+            ],
+            "waitFor": "give-up-confirm-dialog"
+          }
+        },
+        {
+          "id": "call-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-button"
+              }
+            ],
+            "waitFor": "call-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "arrival-day",
+      "url": "/job-detail?state=arrival-day",
+      "scenario": "job-detail.arrival-day",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "no-show-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "no-show-button"
+              }
+            ],
+            "waitFor": "no-show-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "measuring",
+      "url": "/job-detail?state=measuring",
+      "scenario": "job-detail.measuring",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "quote-waiting",
+      "url": "/job-detail?state=quote-waiting",
+      "scenario": "job-detail.quote-waiting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "quote-expired",
+      "url": "/job-detail?state=quote-expired",
+      "scenario": "job-detail.quote-expired",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-pending",
+      "url": "/job-detail?state=submit-pending",
+      "scenario": "job-detail.submit-pending",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-failed",
+      "url": "/job-detail?state=submit-failed",
+      "scenario": "job-detail.submit-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-reconfirm",
+      "url": "/job-detail?state=submit-reconfirm",
+      "scenario": "job-detail.submit-reconfirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-cancelled",
+      "url": "/job-detail?state=submit-cancelled",
+      "scenario": "job-detail.submit-cancelled",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-offer",
+      "url": "/job-detail?state=install-offer",
+      "scenario": "job-detail.install-offer",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "install-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "install-accept-button"
+              }
+            ],
+            "waitFor": "install-slot-sheet"
+          }
+        },
+        {
+          "id": "pass-confirm",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "install-pass-button"
+              }
+            ],
+            "waitFor": "pass-confirm-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-offer-expired",
+      "url": "/job-detail?state=install-offer-expired",
+      "scenario": "job-detail.install-offer-expired",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-install-offer",
+      "url": "/job-detail?state=company-install-offer",
+      "scenario": "job-detail.company-install-offer",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "notify-manager-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-manager-button"
+              }
+            ],
+            "waitFor": "notify-manager-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-accepting",
+      "url": "/job-detail?state=install-accepting",
+      "scenario": "job-detail.install-accepting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "product-preparing",
+      "url": "/job-detail?state=product-preparing",
+      "scenario": "job-detail.product-preparing",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled",
+      "url": "/job-detail?state=install-scheduled",
+      "scenario": "job-detail.install-scheduled",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "reschedule-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reschedule-request-button"
+              }
+            ],
+            "waitFor": "reschedule-sheet"
+          }
+        },
+        {
+          "id": "give-up-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "give-up-button"
+              }
+            ],
+            "waitFor": "give-up-sheet"
+          }
+        },
+        {
+          "id": "give-up-confirm",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "give-up-button"
+              },
+              {
+                "click": "give-up-reason-schedule"
+              }
+            ],
+            "waitFor": "give-up-confirm-dialog"
+          }
+        },
+        {
+          "id": "call-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-button"
+              }
+            ],
+            "waitFor": "call-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-arrival-day",
+      "url": "/job-detail?state=install-arrival-day",
+      "scenario": "job-detail.install-arrival-day",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "no-show-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "no-show-button"
+              }
+            ],
+            "waitFor": "no-show-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled-reschedule",
+      "url": "/job-detail?state=install-scheduled-reschedule",
+      "scenario": "job-detail.install-scheduled-reschedule",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "reschedule-reply-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reply-reschedule-button"
+              }
+            ],
+            "waitFor": "reschedule-reply-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "reschedule-requested",
+      "url": "/job-detail?state=reschedule-requested",
+      "scenario": "job-detail.reschedule-requested",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "reschedule-cancel-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-reschedule-button"
+              }
+            ],
+            "waitFor": "reschedule-cancel-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "installing",
+      "url": "/job-detail?state=installing",
+      "scenario": "job-detail.installing",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "confirm-waiting",
+      "url": "/job-detail?state=confirm-waiting",
+      "scenario": "job-detail.confirm-waiting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-submit-pending",
+      "url": "/job-detail?state=install-submit-pending",
+      "scenario": "job-detail.install-submit-pending",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-submit-failed",
+      "url": "/job-detail?state=install-submit-failed",
+      "scenario": "job-detail.install-submit-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-submit-cancelled",
+      "url": "/job-detail?state=install-submit-cancelled",
+      "scenario": "job-detail.install-submit-cancelled",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "done",
+      "url": "/job-detail?state=done",
+      "scenario": "job-detail.done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-done",
+      "url": "/job-detail?state=company-done",
+      "scenario": "job-detail.company-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-scheduled",
+      "url": "/job-detail?state=as-scheduled",
+      "scenario": "job-detail.as-scheduled",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "reschedule-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reschedule-request-button"
+              }
+            ],
+            "waitFor": "reschedule-sheet"
+          }
+        },
+        {
+          "id": "call-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-button"
+              }
+            ],
+            "waitFor": "call-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-arrival-day",
+      "url": "/job-detail?state=as-arrival-day",
+      "scenario": "job-detail.as-arrival-day",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "no-show-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "no-show-button"
+              }
+            ],
+            "waitFor": "no-show-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-in-progress",
+      "url": "/job-detail?state=as-in-progress",
+      "scenario": "job-detail.as-in-progress",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-submit-pending",
+      "url": "/job-detail?state=as-submit-pending",
+      "scenario": "job-detail.as-submit-pending",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-submit-failed",
+      "url": "/job-detail?state=as-submit-failed",
+      "scenario": "job-detail.as-submit-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-submit-cancelled",
+      "url": "/job-detail?state=as-submit-cancelled",
+      "scenario": "job-detail.as-submit-cancelled",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-done",
+      "url": "/job-detail?state=as-done",
+      "scenario": "job-detail.as-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-done-warranty",
+      "url": "/job-detail?state=as-done-warranty",
+      "scenario": "job-detail.as-done-warranty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-as-done",
+      "url": "/job-detail?state=company-as-done",
+      "scenario": "job-detail.company-as-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-reschedule",
+      "url": "/job-detail?state=flag-reschedule",
+      "scenario": "job-detail.flag-reschedule",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "reschedule-reply-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reply-reschedule-button"
+              }
+            ],
+            "waitFor": "reschedule-reply-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-dispute",
+      "url": "/job-detail?state=flag-dispute",
+      "scenario": "job-detail.flag-dispute",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-ops-check",
+      "url": "/job-detail?state=flag-ops-check",
+      "scenario": "job-detail.flag-ops-check",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-consent-refused",
+      "url": "/job-detail?state=flag-consent-refused",
+      "scenario": "job-detail.flag-consent-refused",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "abandoned",
+      "url": "/job-detail?state=abandoned",
+      "scenario": "job-detail.abandoned",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "cancelled",
+      "url": "/job-detail?state=cancelled",
+      "scenario": "job-detail.cancelled",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "loading",
+      "url": "/job-detail?state=loading",
+      "scenario": "job-detail.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "error",
+      "url": "/job-detail?state=error",
+      "scenario": "job-detail.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline",
+      "url": "/job-detail?state=offline",
+      "scenario": "job-detail.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-arrival-day",
+      "url": "/job-detail?state=offline-arrival-day",
+      "scenario": "job-detail.offline-arrival-day",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "no-show-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "no-show-button"
+              }
+            ],
+            "waitFor": "no-show-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-measuring",
+      "url": "/job-detail?state=offline-measuring",
+      "scenario": "job-detail.offline-measuring",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-install-arrival-day",
+      "url": "/job-detail?state=offline-install-arrival-day",
+      "scenario": "job-detail.offline-install-arrival-day",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "no-show-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "no-show-button"
+              }
+            ],
+            "waitFor": "no-show-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-installing",
+      "url": "/job-detail?state=offline-installing",
+      "scenario": "job-detail.offline-installing",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-as-arrival-day",
+      "url": "/job-detail?state=offline-as-arrival-day",
+      "scenario": "job-detail.offline-as-arrival-day",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "no-show-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "no-show-button"
+              }
+            ],
+            "waitFor": "no-show-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-as-in-progress",
+      "url": "/job-detail?state=offline-as-in-progress",
+      "scenario": "job-detail.offline-as-in-progress",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "url": "/measure-flow?state=default",
+      "scenario": "measure-flow.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              }
+            ],
+            "waitFor": "consent-method-sheet"
+          }
+        },
+        {
+          "id": "consent-qr-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-qr"
+              }
+            ],
+            "waitFor": "consent-qr-dialog"
+          }
+        },
+        {
+          "id": "consent-sms-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-sms"
+              },
+              {
+                "fill": "consent-phone-input",
+                "value": "01012345678"
+              }
+            ],
+            "waitFor": "consent-sms-sheet"
+          }
+        },
+        {
+          "id": "consent-assist-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-assist"
+              }
+            ],
+            "waitFor": "consent-assist-dialog"
+          }
+        },
+        {
+          "id": "consent-decline-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-decline"
+              }
+            ],
+            "waitFor": "consent-decline-dialog"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-paper"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-waiting",
+      "url": "/measure-flow?state=consent-waiting",
+      "scenario": "measure-flow.consent-waiting",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-other-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-other-method-button"
+              }
+            ],
+            "waitFor": "consent-other-method-sheet"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-agreed",
+      "url": "/measure-flow?state=consent-agreed",
+      "scenario": "measure-flow.consent-agreed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-partial",
+      "url": "/measure-flow?state=consent-partial",
+      "scenario": "measure-flow.consent-partial",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-refused",
+      "url": "/measure-flow?state=consent-refused",
+      "scenario": "measure-flow.consent-refused",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "site-check",
+      "url": "/measure-flow?state=site-check",
+      "scenario": "measure-flow.site-check",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "stop-measure-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "stop-measure-button"
+              }
+            ],
+            "waitFor": "stop-measure-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "site-check-incomplete",
+      "url": "/measure-flow?state=site-check-incomplete",
+      "scenario": "measure-flow.site-check-incomplete",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimensions",
+      "url": "/measure-flow?state=dimensions",
+      "scenario": "measure-flow.dimensions",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "autosave-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "fill": "dim-top-width",
+                "value": "900"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "autosave-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimensions-incomplete",
+      "url": "/measure-flow?state=dimensions-incomplete",
+      "scenario": "measure-flow.dimensions-incomplete",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimension-warning",
+      "url": "/measure-flow?state=dimension-warning",
+      "scenario": "measure-flow.dimension-warning",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "proceed-anyway-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "proceed-anyway-button"
+              }
+            ],
+            "waitFor": "proceed-anyway-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos",
+      "url": "/measure-flow?state=photos",
+      "scenario": "measure-flow.photos",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-incomplete",
+      "url": "/measure-flow?state=photos-incomplete",
+      "scenario": "measure-flow.photos-incomplete",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-partial",
+      "url": "/measure-flow?state=photos-partial",
+      "scenario": "measure-flow.photos-partial",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-consent-pending",
+      "url": "/measure-flow?state=photos-consent-pending",
+      "scenario": "measure-flow.photos-consent-pending",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-other-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-other-method-button"
+              }
+            ],
+            "waitFor": "consent-other-method-sheet"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "written-record",
+      "url": "/measure-flow?state=written-record",
+      "scenario": "measure-flow.written-record",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "proposal",
+      "url": "/measure-flow?state=proposal",
+      "scenario": "measure-flow.proposal",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "change-reason-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "change-product-button"
+              }
+            ],
+            "waitFor": "change-reason-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "quote",
+      "url": "/measure-flow?state=quote",
+      "scenario": "measure-flow.quote",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "extra-work-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "add-extra-work-button"
+              }
+            ],
+            "waitFor": "extra-work-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submit-confirm",
+      "url": "/measure-flow?state=submit-confirm",
+      "scenario": "measure-flow.submit-confirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submit-reconfirm",
+      "url": "/measure-flow?state=submit-reconfirm",
+      "scenario": "measure-flow.submit-reconfirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submitted",
+      "url": "/measure-flow?state=submitted",
+      "scenario": "measure-flow.submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submit-queued",
+      "url": "/measure-flow?state=submit-queued",
+      "scenario": "measure-flow.submit-queued",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "measure-stopped",
+      "url": "/measure-flow?state=measure-stopped",
+      "scenario": "measure-flow.measure-stopped",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "loading",
+      "url": "/measure-flow?state=loading",
+      "scenario": "measure-flow.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "error",
+      "url": "/measure-flow?state=error",
+      "scenario": "measure-flow.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline",
+      "url": "/measure-flow?state=offline",
+      "scenario": "measure-flow.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline-consent",
+      "url": "/measure-flow?state=offline-consent",
+      "scenario": "measure-flow.offline-consent",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline-submit",
+      "url": "/measure-flow?state=offline-submit",
+      "scenario": "measure-flow.offline-submit",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "default",
+      "url": "/install-flow?state=default",
+      "scenario": "install-flow.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "damage-report-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "report-damage-button"
+              }
+            ],
+            "waitFor": "damage-report-sheet"
+          }
+        },
+        {
+          "id": "stop-install-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "stop-install-button"
+              }
+            ],
+            "waitFor": "stop-install-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "url": "/install-flow?state=consent-again",
+      "scenario": "install-flow.consent-again",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              }
+            ],
+            "waitFor": "consent-method-sheet"
+          }
+        },
+        {
+          "id": "consent-qr-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-qr"
+              }
+            ],
+            "waitFor": "consent-qr-dialog"
+          }
+        },
+        {
+          "id": "consent-sms-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-sms"
+              },
+              {
+                "fill": "consent-phone-input",
+                "value": "01012345678"
+              }
+            ],
+            "waitFor": "consent-sms-sheet"
+          }
+        },
+        {
+          "id": "consent-assist-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-assist"
+              }
+            ],
+            "waitFor": "consent-assist-dialog"
+          }
+        },
+        {
+          "id": "consent-decline-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-decline"
+              }
+            ],
+            "waitFor": "consent-decline-dialog"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-paper"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-waiting",
+      "url": "/install-flow?state=consent-waiting",
+      "scenario": "install-flow.consent-waiting",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-other-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-other-method-button"
+              }
+            ],
+            "waitFor": "consent-other-method-sheet"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-agreed",
+      "url": "/install-flow?state=consent-agreed",
+      "scenario": "install-flow.consent-agreed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-partial",
+      "url": "/install-flow?state=consent-partial",
+      "scenario": "install-flow.consent-partial",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-refused",
+      "url": "/install-flow?state=consent-refused",
+      "scenario": "install-flow.consent-refused",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "written-record",
+      "url": "/install-flow?state=written-record",
+      "scenario": "install-flow.written-record",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "photos-consent-pending",
+      "url": "/install-flow?state=photos-consent-pending",
+      "scenario": "install-flow.photos-consent-pending",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-other-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-other-method-button"
+              }
+            ],
+            "waitFor": "consent-other-method-sheet"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos-partial",
+      "url": "/install-flow?state=before-photos-partial",
+      "scenario": "install-flow.before-photos-partial",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "after-photos-partial",
+      "url": "/install-flow?state=after-photos-partial",
+      "scenario": "install-flow.after-photos-partial",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "product-damage",
+      "url": "/install-flow?state=product-damage",
+      "scenario": "install-flow.product-damage",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-reported",
+      "url": "/install-flow?state=damage-reported",
+      "scenario": "install-flow.damage-reported",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "visit-handling-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "choose-handling-button"
+              }
+            ],
+            "waitFor": "visit-handling-sheet"
+          }
+        },
+        {
+          "id": "resident-confirm-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "choose-handling-button"
+              },
+              {
+                "click": "handling-continue-option"
+              }
+            ],
+            "waitFor": "resident-confirm-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-continue-disabled",
+      "url": "/install-flow?state=damage-continue-disabled",
+      "scenario": "install-flow.damage-continue-disabled",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "visit-handling-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "choose-handling-button"
+              }
+            ],
+            "waitFor": "visit-handling-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-hold",
+      "url": "/install-flow?state=damage-hold",
+      "scenario": "install-flow.damage-hold",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "install-stopped",
+      "url": "/install-flow?state=install-stopped",
+      "scenario": "install-flow.install-stopped",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos",
+      "url": "/install-flow?state=before-photos",
+      "scenario": "install-flow.before-photos",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos-incomplete",
+      "url": "/install-flow?state=before-photos-incomplete",
+      "scenario": "install-flow.before-photos-incomplete",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos-guide",
+      "url": "/install-flow?state=before-photos-guide",
+      "scenario": "install-flow.before-photos-guide",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "after-photos",
+      "url": "/install-flow?state=after-photos",
+      "scenario": "install-flow.after-photos",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "after-photos-incomplete",
+      "url": "/install-flow?state=after-photos-incomplete",
+      "scenario": "install-flow.after-photos-incomplete",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "video",
+      "url": "/install-flow?state=video",
+      "scenario": "install-flow.video",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "submit-confirm",
+      "url": "/install-flow?state=submit-confirm",
+      "scenario": "install-flow.submit-confirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "submitted",
+      "url": "/install-flow?state=submitted",
+      "scenario": "install-flow.submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "submit-queued",
+      "url": "/install-flow?state=submit-queued",
+      "scenario": "install-flow.submit-queued",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "url": "/install-flow?state=as-consent",
+      "scenario": "install-flow.as-consent",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              }
+            ],
+            "waitFor": "consent-method-sheet"
+          }
+        },
+        {
+          "id": "consent-qr-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-qr"
+              }
+            ],
+            "waitFor": "consent-qr-dialog"
+          }
+        },
+        {
+          "id": "consent-sms-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-sms"
+              },
+              {
+                "fill": "consent-phone-input",
+                "value": "01012345678"
+              }
+            ],
+            "waitFor": "consent-sms-sheet"
+          }
+        },
+        {
+          "id": "consent-assist-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-assist"
+              }
+            ],
+            "waitFor": "consent-assist-dialog"
+          }
+        },
+        {
+          "id": "consent-decline-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-decline"
+              }
+            ],
+            "waitFor": "consent-decline-dialog"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-consent-button"
+              },
+              {
+                "click": "method-paper"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-reused",
+      "url": "/install-flow?state=as-consent-reused",
+      "scenario": "install-flow.as-consent-reused",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-new-consent-button"
+              }
+            ],
+            "waitFor": "consent-method-sheet"
+          }
+        },
+        {
+          "id": "consent-decline-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "decline-this-time-button"
+              }
+            ],
+            "waitFor": "consent-decline-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-waiting",
+      "url": "/install-flow?state=as-consent-waiting",
+      "scenario": "install-flow.as-consent-waiting",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-other-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-other-method-button"
+              }
+            ],
+            "waitFor": "consent-other-method-sheet"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-consent-pending",
+      "url": "/install-flow?state=as-photos-consent-pending",
+      "scenario": "install-flow.as-photos-consent-pending",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-other-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-other-method-button"
+              }
+            ],
+            "waitFor": "consent-other-method-sheet"
+          }
+        },
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-written-record",
+      "url": "/install-flow?state=as-written-record",
+      "scenario": "install-flow.as-written-record",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-symptom-note",
+      "url": "/install-flow?state=as-symptom-note",
+      "scenario": "install-flow.as-symptom-note",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-before-photos",
+      "url": "/install-flow?state=as-before-photos",
+      "scenario": "install-flow.as-before-photos",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-note",
+      "url": "/install-flow?state=as-note",
+      "scenario": "install-flow.as-note",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-after-photos",
+      "url": "/install-flow?state=as-after-photos",
+      "scenario": "install-flow.as-after-photos",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-incomplete",
+      "url": "/install-flow?state=as-photos-incomplete",
+      "scenario": "install-flow.as-photos-incomplete",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-partial",
+      "url": "/install-flow?state=as-photos-partial",
+      "scenario": "install-flow.as-photos-partial",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-out-of-warranty",
+      "url": "/install-flow?state=as-out-of-warranty",
+      "scenario": "install-flow.as-out-of-warranty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "ops-check-handling-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "request-ops-check-button"
+              }
+            ],
+            "waitFor": "ops-check-handling-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-hold",
+      "url": "/install-flow?state=as-hold",
+      "scenario": "install-flow.as-hold",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-submit-confirm",
+      "url": "/install-flow?state=as-submit-confirm",
+      "scenario": "install-flow.as-submit-confirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-submitted",
+      "url": "/install-flow?state=as-submitted",
+      "scenario": "install-flow.as-submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-offline-submit",
+      "url": "/install-flow?state=as-offline-submit",
+      "scenario": "install-flow.as-offline-submit",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-submit-queued",
+      "url": "/install-flow?state=as-submit-queued",
+      "scenario": "install-flow.as-submit-queued",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "loading",
+      "url": "/install-flow?state=loading",
+      "scenario": "install-flow.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "error",
+      "url": "/install-flow?state=error",
+      "scenario": "install-flow.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline",
+      "url": "/install-flow?state=offline",
+      "scenario": "install-flow.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline-consent",
+      "url": "/install-flow?state=offline-consent",
+      "scenario": "install-flow.offline-consent",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "consent-paper-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "consent-paper-button"
+              }
+            ],
+            "waitFor": "consent-paper-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline-submit",
+      "url": "/install-flow?state=offline-submit",
+      "scenario": "install-flow.offline-submit",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "default",
+      "url": "/opk-camera?state=default",
+      "scenario": "opk-camera.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "loading",
+      "url": "/opk-camera?state=loading",
+      "scenario": "opk-camera.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "error",
+      "url": "/opk-camera?state=error",
+      "scenario": "opk-camera.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "locked",
+      "url": "/opk-camera?state=locked",
+      "scenario": "opk-camera.locked",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "storage-full",
+      "url": "/opk-camera?state=storage-full",
+      "scenario": "opk-camera.storage-full",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "processing",
+      "url": "/opk-camera?state=processing",
+      "scenario": "opk-camera.processing",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "mask-failed",
+      "url": "/opk-camera?state=mask-failed",
+      "scenario": "opk-camera.mask-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "review",
+      "url": "/opk-camera?state=review",
+      "scenario": "opk-camera.review",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "mask-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "mask-region"
+              }
+            ],
+            "waitFor": "mask-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "opk-camera",
+      "state": "video-recording",
+      "url": "/opk-camera?state=video-recording",
+      "scenario": "opk-camera.video-recording",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "offline",
+      "url": "/opk-camera?state=offline",
+      "scenario": "opk-camera.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "terms",
+      "url": "/signup-review?state=terms",
+      "scenario": "signup-review.terms",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "default",
+      "url": "/signup-review?state=default",
+      "scenario": "signup-review.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "business",
+      "url": "/signup-review?state=business",
+      "scenario": "signup-review.business",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "upload-business-doc-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "verifying",
+      "url": "/signup-review?state=verifying",
+      "scenario": "signup-review.verifying",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "verify-failed",
+      "url": "/signup-review?state=verify-failed",
+      "scenario": "signup-review.verify-failed",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reupload-doc-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "training",
+      "url": "/signup-review?state=training",
+      "scenario": "signup-review.training",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "upload-training-doc-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "account",
+      "url": "/signup-review?state=account",
+      "scenario": "signup-review.account",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "bank-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "bank-select-button"
+              }
+            ],
+            "waitFor": "bank-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "company-member",
+      "url": "/signup-review?state=company-member",
+      "scenario": "signup-review.company-member",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "region",
+      "url": "/signup-review?state=region",
+      "scenario": "signup-review.region",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "region-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "region-select-button"
+              }
+            ],
+            "waitFor": "region-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "confirm",
+      "url": "/signup-review?state=confirm",
+      "scenario": "signup-review.confirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "reviewing",
+      "url": "/signup-review?state=reviewing",
+      "scenario": "signup-review.reviewing",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "needs-fix",
+      "url": "/signup-review?state=needs-fix",
+      "scenario": "signup-review.needs-fix",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "resubmit-upload-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "rejected",
+      "url": "/signup-review?state=rejected",
+      "scenario": "signup-review.rejected",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "approved",
+      "url": "/signup-review?state=approved",
+      "scenario": "signup-review.approved",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "loading",
+      "url": "/signup-review?state=loading",
+      "scenario": "signup-review.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "error",
+      "url": "/signup-review?state=error",
+      "scenario": "signup-review.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "offline",
+      "url": "/signup-review?state=offline",
+      "scenario": "signup-review.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "default",
+      "url": "/schedule?state=default",
+      "scenario": "schedule.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "month-picker-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "month-title-button"
+              }
+            ],
+            "waitFor": "month-picker-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "schedule",
+      "state": "loading",
+      "url": "/schedule?state=loading",
+      "scenario": "schedule.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "empty",
+      "url": "/schedule?state=empty",
+      "scenario": "schedule.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "error",
+      "url": "/schedule?state=error",
+      "scenario": "schedule.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "offline",
+      "url": "/schedule?state=offline",
+      "scenario": "schedule.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "pre-approval",
+      "url": "/schedule?state=pre-approval",
+      "scenario": "schedule.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "rest-day",
+      "url": "/schedule?state=rest-day",
+      "scenario": "schedule.rest-day",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "default",
+      "url": "/job-list?state=default",
+      "scenario": "job-list.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "filter-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "filter-button"
+              }
+            ],
+            "waitFor": "filter-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-list",
+      "state": "loading",
+      "url": "/job-list?state=loading",
+      "scenario": "job-list.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "empty",
+      "url": "/job-list?state=empty",
+      "scenario": "job-list.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "tab-done",
+      "url": "/job-list?state=tab-done",
+      "scenario": "job-list.tab-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "tab-gave-up",
+      "url": "/job-list?state=tab-gave-up",
+      "scenario": "job-list.tab-gave-up",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "error",
+      "url": "/job-list?state=error",
+      "scenario": "job-list.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "offline",
+      "url": "/job-list?state=offline",
+      "scenario": "job-list.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "pre-approval",
+      "url": "/job-list?state=pre-approval",
+      "scenario": "job-list.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "default",
+      "url": "/settlement?state=default",
+      "scenario": "settlement.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "period-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "period-select-button"
+              }
+            ],
+            "waitFor": "period-sheet"
+          }
+        },
+        {
+          "id": "pay-rule-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-rule-info-button"
+              }
+            ],
+            "waitFor": "pay-rule-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "settlement",
+      "state": "on-hold",
+      "url": "/settlement?state=on-hold",
+      "scenario": "settlement.on-hold",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "company",
+      "url": "/settlement?state=company",
+      "scenario": "settlement.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "loading",
+      "url": "/settlement?state=loading",
+      "scenario": "settlement.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "empty",
+      "url": "/settlement?state=empty",
+      "scenario": "settlement.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "error",
+      "url": "/settlement?state=error",
+      "scenario": "settlement.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "offline",
+      "url": "/settlement?state=offline",
+      "scenario": "settlement.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "pre-approval",
+      "url": "/settlement?state=pre-approval",
+      "scenario": "settlement.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "default",
+      "url": "/settlement-detail?state=default",
+      "scenario": "settlement-detail.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "deduction-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "deduction-help-button"
+              }
+            ],
+            "waitFor": "deduction-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "paid",
+      "url": "/settlement-detail?state=paid",
+      "scenario": "settlement-detail.paid",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "on-hold",
+      "url": "/settlement-detail?state=on-hold",
+      "scenario": "settlement-detail.on-hold",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "company",
+      "url": "/settlement-detail?state=company",
+      "scenario": "settlement-detail.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "loading",
+      "url": "/settlement-detail?state=loading",
+      "scenario": "settlement-detail.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "error",
+      "url": "/settlement-detail?state=error",
+      "scenario": "settlement-detail.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "offline",
+      "url": "/settlement-detail?state=offline",
+      "scenario": "settlement-detail.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "default",
+      "url": "/training?state=default",
+      "scenario": "training.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "training-apply-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "apply-training-button"
+              }
+            ],
+            "waitFor": "training-apply-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "training",
+      "state": "loading",
+      "url": "/training?state=loading",
+      "scenario": "training.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "empty",
+      "url": "/training?state=empty",
+      "scenario": "training.empty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "training-apply-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "apply-training-button"
+              }
+            ],
+            "waitFor": "training-apply-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "training",
+      "state": "error",
+      "url": "/training?state=error",
+      "scenario": "training.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "offline",
+      "url": "/training?state=offline",
+      "scenario": "training.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "pre-approval",
+      "url": "/training?state=pre-approval",
+      "scenario": "training.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "needs-fix",
+      "url": "/training?state=needs-fix",
+      "scenario": "training.needs-fix",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "applied",
+      "url": "/training?state=applied",
+      "scenario": "training.applied",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "apply-cancel-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-apply-button"
+              }
+            ],
+            "waitFor": "apply-cancel-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "training",
+      "state": "apply-done",
+      "url": "/training?state=apply-done",
+      "scenario": "training.apply-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "default",
+      "url": "/notifications?state=default",
+      "scenario": "notifications.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "notification-action-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "notification-more-button"
+              }
+            ],
+            "waitFor": "notification-action-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "notifications",
+      "state": "loading",
+      "url": "/notifications?state=loading",
+      "scenario": "notifications.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "empty",
+      "url": "/notifications?state=empty",
+      "scenario": "notifications.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "error",
+      "url": "/notifications?state=error",
+      "scenario": "notifications.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "offline",
+      "url": "/notifications?state=offline",
+      "scenario": "notifications.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "pre-approval",
+      "url": "/notifications?state=pre-approval",
+      "scenario": "notifications.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "default",
+      "url": "/issue-report?state=default",
+      "scenario": "issue-report.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "loading",
+      "url": "/issue-report?state=loading",
+      "scenario": "issue-report.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "empty",
+      "url": "/issue-report?state=empty",
+      "scenario": "issue-report.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "error",
+      "url": "/issue-report?state=error",
+      "scenario": "issue-report.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "offline",
+      "url": "/issue-report?state=offline",
+      "scenario": "issue-report.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail",
+      "url": "/issue-report?state=as-detail",
+      "scenario": "issue-report.as-detail",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "as-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "as-accept-button"
+              }
+            ],
+            "waitFor": "as-slot-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "company-as-detail",
+      "url": "/issue-report?state=company-as-detail",
+      "scenario": "issue-report.company-as-detail",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "as-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "as-accept-button"
+              }
+            ],
+            "waitFor": "as-slot-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail-warranty",
+      "url": "/issue-report?state=as-detail-warranty",
+      "scenario": "issue-report.as-detail-warranty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "as-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "as-accept-button"
+              }
+            ],
+            "waitFor": "as-slot-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-accepting",
+      "url": "/issue-report?state=as-accepting",
+      "scenario": "issue-report.as-accepting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-accepted",
+      "url": "/issue-report?state=as-accepted",
+      "scenario": "issue-report.as-accepted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-fail-taken",
+      "url": "/issue-report?state=as-fail-taken",
+      "scenario": "issue-report.as-fail-taken",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-form",
+      "url": "/issue-report?state=opinion-form",
+      "scenario": "issue-report.opinion-form",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "issue-type-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "issue-type-select"
+              }
+            ],
+            "waitFor": "issue-type-sheet"
+          }
+        },
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "opinion-input",
+                "value": "메모"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-submitted",
+      "url": "/issue-report?state=opinion-submitted",
+      "scenario": "issue-report.opinion-submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "default",
+      "url": "/my-page?state=default",
+      "scenario": "my-page.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "logout-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "logout-button"
+              }
+            ],
+            "waitFor": "logout-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "my-page",
+      "state": "company",
+      "url": "/my-page?state=company",
+      "scenario": "my-page.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "pre-approval",
+      "url": "/my-page?state=pre-approval",
+      "scenario": "my-page.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "new-master",
+      "url": "/my-page?state=new-master",
+      "scenario": "my-page.new-master",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "pending-submit",
+      "url": "/my-page?state=pending-submit",
+      "scenario": "my-page.pending-submit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "logout-pending-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "logout-button"
+              }
+            ],
+            "waitFor": "logout-pending-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "my-page",
+      "state": "loading",
+      "url": "/my-page?state=loading",
+      "scenario": "my-page.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "error",
+      "url": "/my-page?state=error",
+      "scenario": "my-page.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "offline",
+      "url": "/my-page?state=offline",
+      "scenario": "my-page.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "default",
+      "url": "/activity-settings?state=default",
+      "scenario": "activity-settings.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "loading",
+      "url": "/activity-settings?state=loading",
+      "scenario": "activity-settings.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "empty",
+      "url": "/activity-settings?state=empty",
+      "scenario": "activity-settings.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "error",
+      "url": "/activity-settings?state=error",
+      "scenario": "activity-settings.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "offline",
+      "url": "/activity-settings?state=offline",
+      "scenario": "activity-settings.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "pre-approval",
+      "url": "/activity-settings?state=pre-approval",
+      "scenario": "activity-settings.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "region-edit",
+      "url": "/activity-settings?state=region-edit",
+      "scenario": "activity-settings.region-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "region-district-pick"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        },
+        {
+          "id": "save-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "region-district-pick"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "save-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "rest-edit",
+      "url": "/activity-settings?state=rest-edit",
+      "scenario": "activity-settings.rest-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-date-pick"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        },
+        {
+          "id": "rest-overlap-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-date-pick-busy"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "rest-overlap-dialog"
+          }
+        },
+        {
+          "id": "save-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-date-pick"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "save-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "notify-edit",
+      "url": "/activity-settings?state=notify-edit",
+      "scenario": "activity-settings.notify-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-time-pick"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        },
+        {
+          "id": "save-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-time-pick"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "save-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-edit",
+      "url": "/activity-settings?state=account-edit",
+      "scenario": "activity-settings.account-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "bank-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "bank-select-button"
+              }
+            ],
+            "waitFor": "bank-sheet"
+          }
+        },
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "account-number-input",
+                "value": "110123456789"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-identity",
+      "url": "/activity-settings?state=account-identity",
+      "scenario": "activity-settings.account-identity",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-verifying",
+      "url": "/activity-settings?state=account-verifying",
+      "scenario": "activity-settings.account-verifying",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-verify-failed",
+      "url": "/activity-settings?state=account-verify-failed",
+      "scenario": "activity-settings.account-verify-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "company",
+      "url": "/activity-settings?state=company",
+      "scenario": "activity-settings.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "permission-guide",
+      "state": "default",
+      "url": "/permission-guide?state=default",
+      "scenario": "permission-guide.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "skip-warning-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "skip-permission-button"
+              }
+            ],
+            "waitFor": "skip-warning-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "permission-guide",
+      "state": "denied",
+      "url": "/permission-guide?state=denied",
+      "scenario": "permission-guide.denied",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "skip-warning-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "skip-permission-button"
+              }
+            ],
+            "waitFor": "skip-warning-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "legal-doc",
+      "state": "default",
+      "url": "/legal-doc?state=default",
+      "scenario": "legal-doc.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "loading",
+      "url": "/legal-doc?state=loading",
+      "scenario": "legal-doc.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "error",
+      "url": "/legal-doc?state=error",
+      "scenario": "legal-doc.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "offline",
+      "url": "/legal-doc?state=offline",
+      "scenario": "legal-doc.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "default",
+      "url": "/app-gate?state=default",
+      "scenario": "app-gate.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "maintenance",
+      "url": "/app-gate?state=maintenance",
+      "scenario": "app-gate.maintenance",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "session-expired",
+      "url": "/app-gate?state=session-expired",
+      "scenario": "app-gate.session-expired",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "account-suspended",
+      "url": "/app-gate?state=account-suspended",
+      "scenario": "app-gate.account-suspended",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-ops-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-ops-button"
+              }
+            ],
+            "waitFor": "call-ops-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "app-gate",
+      "state": "terms-update",
+      "url": "/app-gate?state=terms-update",
+      "scenario": "app-gate.terms-update",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "terms-decline-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "terms-decline-button"
+              }
+            ],
+            "waitFor": "terms-decline-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "notices",
+      "state": "default",
+      "url": "/notices?state=default",
+      "scenario": "notices.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "notice-detail",
+      "url": "/notices?state=notice-detail",
+      "scenario": "notices.notice-detail",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "loading",
+      "url": "/notices?state=loading",
+      "scenario": "notices.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "empty",
+      "url": "/notices?state=empty",
+      "scenario": "notices.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "error",
+      "url": "/notices?state=error",
+      "scenario": "notices.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "offline",
+      "url": "/notices?state=offline",
+      "scenario": "notices.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "default",
+      "url": "/support?state=default",
+      "scenario": "support.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-ops-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-ops-button"
+              }
+            ],
+            "waitFor": "call-ops-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "support",
+      "state": "empty",
+      "url": "/support?state=empty",
+      "scenario": "support.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-form",
+      "url": "/support?state=inquiry-form",
+      "scenario": "support.inquiry-form",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "inquiry-type-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "inquiry-type-select"
+              }
+            ],
+            "waitFor": "inquiry-type-sheet"
+          }
+        },
+        {
+          "id": "inquiry-job-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "inquiry-job-select"
+              }
+            ],
+            "waitFor": "inquiry-job-sheet"
+          }
+        },
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "inquiry-body",
+                "value": "문의 내용"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-submitted",
+      "url": "/support?state=inquiry-submitted",
+      "scenario": "support.inquiry-submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-detail",
+      "url": "/support?state=inquiry-detail",
+      "scenario": "support.inquiry-detail",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "loading",
+      "url": "/support?state=loading",
+      "scenario": "support.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "error",
+      "url": "/support?state=error",
+      "scenario": "support.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "offline",
+      "url": "/support?state=offline",
+      "scenario": "support.offline",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-ops-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-ops-button"
+              }
+            ],
+            "waitFor": "call-ops-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "chat",
+      "state": "default",
+      "url": "/chat?state=default",
+      "scenario": "chat.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "quick-phrase-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quick-phrase-button"
+              }
+            ],
+            "waitFor": "quick-phrase-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "chat",
+      "state": "empty",
+      "url": "/chat?state=empty",
+      "scenario": "chat.empty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "quick-phrase-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quick-phrase-button"
+              }
+            ],
+            "waitFor": "quick-phrase-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "chat",
+      "state": "send-failed",
+      "url": "/chat?state=send-failed",
+      "scenario": "chat.send-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "closed",
+      "url": "/chat?state=closed",
+      "scenario": "chat.closed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "loading",
+      "url": "/chat?state=loading",
+      "scenario": "chat.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "error",
+      "url": "/chat?state=error",
+      "scenario": "chat.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "offline",
+      "url": "/chat?state=offline",
+      "scenario": "chat.offline",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-button"
+              }
+            ],
+            "waitFor": "call-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "default",
+      "url": "/record-view?state=default",
+      "scenario": "record-view.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "photo-viewer-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "photo-tile-front"
+              }
+            ],
+            "waitFor": "photo-viewer-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "install-record",
+      "url": "/record-view?state=install-record",
+      "scenario": "record-view.install-record",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "photo-viewer-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "photo-tile-before-front"
+              }
+            ],
+            "waitFor": "photo-viewer-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "as-record",
+      "url": "/record-view?state=as-record",
+      "scenario": "record-view.as-record",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "photo-viewer-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "photo-tile-as-before"
+              }
+            ],
+            "waitFor": "photo-viewer-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "written-only",
+      "url": "/record-view?state=written-only",
+      "scenario": "record-view.written-only",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "record-view",
+      "state": "loading",
+      "url": "/record-view?state=loading",
+      "scenario": "record-view.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "record-view",
+      "state": "error",
+      "url": "/record-view?state=error",
+      "scenario": "record-view.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "record-view",
+      "state": "offline",
+      "url": "/record-view?state=offline",
+      "scenario": "record-view.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "default",
+      "url": "/app-settings?state=default",
+      "scenario": "app-settings.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "push-blocked",
+      "url": "/app-settings?state=push-blocked",
+      "scenario": "app-settings.push-blocked",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "error",
+      "url": "/app-settings?state=error",
+      "scenario": "app-settings.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "offline",
+      "url": "/app-settings?state=offline",
+      "scenario": "app-settings.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "url": "/withdraw?state=default",
+      "scenario": "withdraw.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "withdraw-reason-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "withdraw-button"
+              }
+            ],
+            "waitFor": "withdraw-reason-sheet"
+          }
+        },
+        {
+          "id": "withdraw-confirm-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "withdraw-button"
+              },
+              {
+                "click": "withdraw-reason-other"
+              }
+            ],
+            "waitFor": "withdraw-confirm-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked",
+      "url": "/withdraw?state=blocked",
+      "scenario": "withdraw.blocked",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked-settlement",
+      "url": "/withdraw?state=blocked-settlement",
+      "scenario": "withdraw.blocked-settlement",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "company",
+      "url": "/withdraw?state=company",
+      "scenario": "withdraw.company",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "notify-manager-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-manager-button"
+              }
+            ],
+            "waitFor": "notify-manager-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "withdraw",
+      "state": "done",
+      "url": "/withdraw?state=done",
+      "scenario": "withdraw.done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "loading",
+      "url": "/withdraw?state=loading",
+      "scenario": "withdraw.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "error",
+      "url": "/withdraw?state=error",
+      "scenario": "withdraw.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "offline",
+      "url": "/withdraw?state=offline",
+      "scenario": "withdraw.offline",
+      "viewport": "mobile"
+    }
+  ]
+}

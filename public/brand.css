@@ -1,0 +1,31 @@
+/* OPK 브랜드 테마 (2026-11-10 개정) — 포인트 주황 #F57231 · 서브 그린 #51B95E · 무채색(그래파이트 #3D4143), 비율 1 : 2 : 7.
+   carrot 램프 = 주황 (500 = #F57231 강조 면·아이콘·선택 / 600 = #C9480F 버튼 배경·주황 글자, 흰 바탕 4.75:1).
+   green 램프 = 서브 그린 (500 = #51B95E 면·그래픽 / 600 = 의미 그래픽 3:1 / 700 = #2E7D38 그린 글자 5.11:1 → SEED positive 의미 토큰이 700 을 참조). */
+:root,
+:root[data-seed-color-mode="light-only"],
+:root [data-seed-color-mode="light-only"] {
+  --seed-color-palette-carrot-100: #fff1ea;
+  --seed-color-palette-carrot-200: #ffe2d3;
+  --seed-color-palette-carrot-300: #ffc8ad;
+  --seed-color-palette-carrot-400: #ffa074;
+  --seed-color-palette-carrot-500: #f57231;
+  --seed-color-palette-carrot-600: #c9480f;
+  --seed-color-palette-carrot-700: #a63a0b;
+  --seed-color-palette-carrot-800: #832e0a;
+  --seed-color-palette-carrot-900: #5e2209;
+  --seed-color-palette-carrot-1000: #3a1506;
+  --seed-color-palette-green-100: #eef8ef;
+  --seed-color-palette-green-200: #daf0dd;
+  --seed-color-palette-green-300: #b5e1ba;
+  --seed-color-palette-green-400: #86cd8f;
+  --seed-color-palette-green-500: #51b95e;
+  --seed-color-palette-green-600: #3c9c49;
+  --seed-color-palette-green-700: #2e7d38;
+  --seed-color-palette-green-800: #23632c;
+  --seed-color-palette-green-900: #184720;
+  --seed-color-palette-green-1000: #0e2b13;
+  /* 주의(warning)는 노랑 계열 + 아이콘(▲) + 문구 병행. 글자는 흰 바탕 AA 가 되도록 한 단계 진하게(yellow-700 4.1:1 → 800 6.4:1) */
+  --seed-color-fg-warning: var(--seed-color-palette-yellow-800);
+  /* 서체 — Pretendard Variable(OFL 오픈소스)을 맨 앞에. Windows 에서 Segoe UI 로 떨어지지 않게 한다 */
+  --seed-font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+}

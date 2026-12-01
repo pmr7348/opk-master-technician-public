@@ -1,0 +1,4833 @@
+{
+  "version": 1,
+  "screens": {
+    "login": {
+      "splash": {
+        "brand-logo": "OPK MASTER 기사 앱"
+      },
+      "default": {
+        "top-bar-title": "로그인",
+        "title": "휴대폰 번호를 알려 주세요",
+        "description": "문자로 인증번호를 보내 드려요",
+        "phone-input.label": "휴대폰 번호",
+        "phone-input.placeholder": "숫자만 입력해 주세요",
+        "legal-note": "계속하면 이용약관과 개인정보 처리방침에 동의한 것으로 봅니다",
+        "send-code": "인증번호 받기",
+        "welcome-title": "기사님, 반가워요",
+        "welcome-description": "OPK 설치 기사님 전용 앱이에요. 휴대폰 번호 하나로 시작해요",
+        "login-help": "로그인이 안 되나요?",
+        "login-help-sheet": {
+          "title": "로그인이 안 되나요?",
+          "description": "상황에 맞는 방법을 골라 주세요",
+          "option.number-changed": "휴대폰 번호가 바뀌었어요",
+          "option.no-code": "인증번호가 오지 않아요",
+          "option.other": "그 밖의 문제가 있어요",
+          "number-changed-guide": "번호를 바꾼 경우 운영팀이 본인 확인을 도와 드려요",
+          "call-ops": "운영팀에 전화하기",
+          "close": "닫기"
+        },
+        "legal-note-linked": "계속하면 {terms}과 {privacy}에 동의한 것으로 봅니다",
+        "legal-terms": "이용약관",
+        "legal-privacy": "개인정보 처리방침"
+      },
+      "code-sent": {
+        "top-bar-title": "로그인",
+        "title": "문자로 받은 인증번호를 입력해 주세요",
+        "description": "{phone} 번호로 보냈어요",
+        "code-input.label": "인증번호 6자리",
+        "timer": "{time} 남았어요",
+        "resend-code-button": "인증번호 다시 받기",
+        "resend-toast": "인증번호를 다시 보냈어요",
+        "verify-code": "로그인하기"
+      },
+      "code-failed": {
+        "top-bar-title": "로그인",
+        "title": "인증번호가 달라요",
+        "problem-banner": "문자로 받은 숫자를 다시 확인해 주세요",
+        "retry-code": "다시 입력하기"
+      },
+      "not-registered": {
+        "top-bar-title": "로그인",
+        "title": "아직 가입 전인 번호예요",
+        "description": "OPK 교육을 마친 기사님이라면 가입부터 도와 드릴게요",
+        "start-signup": "가입 시작하기"
+      },
+      "loading": {
+        "title": "인증번호를 확인하고 있어요"
+      },
+      "error": {
+        "title": "로그인하지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "로그인하려면 인터넷이 필요해요",
+        "description": "연결을 확인하면 이어서 할 수 있어요"
+      }
+    },
+    "home": {
+      "default": {
+        "greeting": "{name} 기사님, 안녕하세요",
+        "rest-toggle.on": "오늘 주문 받기",
+        "rest-toggle.off": "오늘 주문 받기",
+        "rest-toast": "오늘은 쉬어요. 새 주문 알림은 멈춰요",
+        "rest-toast-on": "오늘 주문을 받아요",
+        "today-title": "오늘 일정",
+        "order-title": "새 주문",
+        "todo-title": "해야 할 일",
+        "settlement-title": "이번 달 정산",
+        "order-meta": "{work} · {area} · {distance}km",
+        "todo.quote-unsent": "견적을 아직 보내지 못했어요",
+        "todo.reschedule": "일정 변경 요청에 답해 주세요",
+        "todo.document": "서류를 보완해 주세요",
+        "settlement.scheduled": "받을 돈 {amount}원",
+        "settlement.paid": "받은 돈 {amount}원",
+        "open-job-detail": "작업 보기",
+        "open-offer-preview": "주문 보고 정하기",
+        "open-install-offer": "시공 제안 보기",
+        "open-as-request": "점검 요청 보기",
+        "open-failed-submit": "다시 보내기",
+        "rest-toggle.aria": "오늘 주문 받기",
+        "today-schedule-row.title": "{time} {work}",
+        "today-schedule-row.meta": "{area} · {door}",
+        "today-schedule-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "todo-row.meta": "{area} · {work}",
+        "todo-row.aria": "{title}, {area} {work}. 작업 상세에서 처리하기",
+        "today-schedule-row.remaining": "{left} 뒤에 시작해요",
+        "today-schedule-row.none": "오늘 잡힌 일정이 없어요",
+        "new-order-row.title": "{work} · {area}",
+        "new-order-row.meta": "{door} · {distance}km",
+        "new-order-row.deadline": "{time} 남음",
+        "new-order-row.payout": "받을 돈 {amount}원",
+        "new-order-row.aria": "새 {work} 주문, {area}, {door}, 받을 돈 {amount}원, {time} 남음. 주문 보고 정하기",
+        "new-order-row.none": "새로 온 주문이 없어요",
+        "todo-row.none": "지금 처리할 일이 없어요",
+        "month-settlement-summary.amount": "{amount}원",
+        "month-settlement-summary.next-pay": "다음 지급일은 {date}이에요",
+        "month-settlement-summary.aria": "이번 달 받을 돈 {amount}원, 받은 돈 {paid}원. 정산 보기",
+        "month-settlement-summary.none": "이번 달 정산 내역이 아직 없어요",
+        "install-offer-row.title": "{area} 시공 제안이 왔어요",
+        "install-offer-row.meta": "{work} · {door} · {time} 남음",
+        "install-offer-row.aria": "{area} 시공 제안, {work}, {door}, {time} 남음. 시공 제안 보기",
+        "as-request-row.title": "{area} 시공 후 점검 요청이 왔어요",
+        "as-request-row.meta": "{work} · {door} · {time} 남음",
+        "as-request-row.aria": "{area} 시공 후 점검 요청, {work}, {door}, {time} 남음. 점검 요청 보기",
+        "todo.quote-kept": "견적을 보관했어요",
+        "todo-row.kept-meta": "연결되면 자동으로 보내요"
+      },
+      "loading": {
+        "title": "오늘 일정을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "오늘은 잡힌 일정이 없어요",
+        "description": "새 주문이 오면 바로 알려 드릴게요",
+        "open-schedule": "다른 날 일정 보기",
+        "new-order-row.none": "새로 온 주문이 없어요",
+        "todo-row.none": "지금 처리할 일이 없어요",
+        "month-settlement-summary.none": "이번 달 정산 내역이 아직 없어요",
+        "today-schedule-row.none": "다른 날 일정은 일정 탭에서 볼 수 있어요"
+      },
+      "error": {
+        "title": "홈을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 내용이에요. 새 주문은 연결되면 보여요",
+        "open-job-detail": "작업 보기",
+        "today-schedule-row.title": "{time} {work}",
+        "today-schedule-row.meta": "{area} · {door}",
+        "today-schedule-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "todo-row.meta": "{area} · {work}",
+        "todo-row.aria": "{title}, {area} {work}. 작업 상세에서 처리하기",
+        "new-order-row.title": "{work} · {area}",
+        "new-order-row.meta": "{door} · {distance}km",
+        "new-order-row.deadline": "연결되면 남은 시간을 알려 드려요",
+        "new-order-row.payout": "받을 돈 {amount}원",
+        "new-order-row.aria": "새 {work} 주문, {area}, {door}, 받을 돈 {amount}원. 연결되면 남은 시간을 알려 드려요",
+        "month-settlement-summary.amount": "{amount}원",
+        "month-settlement-summary.aria": "이번 달 받을 돈 {amount}원. 마지막으로 불러온 내용이에요"
+      },
+      "pre-approval": {
+        "title": "승인되면 새 주문을 받을 수 있어요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기",
+        "today-schedule-row.none": "승인되면 일정이 여기에 보여요",
+        "new-order-row.none": "승인되면 새 주문이 여기로 와요",
+        "todo-row.none": "지금 처리할 일이 없어요",
+        "month-settlement-summary.none": "첫 작업을 마치면 정산이 쌓여요"
+      },
+      "resting": {
+        "title": "오늘은 쉬는 중이에요",
+        "description": "쉬는 동안에는 새 주문 알림이 오지 않아요",
+        "turn-on-receiving": "오늘 주문 받기 켜기",
+        "open-job-detail": "작업 보기",
+        "today-schedule-row.title": "{time} {work}",
+        "today-schedule-row.meta": "{area} · {door}",
+        "today-schedule-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "todo-row.meta": "{area} · {work}",
+        "todo-row.aria": "{title}, {area} {work}. 작업 상세에서 처리하기",
+        "today-schedule-row.none": "오늘 잡힌 일정이 없어요",
+        "new-order-row.none": "오늘 주문 받기를 켜면 여기에 보여요",
+        "todo-row.none": "지금 처리할 일이 없어요",
+        "month-settlement-summary.amount": "{amount}원",
+        "month-settlement-summary.aria": "이번 달 받을 돈 {amount}원, 받은 돈 {paid}원. 정산 보기"
+      },
+      "company": {
+        "greeting": "{name} 기사님, 안녕하세요",
+        "settlement.count": "이번 달 {count}건을 마쳤어요",
+        "company-note": "정산은 {company}에서 받아요",
+        "order-title": "새 주문",
+        "open-job-detail": "작업 보기",
+        "open-offer-preview": "주문 보고 정하기",
+        "open-install-offer": "시공 제안 보기",
+        "open-as-request": "점검 요청 보기",
+        "open-failed-submit": "다시 보내기",
+        "today-schedule-row.title": "{time} {work}",
+        "today-schedule-row.meta": "{area} · {door}",
+        "today-schedule-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "todo-row.meta": "{area} · {work}",
+        "todo-row.aria": "{title}, {area} {work}. 작업 상세에서 처리하기",
+        "today-schedule-row.none": "오늘 잡힌 일정이 없어요",
+        "new-order-row.title": "{work} · {area}",
+        "new-order-row.meta": "{door} · {distance}km",
+        "new-order-row.deadline": "{time} 남음",
+        "new-order-row.aria": "새 {work} 주문, {area}, {door}, {time} 남음. {company} 대신 수락할지 정하기",
+        "new-order-row.none": "새로 온 주문이 없어요",
+        "todo-row.none": "지금 처리할 일이 없어요",
+        "month-settlement-summary.count": "이번 달 {count}건을 마쳤어요",
+        "month-settlement-summary.aria": "이번 달 {count}건을 마쳤어요. 정산은 {company}에서 받아요"
+      },
+      "push-blocked": {
+        "greeting": "{name} 기사님, 안녕하세요",
+        "rest-toggle.on": "오늘 주문 받기",
+        "rest-toggle.off": "오늘 주문 받기",
+        "rest-toast": "오늘은 쉬어요. 새 주문 알림은 멈춰요",
+        "rest-toast-on": "오늘 주문을 받아요",
+        "today-title": "오늘 일정",
+        "order-title": "새 주문",
+        "todo-title": "해야 할 일",
+        "settlement-title": "이번 달 정산",
+        "order-meta": "{work} · {area} · {distance}km",
+        "todo.quote-unsent": "견적을 아직 보내지 못했어요",
+        "todo.reschedule": "일정 변경 요청에 답해 주세요",
+        "todo.document": "서류를 보완해 주세요",
+        "settlement.scheduled": "받을 돈 {amount}원",
+        "settlement.paid": "받은 돈 {amount}원",
+        "open-job-detail": "작업 보기",
+        "open-offer-preview": "주문 보고 정하기",
+        "open-install-offer": "시공 제안 보기",
+        "open-as-request": "점검 요청 보기",
+        "open-failed-submit": "다시 보내기",
+        "rest-toggle.aria": "오늘 주문 받기",
+        "today-schedule-row.title": "{time} {work}",
+        "today-schedule-row.meta": "{area} · {door}",
+        "today-schedule-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "todo-row.meta": "{area} · {work}",
+        "todo-row.aria": "{title}, {area} {work}. 작업 상세에서 처리하기",
+        "today-schedule-row.remaining": "{left} 뒤에 시작해요",
+        "today-schedule-row.none": "오늘 잡힌 일정이 없어요",
+        "new-order-row.title": "{work} · {area}",
+        "new-order-row.meta": "{door} · {distance}km",
+        "new-order-row.deadline": "{time} 남음",
+        "new-order-row.payout": "받을 돈 {amount}원",
+        "new-order-row.aria": "새 {work} 주문, {area}, {door}, 받을 돈 {amount}원, {time} 남음. 주문 보고 정하기",
+        "new-order-row.none": "새로 온 주문이 없어요",
+        "todo-row.none": "지금 처리할 일이 없어요",
+        "month-settlement-summary.amount": "{amount}원",
+        "month-settlement-summary.next-pay": "다음 지급일은 {date}이에요",
+        "month-settlement-summary.aria": "이번 달 받을 돈 {amount}원, 받은 돈 {paid}원. 정산 보기",
+        "month-settlement-summary.none": "이번 달 정산 내역이 아직 없어요",
+        "install-offer-row.title": "{area} 시공 제안이 왔어요",
+        "install-offer-row.meta": "{work} · {door} · {time} 남음",
+        "install-offer-row.aria": "{area} 시공 제안, {work}, {door}, {time} 남음. 시공 제안 보기",
+        "as-request-row.title": "{area} 시공 후 점검 요청이 왔어요",
+        "as-request-row.meta": "{work} · {door} · {time} 남음",
+        "as-request-row.aria": "{area} 시공 후 점검 요청, {work}, {door}, {time} 남음. 점검 요청 보기",
+        "push-blocked-banner": "기기 알림이 꺼져 있어 새 주문을 못 받아요",
+        "open-push-settings": "알림 설정 열기",
+        "todo.quote-kept": "견적을 보관했어요",
+        "todo-row.kept-meta": "연결되면 자동으로 보내요"
+      }
+    },
+    "offer-preview": {
+      "default": {
+        "top-bar-title": "새 주문",
+        "title-line1": "{area} · {distance}km",
+        "title": "{work} 주문이 왔어요",
+        "title-aria": "{area}, {distance}킬로미터, {work} 주문이 왔어요",
+        "title-meta": "{work-kind} · {housing}",
+        "deadline-header": "{time} 남음",
+        "deadline-note": "안에 정해 주세요",
+        "order-meta": "{area} · {distance}km",
+        "payout-label": "수락하면 이만큼 받아요",
+        "payout-amount": "{amount}원",
+        "payout-formula": "고객 결제 {gross}원에서 수수료 {fee}원을 뺀 금액이에요",
+        "payout-formula-short": "고객 결제 {gross}원 − 수수료 {fee}원",
+        "slots-title": "고객이 원하는 방문 날짜",
+        "slots-hint": "가능한 날짜를 하나 골라 주세요",
+        "slot-clash-badge": "내 일정과 겹쳐요",
+        "slot-clash-reason": "그날 {time}에 다른 일정이 있어요. 골라도 되지만 시간을 한 번 더 확인해 주세요",
+        "work-title": "작업 내용",
+        "work-hint": "철거 · 고객 사진도 있어요",
+        "row.door": "문 종류",
+        "row.size": "문 크기",
+        "row.remove": "기존 문",
+        "row.housing": "집 형태",
+        "row.remove-yes": "철거가 필요해요",
+        "row.remove-no": "철거 없이 설치해요",
+        "photos-title": "고객이 보낸 사진이에요",
+        "photos-hint": "사진을 누르면 크게 볼 수 있어요",
+        "photo-alt": "고객이 보낸 {place} 문틀 사진",
+        "address-note": "자세한 주소는 수락한 뒤에 알려 드려요",
+        "decline-note": "수락하면 고객에게 바로 예약이 확정돼요. 거절해도 불이익은 없어요",
+        "accept-and-pick-slot": "수락하고 방문 날짜 고르기",
+        "accept-and-pick-slot-short": "수락하기",
+        "propose-sheet-open": "다른 날짜를 제안할게요",
+        "dismiss": "닫기",
+        "slot-sheet": {
+          "title": "언제 갈 수 있는지 골라 주세요",
+          "description": "수락하면 고객에게 바로 예약이 확정돼요",
+          "confirm-title": "{dateTime}로 수락할까요?",
+          "confirm-description": "수락하면 고객에게 바로 예약이 확정돼요",
+          "confirm": "{date}로 수락하기",
+          "disabled": "날짜를 골라 주세요",
+          "change": "날짜 바꾸기",
+          "close": "닫기"
+        },
+        "propose-sheet": {
+          "title": "다른 날짜를 제안할게요",
+          "description": "원하는 날짜를 고르면 고객에게 제안이 가요. 고객이 동의하면 예약이 확정돼요",
+          "confirm": "제안하고 수락하기",
+          "close": "닫기"
+        },
+        "customer-photo-dialog": {
+          "title": "고객이 올린 사진",
+          "description": "현장 상태를 미리 볼 수 있어요",
+          "counter": "{n}/{total}",
+          "alt": "고객이 올린 현장 사진 {n}",
+          "close": "닫기"
+        }
+      },
+      "accepting": {
+        "title": "수락하고 있어요",
+        "description": "잠시만 기다려 주세요",
+        "accept-busy": "수락하는 중"
+      },
+      "loading": {
+        "title": "주문을 불러오고 있어요",
+        "accept-disabled": "주문을 불러오는 중이에요"
+      },
+      "error": {
+        "title": "주문을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "수락하려면 인터넷이 필요해요. 연결되면 다시 눌러 주세요",
+        "accept-disabled": "연결되면 수락할 수 있어요"
+      },
+      "company": {
+        "top-bar-title": "새 주문",
+        "title-line1": "{area} · {distance}km",
+        "title": "{work} 주문이 왔어요",
+        "title-aria": "{area}, {distance}킬로미터, {work} 주문이 왔어요",
+        "title-meta": "{work-kind} · {housing}",
+        "deadline-header": "{time} 남음",
+        "deadline-note": "안에 정해 주세요",
+        "order-meta": "{area} · {distance}km",
+        "slots-title": "고객이 원하는 방문 날짜",
+        "slots-hint": "가능한 날짜를 하나 골라 주세요",
+        "slot-clash-badge": "내 일정과 겹쳐요",
+        "slot-clash-reason": "그날 {time}에 다른 일정이 있어요. 골라도 되지만 시간을 한 번 더 확인해 주세요",
+        "work-title": "작업 내용",
+        "work-hint": "철거 · 고객 사진도 있어요",
+        "row.door": "문 종류",
+        "row.size": "문 크기",
+        "row.remove": "기존 문",
+        "row.housing": "집 형태",
+        "row.remove-yes": "철거가 필요해요",
+        "row.remove-no": "철거 없이 설치해요",
+        "photos-title": "고객이 보낸 사진이에요",
+        "photos-hint": "사진을 누르면 크게 볼 수 있어요",
+        "photo-alt": "고객이 보낸 {place} 문틀 사진",
+        "address-note": "자세한 주소는 수락한 뒤에 알려 드려요",
+        "decline-note": "수락하면 고객에게 바로 예약이 확정돼요. 거절해도 불이익은 없어요",
+        "accept-and-pick-slot": "수락하고 방문 날짜 고르기",
+        "accept-and-pick-slot-short": "수락하기",
+        "propose-sheet-open": "다른 날짜를 제안할게요",
+        "dismiss": "닫기",
+        "slot-sheet": {
+          "title": "언제 갈 수 있는지 골라 주세요",
+          "description": "수락하면 고객에게 바로 예약이 확정돼요",
+          "confirm-title": "{company} 대신 {dateTime}로 수락할까요?",
+          "confirm-description": "수락하면 고객에게 바로 예약이 확정돼요. 일정은 {company}에서 바꿀 수 있어요",
+          "confirm": "{date}로 대신 수락하기",
+          "disabled": "날짜를 골라 주세요",
+          "change": "날짜 바꾸기",
+          "close": "닫기"
+        },
+        "propose-sheet": {
+          "title": "다른 날짜를 제안할게요",
+          "description": "원하는 날짜를 고르면 고객에게 제안이 가요. 고객이 동의하면 예약이 확정돼요",
+          "confirm": "제안하고 수락하기",
+          "close": "닫기"
+        },
+        "state-note": "{company} 소속으로 받는 주문이에요",
+        "payout-note": "정산은 {company}에서 받아요",
+        "accept-on-behalf-and-pick-slot": "대신 수락하고 날짜 고르기",
+        "accept-on-behalf-and-pick-slot-short": "대신 수락하기",
+        "customer-photo-dialog": {
+          "title": "고객이 올린 사진",
+          "description": "현장 상태를 미리 볼 수 있어요",
+          "counter": "{n}/{total}",
+          "alt": "고객이 올린 현장 사진 {n}",
+          "close": "닫기"
+        }
+      },
+      "success": {
+        "deadline-header": "수락 완료",
+        "top-bar-title": "수락한 작업",
+        "title": "{date} 방문으로 수락했어요",
+        "toast": "고객에게 알림을 보냈어요",
+        "payout-label": "이 작업으로 {amount}원을 받아요",
+        "payout-formula": "고객 결제 {gross}원에서 수수료 {fee}원을 뺀 금액이에요",
+        "payout-formula-short": "고객 결제 {gross}원 − 수수료 {fee}원",
+        "slots-title": "정해진 방문 날짜",
+        "slot-clash-reason": "그날 {time}에 다른 일정이 있어요. 겹치지 않는지 한 번 더 확인해 주세요",
+        "next-note": "이어서 할 일은 작업 상세에서 확인할 수 있어요",
+        "open-job-detail": "작업 상세 보기",
+        "go-home": "홈으로"
+      },
+      "fail-taken": {
+        "title": "아쉽게도 다른 기사님이 먼저 수락했어요",
+        "description": "다음 주문이 오면 바로 알려 드릴게요",
+        "close-offer": "닫기"
+      },
+      "fail-limit": {
+        "title": "진행 중인 작업이 많아요",
+        "description": "진행 중인 작업을 먼저 끝내 주세요. 한 번에 {max}건까지 받을 수 있어요",
+        "open-job-list": "작업 목록 보기"
+      },
+      "fail-resting": {
+        "title": "오늘 주문 받기가 꺼져 있어요",
+        "description": "켜면 이 주문을 바로 수락할 수 있어요",
+        "turn-on-receiving": "오늘 주문 받기 켜기"
+      },
+      "fail-region": {
+        "title": "고객이 주소를 바꿔 활동 지역 밖이 됐어요",
+        "description": "이번 주문은 수락할 수 없어요. 활동 지역은 내 활동 설정에서 바꿀 수 있어요",
+        "close-offer": "닫기"
+      },
+      "fail-skill": {
+        "title": "{training} 교육을 마쳐야 이 주문을 받을 수 있어요",
+        "description": "교육을 마치면 다음 주문부터 받을 수 있어요",
+        "apply-training": "교육 신청하기"
+      },
+      "expired": {
+        "title": "주문 마감 시간이 지났어요",
+        "description": "다른 기사님께 주문이 넘어갔어요. 다음 주문을 기다려 주세요",
+        "close-offer": "닫기"
+      }
+    },
+    "job-detail": {
+      "default": {
+        "top-bar-title": "작업 상세",
+        "task-title": "{date} 방문 예정이에요",
+        "task-description": "방문하는 날 아침에 '도착했어요' 버튼이 켜져요",
+        "state-badge": "방문 예정",
+        "section.where": "가는 곳",
+        "section.when": "방문 일정",
+        "section.request": "고객이 요청한 내용",
+        "section.record": "내가 남긴 기록",
+        "section.money": "이 작업으로 받는 돈",
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요",
+        "request-reschedule": "일정 변경 요청",
+        "give-up": "이 작업 포기하기",
+        "contact-ops": "운영팀에 문의하기",
+        "call-button": "고객에게 전화",
+        "reschedule-sheet": {
+          "title": "방문 날짜를 바꿀까요?",
+          "description": "고객에게 요청이 가요. 답이 오기 전까지는 원래 일정이에요",
+          "confirm": "변경 요청 보내기",
+          "close": "닫기",
+          "date-note": "고객이 가능하다고 알려 준 날짜예요"
+        },
+        "give-up-sheet": {
+          "title": "포기하는 이유를 골라 주세요",
+          "description": "방문 전날 전에 포기하면 기록이 남지 않아요. 그 뒤에는 기록이 남아요",
+          "confirm": "다음",
+          "close": "닫기",
+          "reason": {
+            "schedule": "일정이 맞지 않아요",
+            "distance": "거리가 너무 멀어요",
+            "other": "그 밖의 사정이 있어요"
+          }
+        },
+        "give-up-confirm": {
+          "title": "이 작업을 포기할까요?",
+          "description": "포기하면 주문은 다른 기사님을 찾아요. 방문 전날부터는 기록이 남아요",
+          "confirm": "포기하기",
+          "cancel": "계속 진행하기"
+        },
+        "call-popover": {
+          "title": "안심번호로 연결돼요",
+          "description": "고객에게는 기사님 번호가 보이지 않아요",
+          "confirm": "전화 걸기"
+        },
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "방문 예정 · {date}",
+        "open-chat": "채팅하기",
+        "open-record": "내 기록 보기"
+      },
+      "arrival-day": {
+        "task-title": "오늘 방문하는 날이에요",
+        "task-description": "현장에 도착하면 눌러 주세요",
+        "arrive": "도착했어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "오늘 방문 · {date}",
+        "no-show-button": "고객과 연락이 안 돼요",
+        "no-show-sheet": {
+          "title": "고객과 연락이 안 되나요?",
+          "description": "전화해 본 기록과 기다린 시간을 남기면 운영팀이 고객과 연락해요",
+          "attempts.label": "전화해 본 횟수",
+          "attempts.value": "{n}번",
+          "wait.label": "기다린 시간",
+          "wait.value": "{minutes}분",
+          "confirm": "운영팀에 알리기",
+          "close": "닫기"
+        },
+        "state-badge": "오늘 방문"
+      },
+      "measuring": {
+        "task-title": "실측을 하고 있어요",
+        "task-description": "나갔다 와도 하던 곳부터 이어서 할 수 있어요",
+        "state-badge": "실측 진행 중",
+        "resume-measure": "실측 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "실측 중 · {date}"
+      },
+      "quote-waiting": {
+        "task-title": "고객이 견적을 확인하고 있어요",
+        "task-description": "고객이 결제하면 시공을 먼저 제안해 드려요",
+        "state-badge": "고객 결제 대기",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "결제 대기 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "submit-pending": {
+        "task-title": "견적을 보관했어요",
+        "state-badge": "보관됨",
+        "state-note": "인터넷이 연결되면 자동으로 보내요",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보관됨 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "submit-failed": {
+        "task-title": "견적을 보내지 못했어요",
+        "problem-banner": "연결이 불안정했어요. 입력한 내용은 그대로 있어요",
+        "resend-submit": "다시 보내기",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보내지 못함 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "전송 안 됨"
+      },
+      "submit-reconfirm": {
+        "task-title": "견적 금액을 다시 확인해 주세요",
+        "problem-banner": "고객에게 안내한 금액과 달라졌어요",
+        "amount-compare": "이전 {before}원 → 지금 {after}원",
+        "reconfirm-quote": "바뀐 금액 확인하기",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "금액 확인 필요 · {date}",
+        "section.where": "작업한 곳",
+        "amount-diff.up": "{diff}원 늘었어요",
+        "amount-diff.down": "{diff}원 줄었어요",
+        "state-badge": "금액 확인 필요"
+      },
+      "submit-cancelled": {
+        "task-title": "이 견적은 취소됐어요",
+        "task-description": "주문이 취소돼서 견적을 보낼 수 없어요. 다른 작업을 확인해 보세요",
+        "open-job-list": "작업 목록 보기",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보내기 취소 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "전송 안 됨"
+      },
+      "install-offer": {
+        "task-title": "시공도 맡아 주실래요?",
+        "task-description": "고객이 견적을 결제했어요. 기사님께 먼저 제안해 드려요",
+        "deadline-note": "시간이 지나면 다른 기사님께 넘어가요",
+        "accept-install-and-pick-slot": "시공 수락하고 날짜 고르기",
+        "pass-install": "이번 시공은 넘길게요",
+        "install-slot-sheet": {
+          "title": "시공할 날짜를 골라 주세요",
+          "description": "수락하면 고객에게 바로 시공 일정이 확정돼요",
+          "confirm": "{date}로 수락하기",
+          "disabled": "날짜를 골라 주세요",
+          "close": "닫기"
+        },
+        "pass-confirm": {
+          "title": "이번 시공은 넘길까요?",
+          "description": "넘겨도 불이익은 없어요. 다른 기사님께 제안이 넘어가요",
+          "confirm": "넘기기",
+          "cancel": "다시 볼게요"
+        },
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "시공 제안 · {time} 남음",
+        "section.where": "작업한 곳",
+        "row.install-date-note": "시공 날짜는 수락할 때 골라요",
+        "state-badge": "시공 제안"
+      },
+      "install-offer-expired": {
+        "task-title": "시공 제안 시간이 지났어요",
+        "task-description": "다른 기사님께 제안이 넘어갔어요. 실측 대가는 정산에서 확인할 수 있어요",
+        "open-job-list": "작업 목록 보기",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "제안 마감",
+        "section.where": "작업한 곳",
+        "state-badge": "마감됨"
+      },
+      "company-install-offer": {
+        "task-title": "시공을 {company} 대신 수락할 수 있어요",
+        "task-description": "수락하면 시공 일정이 바로 확정돼요",
+        "deadline-note": "{time} 안에 정해 주세요",
+        "accept-install-on-behalf-and-pick-slot": "대신 수락하고 날짜 고르기",
+        "notify-manager-toast": "관리자에게 알렸어요",
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "notify-manager": "관리자에게 알리기",
+        "notify-manager.aria": "관리자에게 이 시공 제안을 알려요",
+        "collapsing-header.line2": "시공 제안 · {time} 남음",
+        "section.where": "작업한 곳",
+        "row.install-date-note": "시공 날짜는 수락할 때 골라요",
+        "state-badge": "시공 제안"
+      },
+      "install-accepting": {
+        "task-title": "시공 일정을 확정하고 있어요",
+        "task-description": "잠시만 기다려 주세요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "수락 중",
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요",
+        "state-badge": "일정 확정 중"
+      },
+      "product-preparing": {
+        "task-title": "제품을 준비하고 있어요",
+        "task-description": "준비가 끝나면 알려 드릴게요",
+        "state-badge": "제품 준비 중",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "제품 준비 중",
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요"
+      },
+      "install-scheduled": {
+        "task-title": "{date} 시공 예정이에요",
+        "task-description": "시공하는 날 아침에 '도착했어요' 버튼이 켜져요",
+        "state-badge": "시공 예정",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "시공 예정 · {date}",
+        "request-reschedule": "일정 변경 요청",
+        "reschedule-sheet": {
+          "title": "방문 날짜를 바꿀까요?",
+          "description": "고객에게 요청이 가요. 답이 오기 전까지는 원래 일정이에요",
+          "confirm": "변경 요청 보내기",
+          "close": "닫기",
+          "date-note": "고객이 가능하다고 알려 준 날짜예요"
+        },
+        "call-button": "고객에게 전화",
+        "call-popover": {
+          "title": "안심번호로 연결돼요",
+          "description": "고객에게는 기사님 번호가 보이지 않아요",
+          "confirm": "전화 걸기"
+        },
+        "give-up": "이 작업 포기하기",
+        "give-up-sheet": {
+          "title": "포기하는 이유를 골라 주세요",
+          "description": "방문 전날 전에 포기하면 기록이 남지 않아요. 그 뒤에는 기록이 남아요",
+          "confirm": "다음",
+          "close": "닫기",
+          "reason": {
+            "schedule": "일정이 맞지 않아요",
+            "distance": "거리가 너무 멀어요",
+            "other": "그 밖의 사정이 있어요"
+          }
+        },
+        "give-up-confirm": {
+          "title": "이 작업을 포기할까요?",
+          "description": "포기하면 주문은 다른 기사님을 찾아요. 방문 전날부터는 기록이 남아요",
+          "confirm": "포기하기",
+          "cancel": "계속 진행하기"
+        },
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요"
+      },
+      "install-arrival-day": {
+        "task-title": "오늘 시공하는 날이에요",
+        "task-description": "현장에 도착하면 눌러 주세요",
+        "arrive-install": "도착했어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "오늘 시공 · {date}",
+        "no-show-button": "고객과 연락이 안 돼요",
+        "no-show-sheet": {
+          "title": "고객과 연락이 안 되나요?",
+          "description": "전화해 본 기록과 기다린 시간을 남기면 운영팀이 고객과 연락해요",
+          "attempts.label": "전화해 본 횟수",
+          "attempts.value": "{n}번",
+          "wait.label": "기다린 시간",
+          "wait.value": "{minutes}분",
+          "confirm": "운영팀에 알리기",
+          "close": "닫기"
+        },
+        "state-badge": "오늘 시공"
+      },
+      "install-scheduled-reschedule": {
+        "task-title": "고객이 시공 날짜를 바꿔 달라고 했어요",
+        "task-description": "가능한지 답해 주세요. 답하기 전까지는 원래 일정이에요",
+        "reply-reschedule": "가능한지 답하기",
+        "reschedule-reply-sheet": {
+          "title": "바뀐 날짜로 가능한가요?",
+          "description": "고객이 원하는 날짜는 {date}예요",
+          "accept": "가능해요",
+          "decline": "어려워요",
+          "close": "닫기"
+        },
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "일정 변경 중 · {date}",
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요",
+        "state-badge": "시공 예정"
+      },
+      "reschedule-requested": {
+        "task-title": "날짜 변경을 요청했어요",
+        "task-description": "답을 기다려요. 그 전까지는 원래 일정이에요",
+        "cancel-request": "요청 취소하기",
+        "reschedule-cancel-dialog": {
+          "title": "변경 요청을 취소할까요?",
+          "description": "취소하면 원래 일정 그대로 진행해요",
+          "confirm": "요청 취소",
+          "cancel": "그대로 두기"
+        },
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "변경 요청 중 · {date}",
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요",
+        "state-badge": "일정 변경 요청"
+      },
+      "installing": {
+        "task-title": "시공을 하고 있어요",
+        "task-description": "나갔다 와도 하던 곳부터 이어서 할 수 있어요",
+        "state-badge": "시공 진행 중",
+        "resume-install": "시공 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "시공 중 · {date}"
+      },
+      "confirm-waiting": {
+        "task-title": "고객이 시공을 확인하고 있어요",
+        "task-description": "확인하면 정산이 시작돼요. 7일이 지나면 자동으로 확인돼요",
+        "state-badge": "고객 확인 대기",
+        "row.address": "주소",
+        "row.date": "시공한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "고객 확인 대기 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "install-submit-pending": {
+        "task-title": "시공 기록을 보관했어요",
+        "state-badge": "보관됨",
+        "state-note": "인터넷이 연결되면 자동으로 보내요",
+        "row.address": "주소",
+        "row.date": "시공한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보관됨 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "install-submit-failed": {
+        "task-title": "시공 기록을 보내지 못했어요",
+        "problem-banner": "연결이 불안정했어요. 찍은 사진과 기록은 그대로 있어요",
+        "resend-submit": "다시 보내기",
+        "row.address": "주소",
+        "row.date": "시공한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보내지 못함 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "전송 안 됨"
+      },
+      "install-submit-cancelled": {
+        "task-title": "이 주문은 취소됐어요",
+        "task-description": "취소된 주문이라 시공 기록을 보낼 수 없어요",
+        "open-job-list": "작업 목록 보기",
+        "row.address": "주소",
+        "row.date": "시공한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보내기 취소 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "전송 안 됨"
+      },
+      "done": {
+        "task-title": "시공을 마쳤어요",
+        "task-description": "수고하셨어요, 기사님. 정산 일정은 정산에서 확인하세요",
+        "result-number": "이 작업으로 {amount}원을 받아요",
+        "view-settlement": "정산 보기",
+        "row.address": "주소",
+        "row.date": "시공한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "완료 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "시공 완료"
+      },
+      "company-done": {
+        "task-title": "시공을 마쳤어요",
+        "task-description": "수고하셨어요, 기사님. 정산은 {company}에서 받아요",
+        "result-number": "이번 달 {count}건을 마쳤어요",
+        "view-completed-count": "완료한 작업 보기",
+        "row.address": "주소",
+        "row.date": "시공한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "collapsing-header.line2": "완료 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "시공 완료"
+      },
+      "as-scheduled": {
+        "task-title": "{date} 시공 후 점검 예정이에요",
+        "task-description": "점검하는 날 아침에 '도착했어요' 버튼이 켜져요",
+        "state-badge": "점검 예정",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "점검 예정 · {date}",
+        "request-reschedule": "일정 변경 요청",
+        "reschedule-sheet": {
+          "title": "방문 날짜를 바꿀까요?",
+          "description": "고객에게 요청이 가요. 답이 오기 전까지는 원래 일정이에요",
+          "confirm": "변경 요청 보내기",
+          "close": "닫기",
+          "date-note": "고객이 가능하다고 알려 준 날짜예요"
+        },
+        "call-button": "고객에게 전화",
+        "call-popover": {
+          "title": "안심번호로 연결돼요",
+          "description": "고객에게는 기사님 번호가 보이지 않아요",
+          "confirm": "전화 걸기"
+        },
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요"
+      },
+      "as-arrival-day": {
+        "task-title": "오늘 점검하는 날이에요",
+        "task-description": "현장에 도착하면 눌러 주세요",
+        "arrive-as": "도착했어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "오늘 점검 · {date}",
+        "no-show-button": "고객과 연락이 안 돼요",
+        "no-show-sheet": {
+          "title": "고객과 연락이 안 되나요?",
+          "description": "전화해 본 기록과 기다린 시간을 남기면 운영팀이 고객과 연락해요",
+          "attempts.label": "전화해 본 횟수",
+          "attempts.value": "{n}번",
+          "wait.label": "기다린 시간",
+          "wait.value": "{minutes}분",
+          "confirm": "운영팀에 알리기",
+          "close": "닫기"
+        },
+        "state-badge": "오늘 점검"
+      },
+      "as-in-progress": {
+        "task-title": "점검을 하고 있어요",
+        "task-description": "나갔다 와도 하던 곳부터 이어서 할 수 있어요",
+        "state-badge": "점검 진행 중",
+        "resume-as": "점검 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "점검 중 · {date}"
+      },
+      "as-submit-pending": {
+        "task-title": "점검 기록을 보관했어요",
+        "state-badge": "보관됨",
+        "state-note": "인터넷이 연결되면 자동으로 보내요",
+        "row.address": "주소",
+        "row.date": "점검한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보관됨 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "as-submit-failed": {
+        "task-title": "점검 기록을 보내지 못했어요",
+        "problem-banner": "연결이 불안정했어요. 찍은 사진과 기록은 그대로 있어요",
+        "resend-submit": "다시 보내기",
+        "row.address": "주소",
+        "row.date": "점검한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보내지 못함 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "전송 안 됨"
+      },
+      "as-submit-cancelled": {
+        "task-title": "이 점검 요청은 취소됐어요",
+        "task-description": "취소돼서 점검 기록을 보낼 수 없어요",
+        "open-job-list": "작업 목록 보기",
+        "row.address": "주소",
+        "row.date": "점검한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보내기 취소 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "전송 안 됨"
+      },
+      "as-done": {
+        "task-title": "점검을 마쳤어요",
+        "task-description": "수고하셨어요, 기사님. 정산 일정은 정산에서 확인하세요",
+        "result-number": "이 작업으로 {amount}원을 받아요",
+        "view-settlement": "정산 보기",
+        "row.address": "주소",
+        "row.date": "점검한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "점검 완료 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "점검 완료"
+      },
+      "as-done-warranty": {
+        "task-title": "점검을 마쳤어요",
+        "task-description": "보증 기간 안의 점검이라 따로 정산되는 금액은 없어요",
+        "state-badge": "보증 점검 · 정산 없음",
+        "open-job-list": "작업 목록 보기",
+        "row.address": "주소",
+        "row.date": "점검한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "보증 점검 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "company-as-done": {
+        "task-title": "점검을 마쳤어요",
+        "task-description": "정산은 {company}에서 받아요",
+        "result-number": "이번 달 {count}건을 마쳤어요",
+        "view-completed-count": "완료한 작업 보기",
+        "row.address": "주소",
+        "row.date": "점검한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "collapsing-header.line2": "점검 완료 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "점검 완료"
+      },
+      "flag-reschedule": {
+        "flag-banner": "일정 변경 요청이 있어요",
+        "task-title": "고객이 방문 날짜를 바꿔 달라고 했어요",
+        "task-description": "가능한지 답해 주세요. 답하기 전까지는 원래 일정이에요",
+        "reply-reschedule": "가능한지 답하기",
+        "reschedule-reply-sheet": {
+          "title": "바뀐 날짜로 가능한가요?",
+          "description": "고객이 원하는 날짜는 {date}예요",
+          "accept": "가능해요",
+          "decline": "어려워요",
+          "close": "닫기"
+        },
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "일정 답변 필요 · {date}",
+        "row.address-hidden": "자세한 주소는 방문 전날부터 보여요",
+        "state-badge": "일정 변경 요청"
+      },
+      "flag-dispute": {
+        "flag-banner": "이 작업의 정산만 잠시 보류돼요",
+        "task-title": "이 작업에 문제 접수가 들어왔어요",
+        "task-description": "의견을 남기면 운영팀이 함께 살펴봐요",
+        "write-opinion": "의견 쓰기",
+        "row.address": "주소",
+        "row.date": "방문한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "확인 필요 · {date}",
+        "section.where": "작업한 곳",
+        "state-badge": "정산 보류"
+      },
+      "flag-ops-check": {
+        "flag-banner": "운영팀이 확인하고 있어요",
+        "task-title": "확인이 끝날 때까지 기다려 주세요",
+        "task-description": "끝나면 알려 드릴게요. 궁금한 점은 운영팀에 물어보세요",
+        "contact-ops": "운영팀에 문의하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "운영팀 확인 중 · {date}",
+        "state-badge": "운영팀 확인 중"
+      },
+      "flag-consent-refused": {
+        "flag-banner": "고객님이 촬영을 원하지 않았어요",
+        "task-title": "사진 대신 서면으로 기록해요",
+        "task-description": "서면 기록으로 실측을 이어서 할 수 있어요",
+        "resume-measure": "실측 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "촬영 동의 거부 · {date}",
+        "state-badge": "동의 거절됨"
+      },
+      "abandoned": {
+        "task-title": "이 작업은 포기했어요",
+        "task-description": "주문은 다시 다른 기사님을 찾고 있어요",
+        "state-badge": "포기함",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "포기함"
+      },
+      "loading": {
+        "title": "작업 정보를 불러오고 있어요"
+      },
+      "error": {
+        "title": "작업 정보를 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "저장해 둔 내용을 보여 드려요",
+        "disabled-reason": "포기와 일정 변경은 연결되면 할 수 있어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "인터넷 끊김 · {date}"
+      },
+      "offline-arrival-day": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "오늘 방문하는 날이에요",
+        "description": "도착은 기기에 기록해 두고, 연결되면 보내요",
+        "arrive": "도착했어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "오늘 방문 · {date}",
+        "no-show-button": "고객과 연락이 안 돼요",
+        "no-show-sheet": {
+          "title": "고객과 연락이 안 되나요?",
+          "description": "전화해 본 기록과 기다린 시간을 남기면 운영팀이 고객과 연락해요",
+          "attempts.label": "전화해 본 횟수",
+          "attempts.value": "{n}번",
+          "wait.label": "기다린 시간",
+          "wait.value": "{minutes}분",
+          "confirm": "운영팀에 알리기",
+          "close": "닫기",
+          "offline-note": "연결되면 보내요"
+        },
+        "state-badge": "오늘 방문"
+      },
+      "offline-measuring": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "실측을 하고 있어요",
+        "description": "입력한 내용은 기기에 저장돼요",
+        "resume-measure": "실측 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "실측 중 · {date}",
+        "state-badge": "실측 진행 중"
+      },
+      "offline-install-arrival-day": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "오늘 시공하는 날이에요",
+        "description": "도착은 기기에 기록해 두고, 연결되면 보내요",
+        "arrive-install": "도착했어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "오늘 시공 · {date}",
+        "no-show-button": "고객과 연락이 안 돼요",
+        "no-show-sheet": {
+          "title": "고객과 연락이 안 되나요?",
+          "description": "전화해 본 기록과 기다린 시간을 남기면 운영팀이 고객과 연락해요",
+          "attempts.label": "전화해 본 횟수",
+          "attempts.value": "{n}번",
+          "wait.label": "기다린 시간",
+          "wait.value": "{minutes}분",
+          "confirm": "운영팀에 알리기",
+          "close": "닫기",
+          "offline-note": "연결되면 보내요"
+        },
+        "state-badge": "오늘 시공"
+      },
+      "offline-installing": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "시공을 하고 있어요",
+        "description": "찍은 사진은 기기에 저장돼요",
+        "resume-install": "시공 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "시공 중 · {date}",
+        "state-badge": "시공 진행 중"
+      },
+      "offline-as-arrival-day": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "오늘 점검하는 날이에요",
+        "description": "도착은 기기에 기록해 두고, 연결되면 보내요",
+        "arrive-as": "도착했어요",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "오늘 점검 · {date}",
+        "no-show-button": "고객과 연락이 안 돼요",
+        "no-show-sheet": {
+          "title": "고객과 연락이 안 되나요?",
+          "description": "전화해 본 기록과 기다린 시간을 남기면 운영팀이 고객과 연락해요",
+          "attempts.label": "전화해 본 횟수",
+          "attempts.value": "{n}번",
+          "wait.label": "기다린 시간",
+          "wait.value": "{minutes}분",
+          "confirm": "운영팀에 알리기",
+          "close": "닫기",
+          "offline-note": "연결되면 보내요"
+        },
+        "state-badge": "오늘 점검"
+      },
+      "offline-as-in-progress": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "점검을 하고 있어요",
+        "description": "찍은 사진은 기기에 저장돼요",
+        "resume-as": "점검 이어서 하기",
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "collapsing-header.line2": "점검 중 · {date}",
+        "state-badge": "점검 진행 중"
+      },
+      "quote-expired": {
+        "row.address": "주소",
+        "row.date": "실측한 날",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "task-title": "견적 결제 기한이 지났어요",
+        "task-description": "고객이 기한 안에 결제하지 않아 마감됐어요",
+        "measure-fee-note": "실측을 마쳤으니 실측비 {amount}원은 받아요",
+        "state-badge": "마감됨",
+        "open-job-list": "작업 목록 보기",
+        "collapsing-header.line2": "견적 마감 · {date}",
+        "section.where": "작업한 곳"
+      },
+      "cancelled": {
+        "row.address": "주소",
+        "row.date": "방문 날짜",
+        "row.door": "문 종류",
+        "row.request": "요청 내용",
+        "row.record-none": "아직 남긴 기록이 없어요",
+        "job-progress.aria": "{total}단계 중 {n}단계",
+        "row.payout": "받는 돈",
+        "task-title": "고객이 주문을 취소했어요",
+        "task-description": "이 작업은 더 진행하지 않아요. 남긴 기록은 그대로 있어요",
+        "measure-fee-note": "실측을 마쳤으니 실측비 {amount}원은 받아요",
+        "state-badge": "취소됨",
+        "open-job-list": "작업 목록 보기",
+        "collapsing-header.line2": "취소됨 · {date}"
+      }
+    },
+    "measure-flow": {
+      "default": {
+        "top-bar-title": "실측",
+        "step-progress": "{total}단계 중 {n}단계",
+        "step.consent": "촬영 동의",
+        "step.site": "현장 확인",
+        "step.dimensions": "치수",
+        "step.photos": "사진",
+        "step.proposal": "제품 제안",
+        "step.quote": "견적",
+        "title": "먼저 고객님께 촬영 동의를 받아요",
+        "description": "동의를 받아야 사진을 찍을 수 있어요. 문자 · QR 코드 · 종이 중 편한 방법으로 받아요",
+        "request-consent": "촬영 동의 요청하기",
+        "privacy-note": "OPK 카메라로 찍으면 얼굴과 서류는 알아서 가려져요",
+        "consent-method-sheet": {
+          "title": "어떻게 동의를 받을까요?",
+          "description": "고객님이 직접 동의해야 사진을 찍을 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자로 보내기",
+          "assist": "고객님이 휴대폰을 쓰기 어려워요",
+          "decline": "촬영을 원하지 않아요",
+          "close": "닫기",
+          "paper": "종이로 동의 받기"
+        },
+        "consent-qr-dialog": {
+          "title": "고객님 휴대폰으로 QR 코드를 찍어 주세요",
+          "description": "동의하면 자동으로 알려 드려요",
+          "close": "닫기"
+        },
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-assist-dialog": {
+          "title": "휴대폰을 고객님께 건네 주세요",
+          "description": "고객님이 직접 읽고 동의할 수 있는 화면이 열려요",
+          "confirm": "화면 열기",
+          "cancel": "돌아가기"
+        },
+        "consent-decline-dialog": {
+          "title": "고객님이 촬영을 원하지 않으세요?",
+          "description": "사진 대신 서면으로 기록하며 진행할 수 있어요",
+          "confirm": "서면으로 기록하기",
+          "cancel": "돌아가기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        }
+      },
+      "consent-waiting": {
+        "title": "고객님께 동의를 요청했어요",
+        "description": "답이 오면 알려 드릴게요. 기다리는 동안 현장부터 확인할 수 있어요",
+        "continue-without-photos": "현장부터 확인하기",
+        "state-badge": "동의 확인 중",
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-paper-button": "종이로 동의 받기"
+      },
+      "consent-agreed": {
+        "title": "고객님이 동의했어요",
+        "description": "동의한 항목은 사진으로 남길 수 있어요",
+        "state-badge": "동의함",
+        "next-step": "현장 확인하러 가기"
+      },
+      "consent-partial": {
+        "title": "일부만 동의했어요",
+        "description": "동의한 항목만 사진을 찍을 수 있어요. 나머지는 서면으로 남겨요",
+        "state-badge": "일부 동의",
+        "next-step": "현장 확인하러 가기"
+      },
+      "consent-refused": {
+        "title": "고객님이 촬영을 원하지 않아요",
+        "description": "사진 대신 서면으로 기록하며 진행해요",
+        "state-badge": "촬영 거부",
+        "next-step": "현장 확인하러 가기"
+      },
+      "site-check": {
+        "title": "현장 상태를 확인해 주세요",
+        "description": "벽, 천장, 바닥 상태와 철거 · 전기 작업이 필요한지 체크해요",
+        "item.wall": "벽은 어떤 종류인가요?",
+        "item.ceiling": "천장 보강이 필요한가요?",
+        "item.floor": "바닥이 평평한가요?",
+        "item.remove": "기존 문을 철거해야 하나요?",
+        "item.electric": "전기 작업이 필요한가요?",
+        "next-step": "다음",
+        "stop-measure-button": "실측을 중단할게요",
+        "stop-measure-sheet": {
+          "title": "실측을 중단할까요?",
+          "description": "입력한 내용은 저장돼요. 운영팀이 고객과 이야기하고 다음 일정을 알려 드려요",
+          "reason.wall": "벽이 약해서 시공이 어려워요",
+          "reason.reinforce": "보강이 더 필요해요",
+          "reason.electric": "전기 작업이 먼저 필요해요",
+          "reason.other": "그 밖의 현장 사정이 있어요",
+          "confirm": "중단하기",
+          "close": "계속 실측하기"
+        },
+        "check-group-title": "현장 확인 항목"
+      },
+      "site-check-incomplete": {
+        "title": "확인하지 않은 항목이 있어요",
+        "problem-banner": "빠진 {n}개를 확인하면 다음으로 갈 수 있어요",
+        "check-remaining-items": "남은 항목 확인하기"
+      },
+      "dimensions": {
+        "title": "문 크기를 재서 알려 주세요",
+        "description": "위, 가운데, 아래 세 곳의 가로 · 세로를 mm 단위로 입력해요",
+        "point.top": "위",
+        "point.middle": "가운데",
+        "point.bottom": "아래",
+        "field.width": "가로",
+        "field.height": "세로",
+        "autosave-toast": "입력한 값은 자동으로 저장돼요",
+        "next-step": "다음"
+      },
+      "dimensions-incomplete": {
+        "title": "입력하지 않은 크기가 있어요",
+        "problem-banner": "{n}곳을 더 입력하면 다음으로 갈 수 있어요",
+        "enter-remaining-dimensions": "남은 크기 입력하기"
+      },
+      "dimension-warning": {
+        "title": "잰 값이 서로 많이 달라요",
+        "description": "가장 다른 값과 {diff}mm 차이가 나요. 맞는 값이면 그대로 진행해도 돼요",
+        "recheck-dimensions": "다시 재기",
+        "proceed-anyway-sheet": {
+          "title": "그대로 진행할까요?",
+          "description": "잰 값이 맞다면 그대로 가도 돼요. 운영팀이 한 번 더 확인해요",
+          "confirm": "맞아요, 그대로 진행",
+          "cancel": "다시 재기"
+        },
+        "proceed-anyway-button": "그대로 진행하기",
+        "banner": "{point} {field}를 다시 재 주세요",
+        "field-hint.larger": "다른 값보다 {diff}mm 커요",
+        "field-hint.smaller": "다른 값보다 {diff}mm 작아요"
+      },
+      "photos": {
+        "title": "사진을 다 찍었어요",
+        "description": "사진을 누르면 크게 볼 수 있어요. 마음에 안 들면 다시 찍을 수 있어요",
+        "photo-count": "{done} / {total}장",
+        "privacy-note": "얼굴과 서류는 가려진 사진이에요",
+        "next-step": "다음"
+      },
+      "photos-incomplete": {
+        "title": "사진 {left}장만 더 찍어 주세요",
+        "description": "휴대폰으로 찍는 위치를 그림으로 보여 드려요",
+        "photo-count": "{done} / {total}장",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "capture-remaining-photo": "{slot} 사진 찍으러 가기",
+        "disabled-next": "사진을 다 찍으면 다음으로 갈 수 있어요"
+      },
+      "photos-partial": {
+        "title": "동의한 칸만 찍으면 돼요",
+        "description": "잠긴 칸은 고객님이 동의하지 않은 항목이에요. 서면으로 남겨요",
+        "slot-locked": "동의가 필요해요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요"
+      },
+      "photos-consent-pending": {
+        "title": "사진을 찍기 전에 동의가 필요해요",
+        "description": "고객님이 아직 답하지 않았어요. 다른 방법으로 받을 수 있어요",
+        "request-other-method": "다른 방법으로 동의 받기",
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-paper-button": "종이로 동의 받기"
+      },
+      "written-record": {
+        "title": "사진 대신 서면으로 기록해요",
+        "description": "현장 상태와 치수를 글로 남겨 주세요. 운영팀이 확인할 수 있어요",
+        "next-step": "다음",
+        "field.site": "현장 상태",
+        "field.dimensions": "치수",
+        "field.placeholder": "한 줄로 적어 주세요",
+        "disabled-next": "한 칸이라도 적으면 다음으로 갈 수 있어요"
+      },
+      "proposal": {
+        "title": "어떤 문으로 할지 정해요",
+        "description": "고객이 고른 제품이 기본이에요. 바꾸면 이유를 한 줄 남겨 주세요",
+        "next-step": "다음",
+        "change-reason-sheet": {
+          "title": "왜 바꾸시나요?",
+          "description": "한 줄이면 충분해요",
+          "placeholder": "예: 벽 두께 때문에 바꿔요",
+          "confirm": "저장하기",
+          "close": "닫기",
+          "label": "바꾸는 이유"
+        },
+        "change-product-button": "제품 바꾸기",
+        "product-meta": "고객이 고른 제품",
+        "product-state": "확인했어요"
+      },
+      "quote": {
+        "title": "견적을 확인해 주세요",
+        "description": "제품값과 시공비는 자동 계산돼요. 추가 작업만 직접 골라요",
+        "total-label": "고객 결제 금액",
+        "next-step": "다음",
+        "extra-work-sheet": {
+          "title": "추가 작업을 골라 주세요",
+          "description": "고른 작업은 견적에 더해져요",
+          "confirm": "추가하기",
+          "close": "닫기",
+          "option.frame": "문틀 보강",
+          "option.remove": "기존 문 철거",
+          "option.wiring": "전기 배선"
+        },
+        "add-extra-work-button": "추가 작업 넣기",
+        "line.product": "제품값",
+        "line.install": "시공비",
+        "line.extra": "추가 작업"
+      },
+      "submit-confirm": {
+        "title": "견적을 보낼까요?",
+        "description": "보내면 고객에게 견적이 전달돼요. 빠진 곳이 없는지 확인해 주세요",
+        "submit-quote": "견적 보내기",
+        "summary.state.done": "확인했어요",
+        "summary.state.todo": "남았어요",
+        "summary.state.consent": "동의받았어요",
+        "summary.state.site": "확인했어요",
+        "summary.state.dimensions": "모두 쟀어요",
+        "summary.state.photos": "{n}장 찍었어요",
+        "summary.state.proposal": "골랐어요",
+        "summary.state.quote": "{amount}원"
+      },
+      "submit-reconfirm": {
+        "title": "금액이 달라졌어요",
+        "description": "고객에게 안내한 금액과 달라요. 확인하고 새 금액으로 보내 주세요",
+        "amount-compare": "이전 {before}원 → 지금 {after}원",
+        "submit-quote": "새 금액으로 보내기",
+        "amount-diff.up": "{diff}원 늘었어요",
+        "amount-diff.down": "{diff}원 줄었어요"
+      },
+      "submitted": {
+        "title": "견적을 보냈어요",
+        "description": "고객이 결제하면 시공을 먼저 제안해 드려요",
+        "open-job-detail": "작업 상세 보기"
+      },
+      "submit-queued": {
+        "title": "견적을 보관했어요",
+        "description": "연결되면 자동으로 보내요. 앱을 닫아도 괜찮아요",
+        "state-badge": "보관됨",
+        "open-job-detail": "작업 상세 보기"
+      },
+      "loading": {
+        "title": "실측 기록을 불러오고 있어요"
+      },
+      "error": {
+        "title": "실측 기록을 불러오지 못했어요",
+        "description": "입력한 내용은 기기에 남아 있어요. 인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "입력한 내용은 기기에 저장돼요. 연결되면 자동으로 보내요",
+        "next-step": "다음",
+        "title": "끊겨도 계속 입력할 수 있어요",
+        "photos-description": "찍은 사진은 기기에 저장돼요. 연결되면 자동으로 보내요"
+      },
+      "offline-consent": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "인터넷이 없어서 동의를 받을 수 없어요",
+        "description": "종이 동의서로 받을 수 있어요",
+        "switch-to-paper-consent": "종이 동의로 바꾸기",
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        }
+      },
+      "offline-submit": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "견적을 보관해 둘까요?",
+        "description": "지금은 보낼 수 없어요. 보관하면 연결될 때 자동으로 보내요",
+        "queue-quote-submit": "보관해 두기"
+      },
+      "measure-stopped": {
+        "title": "실측을 멈췄어요",
+        "description": "입력한 내용은 저장했어요. 운영팀이 고객과 이야기하고 알려 드릴게요",
+        "state-badge": "운영팀 확인 중",
+        "open-job-detail": "작업 상세 보기"
+      }
+    },
+    "install-flow": {
+      "default": {
+        "top-bar-title": "시공",
+        "step-progress": "{total}단계 중 {n}단계",
+        "step.product": "제품 확인",
+        "step.before": "시공 전 사진",
+        "step.after": "시공 후 사진",
+        "step.video": "작동 영상",
+        "step.submit": "보내기",
+        "title": "제품이 맞게 왔는지 확인해요",
+        "description": "수량과 파손 여부를 확인해 주세요. 파손이 있으면 사진과 함께 신고해요",
+        "item.quantity": "수량이 맞나요?",
+        "item.damage": "파손된 곳이 있나요?",
+        "next-step": "이상 없어요, 다음",
+        "report-damage": "파손이 있어요",
+        "damage-report-sheet": {
+          "title": "파손된 곳을 알려 주세요",
+          "description": "사진과 함께 신고하면 운영팀이 확인해요",
+          "confirm": "신고하기",
+          "close": "닫기"
+        },
+        "as-top-bar-title": "시공 후 점검",
+        "item-meta.quantity": "{door} {count}짝 · 손잡이 세트 {set}개",
+        "item-meta.damage": "문 겉면 · 문틀 · 부품 상자",
+        "damage-type.scratch": "긁힘",
+        "damage-type.crack": "깨짐",
+        "damage-type.dent": "찌그러짐",
+        "stop-install-button": "시공을 못 하겠어요",
+        "stop-install-sheet": {
+          "title": "시공을 중단할까요?",
+          "description": "시공 기록은 저장돼요. 운영팀이 확인하고 알려 드려요",
+          "reason.size": "문 크기가 맞지 않아요",
+          "reason.site": "현장 조건 때문에 시공이 어려워요",
+          "reason.other": "그 밖의 사정이 있어요",
+          "confirm": "중단하기",
+          "close": "계속 시공하기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "check.state": "확인했어요"
+      },
+      "consent-again": {
+        "title": "현장에 계신 분께 촬영 동의를 다시 받아요",
+        "description": "실측 때와 다른 분이면 새로 동의를 받아야 해요",
+        "request-consent": "촬영 동의 요청하기",
+        "consent-method-sheet": {
+          "title": "어떻게 동의를 받을까요?",
+          "description": "고객님이 직접 동의해야 사진을 찍을 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자로 보내기",
+          "assist": "고객님이 휴대폰을 쓰기 어려워요",
+          "decline": "촬영을 원하지 않아요",
+          "close": "닫기",
+          "paper": "종이로 동의 받기"
+        },
+        "consent-qr-dialog": {
+          "title": "고객님 휴대폰으로 QR 코드를 찍어 주세요",
+          "description": "동의하면 자동으로 알려 드려요",
+          "close": "닫기"
+        },
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-assist-dialog": {
+          "title": "휴대폰을 고객님께 건네 주세요",
+          "description": "고객님이 직접 읽고 동의할 수 있는 화면이 열려요",
+          "confirm": "화면 열기",
+          "cancel": "돌아가기"
+        },
+        "consent-decline-dialog": {
+          "title": "고객님이 촬영을 원하지 않으세요?",
+          "description": "사진 대신 서면으로 기록하며 진행할 수 있어요",
+          "confirm": "서면으로 기록하기",
+          "cancel": "돌아가기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "consent-waiting": {
+        "title": "고객님께 동의를 요청했어요",
+        "description": "답이 오면 알려 드릴게요. 기다리는 동안 제품부터 확인할 수 있어요",
+        "continue-without-photos": "먼저 제품부터 확인하기",
+        "state-badge": "동의 확인 중",
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 다시 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-paper-button": "종이로 동의 받기"
+      },
+      "consent-agreed": {
+        "title": "고객님이 동의했어요",
+        "description": "동의한 항목은 사진과 영상으로 남길 수 있어요",
+        "state-badge": "동의함",
+        "next-step": "제품 확인하러 가기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "consent-partial": {
+        "title": "일부만 동의했어요",
+        "description": "동의한 항목만 사진을 찍을 수 있어요. 나머지는 서면으로 남겨요",
+        "state-badge": "일부 동의",
+        "next-step": "제품 확인하러 가기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "consent-refused": {
+        "title": "고객님이 촬영을 원하지 않아요",
+        "description": "사진과 영상 대신 서면으로 기록하며 진행해요",
+        "state-badge": "촬영 거부",
+        "next-step": "제품 확인하러 가기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "written-record": {
+        "title": "사진과 영상 대신 서면으로 기록해요",
+        "description": "시공 전후 상태와 작동 확인을 글로 남겨 주세요",
+        "next-step": "다음",
+        "field.before": "시공 전 상태",
+        "field.after": "시공 후 상태",
+        "field.work": "작동 확인",
+        "field.placeholder": "한 줄로 적어 주세요",
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "disabled-next": "한 칸이라도 적으면 다음으로 갈 수 있어요"
+      },
+      "photos-consent-pending": {
+        "title": "시공을 시작하기 전 사진이 필요해요",
+        "title-after": "시공 후 사진도 동의가 필요해요",
+        "description": "동의를 받거나 서면으로 기록하면 이어서 할 수 있어요",
+        "request-other-method": "다른 방법으로 동의 받기",
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 다시 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-paper-button": "종이로 동의 받기"
+      },
+      "before-photos-partial": {
+        "title": "동의한 칸만 찍으면 돼요",
+        "description": "잠긴 칸은 동의하지 않은 항목이에요. 서면으로 남겨요",
+        "slot-locked": "동의가 필요해요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "after-photos-partial": {
+        "title": "동의한 칸만 찍으면 돼요",
+        "description": "잠긴 칸은 동의하지 않은 항목이에요. 서면으로 남겨요",
+        "slot-locked": "동의가 필요해요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "product-damage": {
+        "title": "파손된 곳을 신고해 주세요",
+        "description": "파손 종류를 고르고 사진을 함께 올려 주세요",
+        "submit-damage-report": "파손 신고하기",
+        "damage-type.scratch": "긁힘",
+        "damage-type.crack": "깨짐",
+        "damage-type.dent": "찌그러짐",
+        "damage-photo-add": "파손된 곳 사진 올리기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "damage-reported": {
+        "title": "파손 신고를 받았어요",
+        "description": "이번 방문을 어떻게 할지 골라 주세요",
+        "choose-visit-handling": "처리 방법 고르기",
+        "visit-handling-sheet": {
+          "title": "이번 방문은 어떻게 할까요?",
+          "description": "보류하면 운영팀이 확인한 뒤에 알려 드려요",
+          "hold": "이번 방문은 보류",
+          "continue": "시공 계속",
+          "continue-disabled": "{type} 파손은 운영팀 확인이 먼저예요",
+          "confirm": "선택하기",
+          "close": "닫기"
+        },
+        "resident-confirm-dialog": {
+          "title": "고객님께 파손 상태를 보여 드렸나요?",
+          "description": "고객님이 확인하고 계속해도 된다고 해야 시공을 이어갈 수 있어요",
+          "confirm": "확인했어요, 계속하기",
+          "cancel": "돌아가기"
+        },
+        "damage-type.scratch": "긁힘",
+        "damage-type.crack": "깨짐",
+        "damage-type.dent": "찌그러짐",
+        "damage-badge": "파손 신고 접수",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "damage-continue-disabled": {
+        "title": "이 파손은 운영팀 확인이 먼저예요",
+        "description": "{type} 파손은 시공을 계속할 수 없어요. 이번 방문은 보류해 주세요",
+        "choose-visit-handling": "처리 방법 보기",
+        "visit-handling-sheet": {
+          "title": "이번 방문은 어떻게 할까요?",
+          "description": "보류하면 운영팀이 확인한 뒤에 알려 드려요",
+          "hold": "이번 방문은 보류",
+          "continue": "시공 계속",
+          "continue-disabled": "{type} 파손은 운영팀 확인이 먼저예요",
+          "confirm": "선택하기",
+          "close": "닫기"
+        },
+        "damage-type.scratch": "긁힘",
+        "damage-type.crack": "깨짐",
+        "damage-type.dent": "찌그러짐",
+        "damage-badge": "파손 신고 접수",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "damage-hold": {
+        "title": "이번 방문은 보류했어요",
+        "description": "운영팀이 확인하고 알려 드릴게요. 그 전까지 시공은 멈춰 주세요",
+        "open-job-detail": "작업 상세로 가기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "before-photos": {
+        "title": "시공 전 사진을 찍어 주세요",
+        "description": "실측 때 사진이 흐리게 겹쳐 보여요. 같은 각도로 맞춰 찍으면 돼요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "before-photos-incomplete": {
+        "title": "시공 전 사진 {left}장만 더 찍어 주세요",
+        "photo-count": "{done} / {total}장",
+        "capture-remaining-photo": "{slot} 사진 찍으러 가기",
+        "disabled-next": "사진을 다 찍으면 다음으로 갈 수 있어요",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "before-photos-guide": {
+        "title": "그림을 보고 같은 각도로 찍어요",
+        "description": "실측 사진이 없어서 그림으로 찍는 위치를 알려 드려요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "after-photos": {
+        "title": "시공 후 사진을 찍어 주세요",
+        "description": "정면, 열린 상태, 닫힌 상태, 부품 가까이 4장이에요",
+        "slot.front": "정면",
+        "slot.open": "열린 상태",
+        "slot.closed": "닫힌 상태",
+        "slot.hardware": "부품 가까이",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "after-photos-incomplete": {
+        "title": "시공 후 사진 {left}장만 더 찍어 주세요",
+        "photo-count": "{done} / {total}장",
+        "capture-remaining-photo": "{slot} 사진 찍으러 가기",
+        "disabled-next": "사진을 다 찍으면 다음으로 갈 수 있어요",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "video": {
+        "title": "문이 작동하는 모습을 영상으로 남겨요",
+        "description": "문을 열고 닫는 모습을 찍어 주세요",
+        "no-audio": "소리 녹음 꺼짐",
+        "next-step": "다음",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "submit-confirm": {
+        "title": "시공 기록을 보낼까요?",
+        "description": "보내면 고객이 시공을 확인해요. 빠진 곳이 없는지 확인해 주세요",
+        "damage-chip": "파손 신고 1건도 함께 보내요",
+        "submit-install": "시공 기록 보내기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "submitted": {
+        "title": "시공 기록을 보냈어요",
+        "description": "고객이 확인하면 정산이 시작돼요. 7일이 지나면 자동으로 확인돼요",
+        "open-job-detail": "작업 상세 보기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "submit-queued": {
+        "title": "시공 기록을 보관했어요",
+        "description": "연결되면 자동으로 보내요. 앱을 닫아도 괜찮아요",
+        "state-badge": "보관됨",
+        "open-job-detail": "작업 상세 보기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-consent": {
+        "title": "현장에 계신 분께 촬영 동의를 받아요",
+        "description": "동의를 받아야 점검 사진을 찍을 수 있어요",
+        "request-consent": "촬영 동의 요청하기",
+        "consent-method-sheet": {
+          "title": "어떻게 동의를 받을까요?",
+          "description": "고객님이 직접 동의해야 사진을 찍을 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자로 보내기",
+          "assist": "고객님이 휴대폰을 쓰기 어려워요",
+          "decline": "촬영을 원하지 않아요",
+          "close": "닫기",
+          "paper": "종이로 동의 받기"
+        },
+        "consent-qr-dialog": {
+          "title": "고객님 휴대폰으로 QR 코드를 찍어 주세요",
+          "description": "동의하면 자동으로 알려 드려요",
+          "close": "닫기"
+        },
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-assist-dialog": {
+          "title": "휴대폰을 고객님께 건네 주세요",
+          "description": "고객님이 직접 읽고 동의할 수 있는 화면이 열려요",
+          "confirm": "화면 열기",
+          "cancel": "돌아가기"
+        },
+        "consent-decline-dialog": {
+          "title": "고객님이 촬영을 원하지 않으세요?",
+          "description": "사진 대신 서면으로 기록하며 진행할 수 있어요",
+          "confirm": "서면으로 기록하기",
+          "cancel": "돌아가기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-consent-reused": {
+        "title": "이전 동의로 촬영할 수 있어요",
+        "description": "{date}에 받은 동의예요. 항목 {n}개가 포함돼 있어요. 고객님께 말로 한 번 확인해 주세요",
+        "next-step": "이 동의로 촬영하기",
+        "re-consent": "새로 동의 받기",
+        "decline-this-time": "이번엔 사진 없이",
+        "consent-method-sheet": {
+          "title": "어떻게 동의를 받을까요?",
+          "description": "고객님이 직접 동의해야 사진을 찍을 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자로 보내기",
+          "assist": "고객님이 휴대폰을 쓰기 어려워요",
+          "decline": "촬영을 원하지 않아요",
+          "close": "닫기",
+          "paper": "종이로 동의 받기"
+        },
+        "consent-decline-dialog": {
+          "title": "고객님이 촬영을 원하지 않으세요?",
+          "description": "사진 대신 서면으로 기록하며 진행할 수 있어요",
+          "confirm": "서면으로 기록하기",
+          "cancel": "돌아가기"
+        },
+        "reused-item": "사진 · 영상 촬영",
+        "state.agreed": "동의했어요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-consent-waiting": {
+        "title": "고객님께 동의를 요청했어요",
+        "description": "답이 오면 알려 드릴게요. 기다리는 동안 증상부터 확인할 수 있어요",
+        "continue-without-photos": "먼저 증상부터 확인하기",
+        "state-badge": "동의 확인 중",
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 다시 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-paper-button": "종이로 동의 받기"
+      },
+      "as-photos-consent-pending": {
+        "title": "조치를 시작하기 전 사진이 필요해요",
+        "description": "동의를 받거나 서면으로 기록하면 이어서 할 수 있어요",
+        "request-other-method": "다른 방법으로 동의 받기",
+        "consent-other-method-sheet": {
+          "title": "다른 방법으로 동의를 받을까요?",
+          "description": "답이 없다면 방법을 바꿔 다시 요청할 수 있어요",
+          "qr": "QR 코드 보여 주기",
+          "sms": "문자 다시 보내기",
+          "paper": "종이로 동의 받기",
+          "close": "닫기"
+        },
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "consent-sms-sheet": {
+          "title": "문자로 동의 요청을 다시 보낼게요",
+          "description": "고객님 휴대폰 번호로 링크가 가요",
+          "phone-label": "고객님 휴대폰 번호",
+          "confirm": "문자 보내기",
+          "close": "닫기"
+        },
+        "consent-paper-button": "종이로 동의 받기"
+      },
+      "as-written-record": {
+        "title": "사진 대신 서면으로 기록해요",
+        "description": "점검 전후 상태를 글로 남겨 주세요",
+        "next-step": "다음",
+        "field.before": "점검 전 상태",
+        "field.after": "점검 후 상태",
+        "field.placeholder": "한 줄로 적어 주세요",
+        "consent-other-method-button": "다른 방법으로 동의 받기",
+        "disabled-next": "한 칸이라도 적으면 다음으로 갈 수 있어요"
+      },
+      "as-symptom-note": {
+        "title": "어떤 문제인지 적어 주세요",
+        "description": "고객이 말한 증상을 확인하고 한 줄로 남겨요",
+        "next-step": "다음",
+        "field.note": "증상",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-before-photos": {
+        "title": "조치 전 사진을 찍어 주세요",
+        "description": "고치기 전 모습을 남겨요",
+        "out-of-warranty-link": "원인이 보증 밖이에요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-note": {
+        "title": "어떻게 조치했는지 적어 주세요",
+        "description": "무엇을 어떻게 고쳤는지 간단히 남겨요",
+        "out-of-warranty-link": "원인이 보증 밖이에요",
+        "next-step": "다음",
+        "field.note": "조치 내용",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-after-photos": {
+        "title": "조치 후 사진을 찍어 주세요",
+        "description": "고친 뒤 모습을 남겨요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-photos-incomplete": {
+        "title": "사진 {left}장만 더 찍어 주세요",
+        "photo-count": "{done} / {total}장",
+        "capture-remaining-photo": "{slot} 사진 찍으러 가기",
+        "disabled-next": "사진을 다 찍으면 다음으로 갈 수 있어요",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-photos-partial": {
+        "title": "동의한 칸만 찍으면 돼요",
+        "description": "잠긴 칸은 동의하지 않은 항목이에요. 서면으로 남겨요",
+        "slot-locked": "동의가 필요해요",
+        "next-step": "다음",
+        "privacy-note": "얼굴과 서류는 알아서 가려져요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-out-of-warranty": {
+        "title": "보증 밖 원인으로 보이나요?",
+        "description": "운영팀이 보증인지 다시 판단해요. 금액은 기사님이 바꿀 수 없어요",
+        "request-ops-check": "운영팀에 확인 요청",
+        "ops-check-handling-sheet": {
+          "title": "확인하는 동안 어떻게 할까요?",
+          "description": "조치를 계속하면 판정은 완료 뒤 정산에 반영돼요",
+          "hold": "이번 방문은 보류",
+          "continue": "조치 계속하기",
+          "confirm": "선택하기",
+          "close": "닫기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-hold": {
+        "title": "운영팀 확인을 기다리고 있어요",
+        "description": "판정이 나면 알림으로 알려 드려요. 그 전까지 조치는 멈춰 주세요",
+        "open-job-detail": "작업 상세로 가기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-submit-confirm": {
+        "title": "점검 기록을 보낼까요?",
+        "description": "보내면 점검이 마무리돼요. 빠진 곳이 없는지 확인해 주세요",
+        "submit-as": "점검 기록 보내기",
+        "sum.note": "조치 내용",
+        "sum.done": "적었어요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-submitted": {
+        "title": "점검 기록을 보냈어요",
+        "description": "수고하셨어요, 기사님. 결과는 작업 상세에서 확인할 수 있어요",
+        "open-job-detail": "작업 상세 보기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-offline-submit": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "점검 기록을 보관해 둘까요?",
+        "description": "연결되면 자동으로 보내요",
+        "queue-as-submit": "보관해 두기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "as-submit-queued": {
+        "title": "점검 기록을 보관했어요",
+        "description": "연결되면 자동으로 보내요. 앱을 닫아도 괜찮아요",
+        "state-badge": "보관됨",
+        "open-job-detail": "작업 상세 보기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "loading": {
+        "title": "시공 기록을 불러오고 있어요",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "error": {
+        "title": "시공 기록을 불러오지 못했어요",
+        "description": "입력한 내용은 기기에 남아 있어요. 인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "입력한 내용은 기기에 저장돼요. 연결되면 자동으로 보내요",
+        "next-step": "다음",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "offline-consent": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "인터넷이 없어서 동의를 받을 수 없어요",
+        "description": "종이 동의서로 받을 수 있어요",
+        "switch-to-paper-consent": "종이 동의로 바꾸기",
+        "consent-paper-dialog": {
+          "title": "종이로 동의를 받을까요?",
+          "description": "종이 동의서에 서명을 받고 기록 번호를 입력해 주세요",
+          "confirm": "종이로 동의 받기",
+          "cancel": "돌아가기"
+        },
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "offline-submit": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "시공 기록을 보관해 둘까요?",
+        "description": "연결되면 자동으로 보내요",
+        "queue-install-submit": "보관해 두기",
+        "consent-other-method-button": "다른 방법으로 동의 받기"
+      },
+      "install-stopped": {
+        "title": "시공을 멈췄어요",
+        "description": "시공 기록은 저장했어요. 운영팀이 확인하는 동안 기다려 주세요",
+        "state-badge": "운영팀 확인 중",
+        "open-job-detail": "작업 상세 보기"
+      }
+    },
+    "opk-camera": {
+      "default": {
+        "top-bar-title": "OPK 카메라",
+        "title": "{slot} 사진",
+        "mask-status": "얼굴과 서류를 자동으로 가려요",
+        "capture-shutter": "사진 찍기"
+      },
+      "loading": {
+        "title": "카메라를 켜고 있어요"
+      },
+      "error": {
+        "title": "카메라를 쓸 수 없어요",
+        "description": "설정에서 카메라 권한을 켜 주세요",
+        "open-settings": "설정 열기"
+      },
+      "locked": {
+        "title": "지금은 이 칸을 찍을 수 없어요",
+        "description": "고객님이 동의하면 찍을 수 있어요",
+        "close-camera": "돌아가기"
+      },
+      "processing": {
+        "title": "얼굴과 서류를 가리는 중이에요",
+        "description": "잠시만 기다려 주세요"
+      },
+      "mask-failed": {
+        "title": "가리는 데 실패했어요",
+        "description": "개인정보를 지키려고 이 사진은 저장하지 않았어요. 다시 찍어 주세요",
+        "retake-photo": "다시 찍기"
+      },
+      "review": {
+        "title": "가려진 곳을 확인해 주세요",
+        "description": "가린 곳을 누르면 가림을 풀거나 다시 가려요",
+        "confirm-photo": "이 사진 쓰기",
+        "mask-popover": {
+          "title": "가림 바꾸기",
+          "description": "잘못 가려졌으면 풀어 주세요. 빠진 곳은 직접 가릴 수 있어요",
+          "add": "가릴 곳 더하기",
+          "release": "가림 풀기",
+          "restore": "다시 가리기"
+        },
+        "mask-tag.on": "가림",
+        "mask-tag.off": "풀림"
+      },
+      "video-recording": {
+        "title": "녹화하고 있어요",
+        "description": "소리는 녹음되지 않아요",
+        "elapsed": "{time}",
+        "stop-recording": "녹화 끝내기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "찍은 사진은 기기에 저장하고 연결되면 보내요",
+        "capture-shutter": "사진 찍기"
+      },
+      "storage-full": {
+        "title": "저장 공간이 부족해요",
+        "description": "사진을 찍으려면 {needed} 정도 비워 주세요. 이미 찍은 사진은 그대로 있어요",
+        "free-up-space": "기기 저장 공간 열기"
+      }
+    },
+    "signup-review": {
+      "default": {
+        "top-bar-title": "가입",
+        "title": "OPK 기사로 가입해요",
+        "description": "사업자, 교육 · 자격, 정산 계좌를 하나씩 확인할 거예요",
+        "step-progress": "{total}단계 중 {n}단계",
+        "step.business": "사업자 확인",
+        "step.training": "교육 · 자격 확인",
+        "step.account": "정산 계좌 확인",
+        "next-step": "시작하기",
+        "step-hint.business": "사업자등록증을 준비해 주세요. 1분이면 돼요",
+        "step-hint.training": "교육 이수증을 준비해 주세요. 1분이면 돼요",
+        "step-hint.account": "본인 명의 계좌번호를 준비해 주세요. 1분이면 돼요",
+        "total-time-note": "모두 합쳐 5분 안팎이면 끝나요",
+        "steps-label": "가입 단계",
+        "state.before": "시작 전",
+        "state-badge": "심사 결과",
+        "member-type.title": "어떻게 일하세요?",
+        "member-type.individual": "개인사업자예요",
+        "member-type.individual-desc": "사업자등록증과 정산 계좌가 필요해요",
+        "member-type.company": "기업에 소속돼 있어요",
+        "member-type.company-desc": "정산은 기업이 받아서 계좌는 필요 없어요",
+        "member-type.aria": "일하는 방식 고르기"
+      },
+      "business": {
+        "title": "사업자등록증을 올려 주세요",
+        "description": "사진을 올리면 사업자 정보를 읽어 와요",
+        "field.number": "사업자등록번호",
+        "field.name": "상호",
+        "upload-trigger": "사업자등록증 올리기",
+        "next-step": "다음",
+        "upload-source-sheet": {
+          "title": "서류를 어디서 가져올까요?",
+          "camera": "카메라로 찍기",
+          "gallery": "사진첩에서 고르기",
+          "file": "파일에서 고르기",
+          "close": "닫기"
+        },
+        "disabled-next": "서류를 올리면 다음으로 갈 수 있어요",
+        "field.number-placeholder": "숫자 10자리만 입력해 주세요",
+        "field.name-placeholder": "서류에서 읽어 와요"
+      },
+      "verifying": {
+        "title": "서류를 확인하고 있어요",
+        "description": "잠시만 기다려 주세요"
+      },
+      "verify-failed": {
+        "title": "서류를 확인하지 못했어요",
+        "problem-banner": "글자가 흐리거나 잘렸을 수 있어요. 밝은 곳에서 전체가 보이게 다시 올려 주세요",
+        "reason.unreadable": "서류를 읽지 못했어요",
+        "reason.mismatch": "입력한 정보와 서류가 달라요",
+        "reupload-doc": "다시 올리기",
+        "upload-source-sheet": {
+          "title": "서류를 어디서 가져올까요?",
+          "camera": "카메라로 찍기",
+          "gallery": "사진첩에서 고르기",
+          "file": "파일에서 고르기",
+          "close": "닫기"
+        },
+        "state.fix": "보완 필요",
+        "field.number-placeholder": "000-00-00000",
+        "field.name-placeholder": "서류에서 읽어 와요"
+      },
+      "training": {
+        "title": "교육 이수증을 올려 주세요",
+        "description": "OPK 교육을 마쳤다는 확인이 필요해요",
+        "upload-trigger": "이수증 올리기",
+        "next-step": "다음",
+        "upload-source-sheet": {
+          "title": "서류를 어디서 가져올까요?",
+          "camera": "카메라로 찍기",
+          "gallery": "사진첩에서 고르기",
+          "file": "파일에서 고르기",
+          "close": "닫기"
+        },
+        "disabled-next": "서류를 올리면 다음으로 갈 수 있어요"
+      },
+      "account": {
+        "title": "정산받을 계좌를 알려 주세요",
+        "description": "본인 명의 계좌만 쓸 수 있어요",
+        "field.bank": "은행",
+        "field.number": "계좌번호",
+        "field.holder": "예금주",
+        "next-step": "다음",
+        "bank-sheet": {
+          "title": "은행을 골라 주세요",
+          "close": "닫기",
+          "confirm": "선택하기"
+        }
+      },
+      "company-member": {
+        "title": "소속 기업을 확인해요",
+        "description": "정산은 기업이 받아서 계좌를 알려 주지 않아도 돼요",
+        "next-step": "다음",
+        "company-meta": "사업자 확인을 마친 기업이에요",
+        "company-badge": "소속"
+      },
+      "region": {
+        "title": "어느 지역에서 일하실래요?",
+        "description": "고른 지역의 주문만 알려 드려요. 나중에 바꿀 수 있어요",
+        "next-step": "다음",
+        "region-sheet": {
+          "title": "활동 지역을 골라 주세요",
+          "confirm": "선택하기",
+          "close": "닫기"
+        },
+        "field.region": "활동 지역"
+      },
+      "confirm": {
+        "title": "입력한 내용을 확인해 주세요",
+        "description": "제출하면 심사가 시작돼요",
+        "submit-review": "심사 요청하기",
+        "field.region": "활동 지역",
+        "sum.business": "{company} · {number}",
+        "sum.account": "{bank} · 끝자리 {last}",
+        "sum.uploaded": "올렸어요",
+        "sum.entered": "입력했어요",
+        "sum.picked": "골랐어요"
+      },
+      "reviewing": {
+        "title": "심사하고 있어요",
+        "description": "결과가 나오면 알려 드릴게요. 앱을 닫아도 괜찮아요",
+        "state-badge": "심사 중",
+        "step-state.done": "확인했어요",
+        "step-state.cur": "확인 중",
+        "step-state.wait": "차례를 기다려요"
+      },
+      "needs-fix": {
+        "title": "보완할 서류가 있어요",
+        "problem-banner": "표시된 서류만 다시 올리면 심사를 이어 가요",
+        "resubmit": "서류 다시 올리기",
+        "upload-source-sheet": {
+          "title": "서류를 어디서 가져올까요?",
+          "camera": "카메라로 찍기",
+          "gallery": "사진첩에서 고르기",
+          "file": "파일에서 고르기",
+          "close": "닫기"
+        },
+        "state.checked": "확인했어요",
+        "state.fix": "보완 필요",
+        "submitted-docs": "제출한 서류",
+        "reason-label": "운영팀 안내",
+        "reason": "{reason}"
+      },
+      "approved": {
+        "title": "승인됐어요",
+        "description": "이제 새 주문을 받을 수 있어요. 환영해요, 기사님",
+        "go-home": "홈으로 가기"
+      },
+      "loading": {
+        "title": "가입 정보를 불러오고 있어요"
+      },
+      "error": {
+        "title": "가입 정보를 불러오지 못했어요",
+        "description": "입력한 내용은 그대로 있어요. 인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "서류를 올리려면 인터넷이 필요해요",
+        "description": "연결되면 이어서 할 수 있어요"
+      },
+      "terms": {
+        "top-bar-title": "가입",
+        "title": "약관에 동의해 주세요",
+        "description": "서비스를 쓰려면 꼭 필요한 약관이에요",
+        "agree-all": "모두 동의해요",
+        "term.badge.required": "필수",
+        "term.badge.optional": "선택",
+        "term.terms": "이용약관",
+        "term.privacy": "개인정보 수집 · 이용",
+        "term.location": "위치기반 서비스 이용약관",
+        "term.marketing": "마케팅 정보 수신",
+        "term.view": "보기",
+        "term.aria": "{badge}, {title}. 전문 보기",
+        "remaining": "필수 약관 {n}개가 남았어요",
+        "agree-terms-and-continue": "동의하고 계속하기"
+      },
+      "rejected": {
+        "top-bar-title": "가입",
+        "title": "이번에는 승인하지 못했어요",
+        "description": "심사 결과를 알려 드려요",
+        "reason.heading": "이유",
+        "reason.value": "{reason}",
+        "reapply-note": "{date} 이후에 다시 신청할 수 있어요",
+        "open-support": "운영팀에 문의하기"
+      }
+    },
+    "schedule": {
+      "default": {
+        "top-bar-title": "일정",
+        "day-job-row": "{time} {work} · {area}",
+        "day-empty": "이날은 일정이 없어요",
+        "open-job-detail": "작업 보기",
+        "month-picker-sheet": {
+          "title": "몇 월을 볼까요?",
+          "confirm": "이 달 보기",
+          "close": "닫기",
+          "option-meta.current": "이번 달 · 일정 {n}건",
+          "option-meta.past": "지난 달",
+          "option-meta.none": "일정 없음",
+          "option-meta.count": "일정 {n}건"
+        },
+        "day-job-row.title": "{time} {work}",
+        "day-job-row.meta": "{area} · {door}",
+        "day-job-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "month-calendar.day-aria": "{date}, 일정 {n}건",
+        "month-calendar.day-aria-none": "{date}, 일정 없음",
+        "month-calendar.today": "오늘",
+        "month-title-button.aria": "달 바꾸기, 지금 {month}월",
+        "week-strip.aria": "이번 주",
+        "day-summary": "일정 {n}건",
+        "next-schedule-chip": "다음 일정"
+      },
+      "loading": {
+        "title": "일정을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "확정된 일정이 아직 없어요",
+        "description": "새 주문을 수락하면 여기에 쌓여요",
+        "view-new-orders": "새 주문 보러 가기"
+      },
+      "error": {
+        "title": "일정을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 일정이에요",
+        "open-job-detail": "작업 보기",
+        "day-job-row.title": "{time} {work}",
+        "day-job-row.meta": "{area} · {door}",
+        "day-job-row.aria": "{time} {work}, {area}, {door}. 작업 상세 보기",
+        "month-calendar.day-aria": "{date}, 일정 {n}건",
+        "month-calendar.day-aria-none": "{date}, 일정 없음",
+        "month-calendar.today": "오늘"
+      },
+      "pre-approval": {
+        "title": "승인되면 일정이 여기에 쌓여요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기"
+      },
+      "rest-day": {
+        "title": "쉬는 기간이에요",
+        "description": "{from}부터 {to}까지는 새 주문 알림이 오지 않아요",
+        "edit-rest-period": "쉬는 기간 바꾸기"
+      }
+    },
+    "job-list": {
+      "default": {
+        "top-bar-title": "작업",
+        "tab.ongoing": "진행 중",
+        "tab.done": "완료",
+        "tab.gave-up": "포기",
+        "open-job-detail": "작업 보기",
+        "open-as-request": "점검 요청 보기",
+        "filter-sheet": {
+          "title": "어떤 작업을 볼까요?",
+          "confirm": "적용하기",
+          "reset": "처음으로",
+          "close": "닫기"
+        },
+        "job-row.title": "{work} · {area}",
+        "job-row.meta": "{date} · {door}",
+        "job-row.aria": "{work}, {area}, {date}. 작업 상세 보기",
+        "job-row.step": "{step}",
+        "filter-button": "골라 보기",
+        "filter-button.aria": "작업 걸러 보기, 지금 {kind}",
+        "filter-all": "전체",
+        "filter-all-meta": "모든 작업",
+        "filtered-empty.title": "조건에 맞는 작업이 없어요",
+        "filtered-empty.description": "다른 조건으로 골라 보세요",
+        "tab-list.aria": "작업 상태",
+        "job-row.amount-paid-plus": "+{amount}원",
+        "job-row.status.paid": "받았어요"
+      },
+      "loading": {
+        "title": "작업 목록을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "진행 중인 작업이 없어요",
+        "description": "새 주문을 수락하면 여기에 보여요",
+        "view-new-orders": "새 주문 보러 가기"
+      },
+      "tab-done": {
+        "title": "마친 작업이에요",
+        "install-passed": "실측은 마쳤고 시공은 다른 기사님께 넘어갔어요",
+        "open-job-detail": "작업 보기",
+        "job-row.title": "{work} · {area}",
+        "job-row.meta": "{date} · {door}",
+        "job-row.aria": "{work}, {area}, {date}. 작업 상세 보기",
+        "job-row.paid": "받은 돈 {amount}원",
+        "job-row.paid-company": "정산은 {company}에서 받아요"
+      },
+      "tab-gave-up": {
+        "title": "포기한 작업이에요",
+        "gave-up-reason": "포기한 이유: {reason}",
+        "open-job-detail": "작업 보기",
+        "job-row.title": "{work} · {area}",
+        "job-row.meta": "{date} · {door}",
+        "job-row.aria": "{work}, {area}, {date}. 작업 상세 보기"
+      },
+      "error": {
+        "title": "작업 목록을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 목록이에요",
+        "open-job-detail": "작업 보기",
+        "job-row.title": "{work} · {area}",
+        "job-row.meta": "{date} · {door}",
+        "job-row.aria": "{work}, {area}, {date}. 작업 상세 보기",
+        "job-row.step": "{step}"
+      },
+      "pre-approval": {
+        "title": "승인되면 작업이 여기에 모여요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기"
+      }
+    },
+    "settlement": {
+      "default": {
+        "top-bar-title": "정산",
+        "month-summary": "이번 달 {amount}원을 받을 예정이에요",
+        "label.scheduled": "받을 돈",
+        "label.paid": "받은 돈",
+        "label.hold": "보류된 돈",
+        "next-pay-date": "다음 지급일은 {date}이에요",
+        "status.scheduled": "받을 돈",
+        "status.paid": "받은 돈",
+        "status.hold": "보류된 돈",
+        "open-settlement-detail": "자세히 보기",
+        "period-sheet": {
+          "title": "기간을 골라 주세요",
+          "confirm": "이 기간 보기",
+          "close": "닫기",
+          "option.this-month": "이번 달",
+          "option.last-month": "지난 달",
+          "option.recent-3": "최근 3개월"
+        },
+        "pay-rule-popover": {
+          "title": "지급은 이렇게 해요",
+          "description": "수수료를 뺀 금액이 정해진 지급일에 들어와요"
+        },
+        "settlement-row.title": "{work} · {area}",
+        "settlement-row.meta": "{date} 완료",
+        "settlement-row.amount": "{amount}원",
+        "settlement-row.aria": "{work}, {area}, {status} {amount}원. 자세히 보기",
+        "section-band.scheduled": "받을 돈",
+        "section-band.paid": "받은 돈",
+        "section-band.hold": "보류된 돈",
+        "caption": "이번 달 받을 돈",
+        "section-band.count": "{n}건",
+        "money-flow.aria": "이번 달 돈의 흐름. 받을 돈 {scheduled}원, 받은 돈 {paid}원, 보류된 돈 {hold}원",
+        "pay-rule-info.aria": "지급 기준 보기",
+        "settlement-row.amount-plus": "+{amount}원",
+        "settlement-row.meta.scheduled": "{date} 완료 · {pay-date} 입금 예정",
+        "settlement-row.meta.paid": "{date} 완료 · {pay-date} 입금",
+        "settlement-row.meta.hold": "{date} 완료 · 입금 보류"
+      },
+      "on-hold": {
+        "title": "보류된 정산이 있어요",
+        "description": "문제 접수가 들어온 작업의 정산만 보류돼요. 다른 정산은 그대로 지급돼요",
+        "problem-banner": "{n}건이 보류 중이에요",
+        "open-settlement-detail": "보류 이유 보기",
+        "settlement-row.title": "{work} · {area}",
+        "settlement-row.meta": "{date} 완료",
+        "settlement-row.amount": "{amount}원",
+        "settlement-row.aria": "{work}, {area}, {status} {amount}원. 자세히 보기",
+        "section-band.scheduled": "받을 돈",
+        "section-band.paid": "받은 돈",
+        "section-band.hold": "보류된 돈",
+        "month-summary": "이번 달 {amount}원을 받을 예정이에요",
+        "settlement-row.meta.scheduled": "{date} 완료 · {pay-date} 입금 예정",
+        "settlement-row.meta.paid": "{date} 완료 · {pay-date} 입금",
+        "settlement-row.meta.hold": "{date} 완료 · 입금 보류"
+      },
+      "company": {
+        "title": "이번 달 {count}건을 마쳤어요",
+        "description": "정산은 {company}에서 받아요",
+        "open-job-detail": "완료한 작업 보기",
+        "settlement-row.title": "{work} · {area}",
+        "settlement-row.meta": "{date} · 완료",
+        "settlement-row.aria": "{work}, {area}, {date} 완료. 자세히 보기",
+        "section-band.done": "마친 작업"
+      },
+      "loading": {
+        "title": "정산 내역을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "아직 정산 내역이 없어요",
+        "description": "작업을 마치면 여기에 쌓여요",
+        "open-job-list": "작업 목록 보기",
+        "month-summary": "이번 달 받을 돈이 아직 없어요"
+      },
+      "error": {
+        "title": "정산 내역을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 내역이에요",
+        "open-settlement-detail": "자세히 보기",
+        "settlement-row.title": "{work} · {area}",
+        "settlement-row.meta": "{date} · {status}",
+        "settlement-row.amount": "{amount}원",
+        "settlement-row.aria": "{work}, {area}, {status}, {amount}원. 자세히 보기",
+        "section-band.scheduled": "받을 돈",
+        "section-band.paid": "받은 돈",
+        "section-band.hold": "보류된 돈",
+        "month-summary": "이번 달 {amount}원을 받을 예정이에요"
+      },
+      "pre-approval": {
+        "title": "승인되면 정산을 볼 수 있어요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기"
+      }
+    },
+    "settlement-detail": {
+      "default": {
+        "top-bar-title": "정산 상세",
+        "title": "{amount}원을 받을 예정이에요",
+        "row.gross": "고객 결제 금액",
+        "row.fee": "수수료",
+        "row.deduction": "빼는 돈",
+        "row.payout": "받을 돈",
+        "pay-date": "{date}에 지급돼요",
+        "deduction-popover": {
+          "title": "미리 받은 실측비가 뭐예요?",
+          "description": "실측을 마치고 먼저 받은 실측비는 이 정산에서 빠져요"
+        },
+        "open-job-detail": "작업 보기",
+        "amount-breakdown.title": "{amount}원",
+        "section-band.breakdown": "이렇게 계산했어요",
+        "section-band.job": "이 정산의 작업",
+        "section-band.payinfo": "지급 정보",
+        "row.pay-date": "지급일",
+        "row.account": "받는 계좌",
+        "row.settlement-no": "정산 번호",
+        "row.to": "받는 곳",
+        "row.fee-rate": "수수료 {rate}%",
+        "status-badge": "지급 예정",
+        "contact-ops": "정산 문의하기"
+      },
+      "paid": {
+        "title": "{amount}원을 받았어요",
+        "pay-date": "{date}에 지급됐어요",
+        "status-badge": "지급 완료",
+        "open-job-detail": "작업 보기",
+        "row.gross": "고객 결제 금액",
+        "row.fee": "수수료",
+        "row.deduction": "빼는 돈",
+        "row.payout": "받은 돈",
+        "amount-breakdown.title": "{amount}원",
+        "section-band.breakdown": "이렇게 계산했어요",
+        "section-band.job": "이 정산의 작업",
+        "contact-ops": "정산 문의하기"
+      },
+      "on-hold": {
+        "title": "이 정산은 잠시 보류됐어요",
+        "description": "문제 접수가 풀리면 바로 지급돼요. 의견을 남기면 더 빨리 확인해요",
+        "status-badge": "보류",
+        "write-opinion": "의견 쓰기",
+        "row.gross": "고객 결제 금액",
+        "row.fee": "수수료",
+        "row.deduction": "빼는 돈",
+        "row.payout": "받을 돈",
+        "amount-breakdown.title": "{amount}원",
+        "section-band.breakdown": "이렇게 계산했어요",
+        "section-band.job": "이 정산의 작업",
+        "row.hold-date": "보류가 풀리면 정해져요",
+        "row.payout-hold": "보류된 돈",
+        "contact-ops": "정산 문의하기"
+      },
+      "company": {
+        "title": "시공을 마쳤어요",
+        "description": "정산은 {company}에서 받아요",
+        "open-job-detail": "작업 보기",
+        "section-band.job": "이 정산의 작업",
+        "section-band.payinfo": "지급 정보",
+        "row.to": "받는 곳",
+        "status-badge": "완료",
+        "contact-ops": "정산 문의하기"
+      },
+      "loading": {
+        "title": "정산 내역을 불러오고 있어요"
+      },
+      "error": {
+        "title": "정산 내역을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 내역이에요",
+        "open-job-detail": "작업 보기",
+        "row.gross": "고객 결제 금액",
+        "row.fee": "수수료",
+        "row.deduction": "빼는 돈",
+        "row.payout": "받을 돈",
+        "amount-breakdown.title": "{amount}원",
+        "section-band.breakdown": "이렇게 계산했어요",
+        "section-band.job": "이 정산의 작업",
+        "contact-ops": "정산 문의하기"
+      }
+    },
+    "training": {
+      "default": {
+        "top-bar-title": "교육 · 자격",
+        "title": "이수한 교육이에요",
+        "scope.measure": "실측 가능",
+        "scope.install": "시공 가능",
+        "apply-training": "추가 교육 신청하기",
+        "training-apply-sheet": {
+          "title": "어떤 교육을 신청할까요?",
+          "description": "신청하면 일정을 문자로 알려 드려요",
+          "confirm": "신청하기",
+          "close": "닫기"
+        },
+        "license-row.meta": "{date}에 마쳤어요",
+        "license-row.aria": "{course}, {scope}. {date}에 마쳤어요",
+        "section-band.done": "이수한 교육",
+        "progress.title": "교육 진행 상황",
+        "progress.count": "{done} / {total}과정",
+        "progress.aria": "교육 {total}개 중 {done}개를 마쳤어요",
+        "progress.bar-aria": "{total}칸 중 {done}칸",
+        "progress.caption": "{n}과정을 더 받으면 모든 문을 시공할 수 있어요",
+        "progress.done-all": "모든 교육을 마쳤어요",
+        "scope.aria": "작업 범위",
+        "scope.measure-desc": "기본은 마쳤어요",
+        "scope.install-desc": "{n}가지 시공해요",
+        "scope.locked-desc": "교육을 마치면 열려요",
+        "status.done": "마쳤어요",
+        "status.todo": "아직이에요",
+        "status.fix": "서류 보완",
+        "section-band.todo": "아직 안 받은 교육",
+        "row.todo-meta": "마치면 더 많은 문을 시공할 수 있어요",
+        "row.todo-aria": "{course}, 아직이에요. 신청하기",
+        "sheet-option-meta": "하루 · 현장 교육",
+        "sheet-group-aria": "교육 종류"
+      },
+      "loading": {
+        "title": "교육 내역을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "아직 이수한 교육이 없어요",
+        "description": "교육을 마치면 받을 수 있는 작업이 열려요",
+        "apply-training": "교육 신청하기",
+        "training-apply-sheet": {
+          "title": "어떤 교육을 신청할까요?",
+          "description": "신청하면 일정을 문자로 알려 드려요",
+          "confirm": "신청하기",
+          "close": "닫기"
+        },
+        "sheet-option-meta": "하루 · 현장 교육",
+        "sheet-group-aria": "교육 종류"
+      },
+      "error": {
+        "title": "교육 내역을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "교육을 신청하려면 인터넷이 필요해요",
+        "license-row.meta": "{date}에 마쳤어요",
+        "license-row.aria": "{course}, {scope}. {date}에 마쳤어요",
+        "section-band.done": "이수한 교육",
+        "progress.title": "교육 진행 상황",
+        "progress.count": "{done} / {total}과정",
+        "progress.aria": "교육 {total}개 중 {done}개를 마쳤어요",
+        "progress.bar-aria": "{total}칸 중 {done}칸",
+        "progress.caption": "{n}과정을 더 받으면 모든 문을 시공할 수 있어요",
+        "progress.done-all": "모든 교육을 마쳤어요",
+        "scope.aria": "작업 범위",
+        "scope.measure-desc": "기본은 마쳤어요",
+        "scope.install-desc": "{n}가지 시공해요",
+        "scope.locked-desc": "교육을 마치면 열려요",
+        "status.done": "마쳤어요",
+        "status.todo": "아직이에요",
+        "status.fix": "서류 보완"
+      },
+      "pre-approval": {
+        "title": "승인되면 교육을 신청할 수 있어요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기"
+      },
+      "needs-fix": {
+        "title": "교육 서류를 보완해 주세요",
+        "problem-banner": "이수증이 흐리게 나왔어요. 전체가 보이게 다시 올려 주세요",
+        "resubmit-doc": "서류 다시 올리기",
+        "license-row.meta": "{date}에 마쳤어요",
+        "license-row.aria": "{course}, {scope}. {date}에 마쳤어요",
+        "section-band.done": "이수한 교육",
+        "progress.title": "교육 진행 상황",
+        "progress.count": "{done} / {total}과정",
+        "progress.aria": "교육 {total}개 중 {done}개를 마쳤어요",
+        "progress.bar-aria": "{total}칸 중 {done}칸",
+        "progress.caption": "{n}과정을 더 받으면 모든 문을 시공할 수 있어요",
+        "progress.done-all": "모든 교육을 마쳤어요",
+        "scope.aria": "작업 범위",
+        "scope.measure-desc": "기본은 마쳤어요",
+        "scope.install-desc": "{n}가지 시공해요",
+        "scope.locked-desc": "교육을 마치면 열려요",
+        "status.done": "마쳤어요",
+        "status.todo": "아직이에요",
+        "status.fix": "서류 보완"
+      },
+      "apply-done": {
+        "title": "교육을 신청했어요",
+        "description": "일정은 문자로 알려 드릴게요",
+        "confirm-done": "확인",
+        "license-row.meta": "{date}에 마쳤어요",
+        "license-row.aria": "{course}, {scope}. {date}에 마쳤어요",
+        "section-band.done": "이수한 교육",
+        "status.done": "마쳤어요"
+      },
+      "applied": {
+        "top-bar-title": "교육 · 자격",
+        "title": "교육을 신청했어요",
+        "description": "일정은 문자로 알려 드릴게요",
+        "schedule-card.title": "신청한 교육",
+        "schedule-card.course": "{course}",
+        "schedule-card.date": "{date} · {place}",
+        "schedule-card.status": "신청 접수",
+        "cancel-apply": "신청 취소하기",
+        "apply-cancel-dialog": {
+          "title": "교육 신청을 취소할까요?",
+          "description": "취소해도 나중에 다시 신청할 수 있어요",
+          "confirm": "신청 취소하기",
+          "cancel": "그대로 두기"
+        }
+      }
+    },
+    "notifications": {
+      "default": {
+        "top-bar-title": "알림",
+        "type.new-order": "새 주문이 왔어요",
+        "type.reschedule": "일정 변경 요청이 왔어요",
+        "type.quote-result": "견적 결과가 나왔어요",
+        "type.settlement": "새 정산이 생겼어요",
+        "unread-dot": "읽지 않은 알림",
+        "open-notification-target": "자세히 보기",
+        "notification-action-sheet": {
+          "title": "이 알림을 어떻게 할까요?",
+          "mark-read": "읽음으로 표시",
+          "delete": "삭제하기",
+          "close": "닫기"
+        },
+        "notification-row.time": "{time} 전",
+        "notification-row.aria": "{title}, {body}, {time} 전. 자세히 보기",
+        "type.new-order.body": "{work} · {area} · {distance}km",
+        "type.reschedule.body": "{date}로 바꿔 달라는 요청이에요",
+        "type.quote-result.body": "{area} 견적이 결제됐는지 확인해 보세요",
+        "type.settlement.body": "{amount}원을 받을 예정이에요",
+        "filter-group.aria": "알림 종류",
+        "filter.all": "전체",
+        "filter.unread": "안 읽음",
+        "filter.new-order": "새 주문",
+        "filter.reschedule": "일정",
+        "filter.quote-result": "견적",
+        "filter.settlement": "정산",
+        "mark-all-read": "모두 읽음",
+        "mark-all-read.done": "모두 읽음으로 표시했어요",
+        "group.today": "오늘",
+        "group.before": "이전",
+        "unread-count": "안 읽은 알림 {n}건",
+        "filter-empty": "이 종류의 알림은 없어요",
+        "settings-aria": "알림 설정 열기",
+        "type.settlement-paid": "{amount}원이 들어왔어요",
+        "type.settlement-paid.body": "정산이 끝났어요. 정산에서 자세히 볼 수 있어요",
+        "type.settlement-hold": "정산이 잠시 보류됐어요",
+        "type.settlement-hold.body": "{amount}원은 문제가 풀리면 지급돼요",
+        "type.quote-paid": "{area} 고객이 견적을 결제했어요",
+        "type.quote-paid.body": "시공 제안이 곧 와요",
+        "type.quote-expired": "{area} 견적 결제 기한이 지났어요",
+        "type.quote-expired.body": "실측비는 정산돼요"
+      },
+      "loading": {
+        "title": "알림을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "새 알림이 없어요",
+        "description": "주문과 일정 소식이 오면 여기에 모아 드려요",
+        "open-home": "홈으로 가기"
+      },
+      "error": {
+        "title": "알림을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 알림이에요",
+        "open-notification-target": "자세히 보기",
+        "notification-row.time": "{time} 전",
+        "notification-row.aria": "{title}, {body}, {time} 전. 자세히 보기",
+        "type.new-order.body": "{work} · {area} · {distance}km",
+        "type.reschedule.body": "{date}로 바꿔 달라는 요청이에요",
+        "type.quote-result.body": "{area} 견적이 결제됐는지 확인해 보세요",
+        "type.settlement.body": "{amount}원을 받을 예정이에요",
+        "filter-group.aria": "알림 종류",
+        "filter.all": "전체",
+        "filter.unread": "안 읽음",
+        "filter.new-order": "새 주문",
+        "filter.reschedule": "일정",
+        "filter.quote-result": "견적",
+        "filter.settlement": "정산",
+        "mark-all-read": "모두 읽음",
+        "mark-all-read.done": "모두 읽음으로 표시했어요",
+        "group.today": "오늘",
+        "group.before": "이전",
+        "unread-count": "안 읽은 알림 {n}건",
+        "filter-empty": "이 종류의 알림은 없어요",
+        "settings-aria": "알림 설정 열기",
+        "type.settlement": "새 정산이 생겼어요",
+        "type.settlement-paid": "{amount}원이 들어왔어요",
+        "type.settlement-paid.body": "정산이 끝났어요. 정산에서 자세히 볼 수 있어요",
+        "type.settlement-hold": "정산이 잠시 보류됐어요",
+        "type.settlement-hold.body": "{amount}원은 문제가 풀리면 지급돼요",
+        "type.quote-paid": "{area} 고객이 견적을 결제했어요",
+        "type.quote-paid.body": "시공 제안이 곧 와요",
+        "type.quote-expired": "{area} 견적 결제 기한이 지났어요",
+        "type.quote-expired.body": "실측비는 정산돼요"
+      },
+      "pre-approval": {
+        "title": "승인되면 주문 알림이 와요",
+        "description": "심사 결과도 이곳으로 알려 드려요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기"
+      }
+    },
+    "issue-report": {
+      "default": {
+        "top-bar-title": "점검 · 문제 접수",
+        "issue-badge.as": "시공 후 점검",
+        "issue-badge.dispute": "문제 접수",
+        "open-issue": "자세히 보기",
+        "issue-row.title": "{work} · {area}",
+        "issue-row.meta": "{date} 접수",
+        "issue-row.aria": "{badge}, {work}, {area}, {date} 접수. 자세히 보기",
+        "status.need": "답이 필요해요",
+        "status.watch": "운영팀 확인 중",
+        "status.done": "처리 완료",
+        "band": "접수 내역",
+        "hold-note": "문제 접수가 들어오면 그 작업의 정산이 잠시 보류될 수 있어요"
+      },
+      "loading": {
+        "title": "접수 내역을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "접수된 요청이 없어요",
+        "description": "점검 요청이나 문제 접수가 오면 여기에 보여요",
+        "start-report": "문제 접수하기"
+      },
+      "error": {
+        "title": "접수 내역을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "수락하려면 인터넷이 필요해요. 연결되면 다시 열어 주세요",
+        "issue-row.title": "{work} · {area}",
+        "issue-row.meta": "{date} 접수",
+        "issue-row.aria": "{badge}, {work}, {area}, {date} 접수. 자세히 보기",
+        "status.need": "답이 필요해요",
+        "status.watch": "운영팀 확인 중",
+        "status.done": "처리 완료",
+        "band": "접수 내역",
+        "hold-note": "문제 접수가 들어오면 그 작업의 정산이 잠시 보류될 수 있어요"
+      },
+      "as-detail": {
+        "title": "시공 후 점검 요청이 왔어요",
+        "description": "시공한 문을 다시 봐 달라는 요청이에요",
+        "payout-label": "점검하면 {amount}원을 받아요",
+        "warranty-note": "보증 기간은 {date}에 끝났어요",
+        "accept-as-and-pick-slot": "수락하고 방문 날짜 고르기",
+        "as-slot-sheet": {
+          "title": "언제 갈 수 있는지 골라 주세요",
+          "description": "수락하면 고객에게 바로 방문이 확정돼요",
+          "confirm": "{date}로 수락하기",
+          "disabled": "날짜를 골라 주세요",
+          "close": "닫기"
+        },
+        "band": "점검할 곳",
+        "info.label": "점검할 곳 정보",
+        "info.region": "지역",
+        "info.installed": "시공한 날",
+        "info.door": "문",
+        "info.warranty": "보증 끝난 날",
+        "state-badge": "보증 밖"
+      },
+      "company-as-detail": {
+        "title": "시공 후 점검 요청이 왔어요",
+        "description": "시공한 문을 다시 봐 달라는 요청이에요",
+        "payout-label": "정산은 {company}에서 받아요",
+        "warranty-note": "보증 기간은 {date}에 끝났어요",
+        "accept-as-and-pick-slot": "수락하고 방문 날짜 고르기",
+        "as-slot-sheet": {
+          "title": "언제 갈 수 있는지 골라 주세요",
+          "description": "수락하면 고객에게 바로 방문이 확정돼요",
+          "confirm": "{date}로 대신 수락하기",
+          "disabled": "날짜를 골라 주세요",
+          "close": "닫기"
+        },
+        "state-note": "{company} 소속으로 받는 요청이에요",
+        "accept-as-on-behalf-and-pick-slot": "대신 수락하고 날짜 고르기",
+        "band": "점검할 곳",
+        "info.label": "점검할 곳 정보",
+        "info.region": "지역",
+        "info.installed": "시공한 날",
+        "info.door": "문",
+        "info.warranty": "보증 끝난 날",
+        "state-badge": "보증 밖"
+      },
+      "as-detail-warranty": {
+        "title": "시공 후 점검 요청이 왔어요",
+        "description": "보증 기간 안이라 따로 받는 돈은 없어요",
+        "payout-label": "보증 점검은 정산되지 않아요",
+        "warranty-note": "보증 기간은 {date}까지예요",
+        "accept-as-and-pick-slot": "수락하고 방문 날짜 고르기",
+        "as-slot-sheet": {
+          "title": "언제 갈 수 있는지 골라 주세요",
+          "description": "수락하면 고객에게 바로 방문이 확정돼요",
+          "confirm": "{date}로 수락하기",
+          "disabled": "날짜를 골라 주세요",
+          "close": "닫기"
+        },
+        "state-badge": "보증 점검 · 정산 없음",
+        "band": "점검할 곳",
+        "info.label": "점검할 곳 정보",
+        "info.region": "지역",
+        "info.installed": "시공한 날",
+        "info.door": "문",
+        "info.warranty": "보증 끝나는 날"
+      },
+      "as-accepting": {
+        "title": "수락하고 있어요",
+        "description": "잠시만 기다려 주세요"
+      },
+      "as-accepted": {
+        "title": "{date} 점검 방문으로 수락했어요",
+        "description": "고객에게 알림을 보냈어요",
+        "open-job-detail": "작업 상세 보기",
+        "stepper-heading": "이렇게 진행돼요",
+        "stepper-aria": "점검 진행 단계",
+        "step.request": "요청",
+        "step.confirmed": "날짜 확정",
+        "step.visit": "점검",
+        "step.done": "완료"
+      },
+      "as-fail-taken": {
+        "title": "아쉽게도 다른 기사님이 먼저 수락했어요",
+        "description": "요청이 취소됐을 수도 있어요. 다음 요청이 오면 알려 드릴게요",
+        "back-to-list": "목록으로 가기"
+      },
+      "opinion-form": {
+        "top-bar-title": "의견 쓰기",
+        "title": "어떤 일이 있었는지 알려 주세요",
+        "description": "있었던 일을 그대로 적어 주세요. 운영팀이 함께 살펴봐요",
+        "field.type": "어떤 일인가요?",
+        "field.body": "의견",
+        "field.placeholder": "일어난 일을 적어 주세요",
+        "submit-opinion": "의견 보내기",
+        "issue-type-sheet": {
+          "title": "어떤 일인가요?",
+          "close": "닫기"
+        },
+        "leave-dialog": {
+          "title": "쓰던 내용을 두고 나갈까요?",
+          "description": "나가면 쓴 내용이 사라져요",
+          "confirm": "나가기",
+          "cancel": "계속 쓰기"
+        },
+        "photo.label": "사진 (선택)",
+        "photo.add": "추가",
+        "photo.add-aria": "사진 올리기",
+        "issue-type-sheet.option.shake": "문이 흔들린다고 해요",
+        "issue-type-sheet.option.revisit": "고객이 다시 방문을 요청해요",
+        "issue-type-sheet.option.settlement": "정산이 달라요",
+        "issue-type-sheet.option.other": "그 밖의 일이에요"
+      },
+      "opinion-submitted": {
+        "title": "의견을 보냈어요",
+        "description": "운영팀이 확인하고 알려 드릴게요",
+        "back-to-list": "목록으로 가기"
+      }
+    },
+    "my-page": {
+      "default": {
+        "top-bar-title": "마이",
+        "profile-name": "{name} 기사님",
+        "profile-grade": "등급 {grade}",
+        "menu.settlement": "정산",
+        "menu.training": "교육 · 자격",
+        "menu.settings": "내 활동 설정",
+        "menu.contact": "운영팀에 문의하기",
+        "menu.logout": "로그아웃",
+        "open-menu-item": "열기",
+        "logout-dialog": {
+          "title": "로그아웃할까요?",
+          "description": "다시 로그인하려면 인증번호가 필요해요",
+          "confirm": "로그아웃",
+          "cancel": "취소"
+        },
+        "profile-avatar.aria": "{name} 기사님 프로필",
+        "menu.app-settings": "앱 설정",
+        "menu.notices": "공지사항",
+        "stats.aria": "이번 달 요약",
+        "stats.done-label": "이번 달 마친 작업",
+        "stats.paid-label": "이번 달 받은 돈",
+        "stats.count-unit": "{n}건",
+        "stats.paid-value": "{amount}원",
+        "gauge.next-grade": "다음 등급까지 {n}건 남았어요",
+        "gauge.foot": "등급 {grade}",
+        "gauge.bar-aria": "{total}칸 중 {on}칸"
+      },
+      "company": {
+        "profile-name": "{name} 기사님",
+        "company-note": "{company} 소속이에요",
+        "menu.training": "교육 · 자격",
+        "menu.settings": "내 활동 설정",
+        "menu.contact": "운영팀에 문의하기",
+        "menu.logout": "로그아웃",
+        "open-menu-item": "열기",
+        "profile-avatar.aria": "{name} 기사님 프로필",
+        "menu.app-settings": "앱 설정",
+        "menu.notices": "공지사항"
+      },
+      "pre-approval": {
+        "title": "승인되면 모든 메뉴를 쓸 수 있어요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기"
+      },
+      "new-master": {
+        "title": "신규 기사님이에요",
+        "description": "신규 기사 기간이 {days}일, {jobs}건 남았어요",
+        "profile-name": "{name} 기사님",
+        "open-menu-item": "열기",
+        "profile-avatar.aria": "{name} 기사님 프로필",
+        "stats.aria": "이번 달 요약",
+        "stats.done-label": "이번 달 마친 작업",
+        "stats.paid-label": "이번 달 받은 돈",
+        "stats.count-unit": "{n}건",
+        "stats.paid-value": "{amount}원",
+        "gauge.foot-label": "지금까지",
+        "gauge.foot-count": "{done}건 / {total}건",
+        "gauge.bar-aria": "{total}칸 중 {on}칸"
+      },
+      "loading": {
+        "title": "내 정보를 불러오고 있어요"
+      },
+      "error": {
+        "title": "내 정보를 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "마지막으로 불러온 정보예요",
+        "open-menu-item": "열기",
+        "stats.aria": "이번 달 요약",
+        "stats.done-label": "이번 달 마친 작업",
+        "stats.paid-label": "이번 달 받은 돈",
+        "stats.count-unit": "{n}건",
+        "stats.paid-value": "{amount}원",
+        "gauge.next-grade": "다음 등급까지 {n}건 남았어요",
+        "gauge.foot": "등급 {grade}",
+        "gauge.bar-aria": "{total}칸 중 {on}칸",
+        "logout-disabled-reason": "인터넷이 끊겨서 지금은 로그아웃할 수 없어요. 연결되면 다시 해 주세요"
+      },
+      "pending-submit": {
+        "top-bar-title": "마이",
+        "profile-name": "{name} 기사님",
+        "profile-grade": "등급 {grade}",
+        "menu.settlement": "정산",
+        "menu.training": "교육 · 자격",
+        "menu.settings": "내 활동 설정",
+        "menu.contact": "운영팀에 문의하기",
+        "menu.logout": "로그아웃",
+        "open-menu-item": "열기",
+        "profile-avatar.aria": "{name} 기사님 프로필",
+        "pending-banner": "보관한 기록 {n}건",
+        "logout-pending-dialog": {
+          "title": "보관한 기록이 있어요",
+          "description": "기기에 {n}건이 남아 있어요. 지금 로그아웃하면 사진과 견적을 잃을 수 있어요",
+          "confirm": "그래도 로그아웃",
+          "cancel": "돌아가기"
+        },
+        "menu.app-settings": "앱 설정",
+        "menu.notices": "공지사항",
+        "stats.aria": "이번 달 요약",
+        "stats.done-label": "이번 달 마친 작업",
+        "stats.paid-label": "이번 달 받은 돈",
+        "stats.count-unit": "{n}건",
+        "stats.paid-value": "{amount}원",
+        "gauge.next-grade": "다음 등급까지 {n}건 남았어요",
+        "gauge.foot": "등급 {grade}",
+        "gauge.bar-aria": "{total}칸 중 {on}칸"
+      }
+    },
+    "activity-settings": {
+      "default": {
+        "top-bar-title": "내 활동 설정",
+        "description": "새 주문 알림은 정해 둔 지역과 시간에만 와요",
+        "row.region": "활동 지역",
+        "row.rest": "쉬는 기간",
+        "row.notify": "알림 받는 시간",
+        "row.account": "정산 계좌",
+        "open-setting-item": "바꾸기",
+        "row.region.value": "{region} 외 {n}곳",
+        "row.region.value-one": "{region}",
+        "row.region.value-none": "아직 정하지 않았어요",
+        "row.region.aria": "활동 지역, {value}. 바꾸기",
+        "row.rest.value": "{from} ~ {to}",
+        "row.rest.value-none": "쉬는 기간 없음",
+        "row.rest.aria": "쉬는 기간, {value}. 바꾸기",
+        "row.notify.value": "오전 {from}시 ~ 오후 {to}시",
+        "row.notify.value-range": "{from} ~ {to}",
+        "row.notify.value-all": "하루 종일",
+        "row.notify.aria": "알림 받는 시간, {value}. 바꾸기",
+        "notify-switch.label": "새 주문 알림 받기",
+        "notify-switch.aria": "새 주문 알림 받기, {state}",
+        "notify-switch.on": "켜짐",
+        "notify-switch.off": "꺼짐",
+        "section-band.region": "주문 받는 곳",
+        "section-band.time": "주문 받는 때",
+        "row.account.value": "{bank} · 끝자리 {last}",
+        "row.account.value-verifying": "{bank} · 끝자리 {last} · 확인 중",
+        "row.account.value-none": "등록한 계좌가 없어요",
+        "row.account.aria": "정산 계좌, {value}. 바꾸기",
+        "section-band.account": "정산",
+        "notify-switch.note": "새 주문이 오면 알림으로 알려 드려요"
+      },
+      "loading": {
+        "title": "설정을 불러오고 있어요"
+      },
+      "empty": {
+        "title": "활동 지역을 정해 주세요",
+        "description": "지역을 정해야 그 지역의 새 주문을 받을 수 있어요",
+        "add-region": "활동 지역 추가하기",
+        "row.region.value-none": "아직 정하지 않았어요",
+        "row.rest.value-none": "쉬는 기간 없음",
+        "row.notify.value-all": "하루 종일",
+        "row.account.value-none": "등록한 계좌가 없어요",
+        "section-band.region": "주문 받는 곳"
+      },
+      "error": {
+        "title": "설정을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "description": "설정을 바꾸려면 인터넷이 필요해요",
+        "open-setting-item": "바꾸기",
+        "row.region.value": "{region} 외 {n}곳",
+        "row.region.value-one": "{region}",
+        "row.region.value-none": "아직 정하지 않았어요",
+        "row.region.aria": "활동 지역, {value}. 바꾸기",
+        "row.rest.value": "{from} ~ {to}",
+        "row.rest.value-none": "쉬는 기간 없음",
+        "row.rest.aria": "쉬는 기간, {value}. 바꾸기",
+        "row.notify.value": "오전 {from}시 ~ 오후 {to}시",
+        "row.notify.value-range": "{from} ~ {to}",
+        "row.notify.value-all": "하루 종일",
+        "row.notify.aria": "알림 받는 시간, {value}. 바꾸기",
+        "notify-switch.label": "새 주문 알림 받기",
+        "notify-switch.aria": "새 주문 알림 받기, {state}",
+        "notify-switch.on": "켜짐",
+        "notify-switch.off": "꺼짐",
+        "section-band.region": "주문 받는 곳",
+        "section-band.time": "주문 받는 때",
+        "row.account.value": "{bank} · 끝자리 {last}",
+        "row.account.value-verifying": "{bank} · 끝자리 {last} · 확인 중",
+        "row.account.value-none": "등록한 계좌가 없어요",
+        "row.account.aria": "정산 계좌, {value}. 바꾸기",
+        "section-band.account": "정산",
+        "notify-switch.note": "새 주문이 오면 알림으로 알려 드려요"
+      },
+      "pre-approval": {
+        "title": "승인되면 설정을 바꿀 수 있어요",
+        "description": "심사가 끝나는 대로 알려 드릴게요",
+        "review-banner": "심사가 진행 중이에요",
+        "review-progress": {
+          "business": "사업자 확인",
+          "training": "교육 · 자격 확인",
+          "account": "정산 계좌 확인"
+        },
+        "continue-review": "심사 이어서 하기",
+        "open-setting-item": "보기",
+        "row.region.value": "{region} 외 {n}곳",
+        "row.region.value-one": "{region}",
+        "row.region.value-none": "아직 정하지 않았어요",
+        "row.region.aria": "활동 지역, {value}. 바꾸기",
+        "row.rest.value": "{from} ~ {to}",
+        "row.rest.value-none": "쉬는 기간 없음",
+        "row.rest.aria": "쉬는 기간, {value}. 바꾸기",
+        "row.notify.value": "오전 {from}시 ~ 오후 {to}시",
+        "row.notify.value-range": "{from} ~ {to}",
+        "row.notify.value-all": "하루 종일",
+        "row.notify.aria": "알림 받는 시간, {value}. 바꾸기",
+        "notify-switch.label": "새 주문 알림 받기",
+        "notify-switch.aria": "새 주문 알림 받기, {state}",
+        "notify-switch.on": "켜짐",
+        "notify-switch.off": "꺼짐",
+        "section-band.region": "주문 받는 곳",
+        "section-band.time": "주문 받는 때",
+        "row.account.value": "{bank} · 끝자리 {last}",
+        "row.account.value-verifying": "{bank} · 끝자리 {last} · 확인 중",
+        "row.account.value-none": "등록한 계좌가 없어요",
+        "row.account.aria": "정산 계좌, {value}. 바꾸기",
+        "section-band.account": "정산",
+        "notify-switch.note": "새 주문이 오면 알림으로 알려 드려요"
+      },
+      "region-edit": {
+        "title": "일하고 싶은 지역을 골라 주세요",
+        "save-settings": "저장하기",
+        "save-toast": "활동 지역을 저장했어요",
+        "leave-dialog": {
+          "title": "저장하지 않고 나갈까요?",
+          "description": "바꾼 내용이 사라져요",
+          "confirm": "나가기",
+          "cancel": "계속 바꾸기"
+        },
+        "description": "고른 지역의 주문만 알려 드려요",
+        "section-band.city": "시",
+        "section-band.district": "구",
+        "setting-field.city": "시",
+        "setting-field.city.placeholder": "시를 골라 주세요",
+        "setting-field.district": "구",
+        "setting-field.district.placeholder": "구를 골라 주세요",
+        "region-district-pick.label": "{city} {district}",
+        "region-district-pick.aria-on": "{city} {district}, 골랐어요. 누르면 빼요",
+        "region-district-pick.aria-off": "{city} {district}, 아직 안 골랐어요. 누르면 골라요",
+        "selected-count": "{n}곳 골랐어요",
+        "selected-count.none": "아직 고른 지역이 없어요",
+        "selected-limit": "최대 {max}곳까지 고를 수 있어요",
+        "selected-remove-aria": "{city} {district} 빼기",
+        "range-title": "주문 받을 거리",
+        "range-label": "내 지역에서 {distance}km까지",
+        "range-aria": "주문 받을 거리, {distance}킬로미터",
+        "range-min": "{min}km",
+        "range-max": "{max}km",
+        "save-hint": "한 곳 이상 골라 주세요",
+        "selected-fraction": "{n} / {max}곳"
+      },
+      "rest-edit": {
+        "title": "쉬고 싶은 기간을 골라 주세요",
+        "description": "쉬는 동안에는 새 주문 알림이 오지 않아요",
+        "save-settings": "저장하기",
+        "save-toast": "쉬는 기간을 저장했어요",
+        "leave-dialog": {
+          "title": "저장하지 않고 나갈까요?",
+          "description": "바꾼 내용이 사라져요",
+          "confirm": "나가기",
+          "cancel": "계속 바꾸기"
+        },
+        "rest-overlap-dialog": {
+          "title": "확정된 작업이 있어요",
+          "description": "겹치는 작업 {n}건은 그대로 진행돼요. 그래도 저장할까요?",
+          "confirm": "저장하기",
+          "cancel": "다시 고르기"
+        },
+        "setting-field.from": "쉬기 시작하는 날",
+        "setting-field.to": "다시 시작하는 날",
+        "setting-field.placeholder": "날짜를 골라 주세요",
+        "setting-field.value": "{date}",
+        "setting-field.aria": "{label}, {value}. 날짜 바꾸기",
+        "row.rest.value-none": "쉬는 기간 없음",
+        "section-band.rest": "쉬는 기간",
+        "date-chips.aria": "쉬는 날짜 고르기",
+        "date-chip.aria-on": "{date}, 선택됨",
+        "date-chip.aria-off": "{date}",
+        "date-chip.aria-busy": "{date}, 확정된 작업이 있어요"
+      },
+      "notify-edit": {
+        "title": "알림 받을 시간을 골라 주세요",
+        "description": "이 시간 밖에는 새 주문 알림이 오지 않아요",
+        "save-settings": "저장하기",
+        "save-toast": "알림 시간을 저장했어요",
+        "leave-dialog": {
+          "title": "저장하지 않고 나갈까요?",
+          "description": "바꾼 내용이 사라져요",
+          "confirm": "나가기",
+          "cancel": "계속 바꾸기"
+        },
+        "setting-field.from": "알림 시작 시간",
+        "setting-field.to": "알림 끝나는 시간",
+        "setting-field.placeholder": "시간을 골라 주세요",
+        "setting-field.value": "{time}",
+        "setting-field.aria": "{label}, {value}. 시간 바꾸기",
+        "notify-switch.label": "새 주문 알림 받기",
+        "notify-switch.aria": "새 주문 알림 받기, {state}",
+        "notify-switch.on": "켜짐",
+        "notify-switch.off": "꺼짐",
+        "section-band.time": "알림 받는 시간",
+        "notify-switch.note": "새 주문이 오면 알림으로 알려 드려요",
+        "time-chips.aria": "알림 시간 고르기",
+        "time-chip.aria-on": "{time}, 선택됨",
+        "time-chip.aria-off": "{time}"
+      },
+      "account-edit": {
+        "title": "정산 계좌를 바꿔요",
+        "description": "본인 명의 계좌만 쓸 수 있어요",
+        "save-settings": "저장하고 본인 확인하기",
+        "bank-sheet": {
+          "title": "은행을 골라 주세요",
+          "close": "닫기"
+        },
+        "leave-dialog": {
+          "title": "저장하지 않고 나갈까요?",
+          "description": "바꾼 내용이 사라져요",
+          "confirm": "나가기",
+          "cancel": "계속 바꾸기"
+        },
+        "setting-field.bank": "은행",
+        "setting-field.bank.placeholder": "은행을 골라 주세요",
+        "setting-field.number": "계좌번호",
+        "setting-field.number.placeholder": "숫자만 입력해 주세요",
+        "setting-field.holder": "예금주",
+        "setting-field.holder.value": "{name}",
+        "section-band.account": "정산 계좌"
+      },
+      "account-identity": {
+        "title": "본인 확인이 필요해요",
+        "description": "돈이 들어가는 계좌라서 한 번 더 확인해요",
+        "verify-identity": "본인 확인하기",
+        "section-band.account": "정산 계좌"
+      },
+      "account-verifying": {
+        "title": "계좌를 확인하고 있어요",
+        "description": "끝날 때까지는 기존 계좌로 지급돼요",
+        "state-badge": "계좌 확인 중",
+        "back-to-settings": "설정으로 돌아가기",
+        "setting-field.value": "{bank} {masked}",
+        "state-note": "확인이 끝나면 알려 드릴게요",
+        "section-band.account": "정산 계좌"
+      },
+      "account-verify-failed": {
+        "title": "계좌를 확인하지 못했어요",
+        "problem-banner": "은행, 계좌번호, 예금주를 다시 확인해 주세요",
+        "re-enter-account": "계좌 다시 입력하기",
+        "section-band.account": "정산 계좌"
+      },
+      "company": {
+        "description": "정산 계좌는 {company}에서 관리해요",
+        "row.region": "활동 지역",
+        "row.rest": "쉬는 기간",
+        "row.notify": "알림 받는 시간",
+        "open-setting-item": "바꾸기",
+        "row.region.value": "{region} 외 {n}곳",
+        "row.region.value-one": "{region}",
+        "row.region.value-none": "아직 정하지 않았어요",
+        "row.region.aria": "활동 지역, {value}. 바꾸기",
+        "row.rest.value": "{from} ~ {to}",
+        "row.rest.value-none": "쉬는 기간 없음",
+        "row.rest.aria": "쉬는 기간, {value}. 바꾸기",
+        "row.notify.value": "오전 {from}시 ~ 오후 {to}시",
+        "row.notify.value-range": "{from} ~ {to}",
+        "row.notify.value-all": "하루 종일",
+        "row.notify.aria": "알림 받는 시간, {value}. 바꾸기",
+        "notify-switch.label": "새 주문 알림 받기",
+        "notify-switch.aria": "새 주문 알림 받기, {state}",
+        "notify-switch.on": "켜짐",
+        "notify-switch.off": "꺼짐",
+        "section-band.region": "주문 받는 곳",
+        "section-band.time": "주문 받는 때",
+        "row.account.value": "{company}에서 받아요",
+        "section-band.account": "정산",
+        "notify-switch.note": "새 주문이 오면 알림으로 알려 드려요"
+      }
+    },
+    "onboarding": {
+      "default": {
+        "skip": "건너뛰기",
+        "title": "가까운 주문을 받아요",
+        "description": "우리 동네 실측 · 시공 주문이 오면 알림으로 바로 알려 드려요",
+        "illustration.alt": "주문 알림이 도착한 휴대폰 그림",
+        "page-indicator.aria": "3장 중 1장",
+        "next-onboarding": "다음"
+      },
+      "step-2": {
+        "skip": "건너뛰기",
+        "title": "현장에서 사진과 견적을 앱으로",
+        "description": "치수를 재고 사진을 찍어 견적까지 앱에서 바로 보내요",
+        "illustration.alt": "휴대폰으로 문을 촬영하는 그림",
+        "page-indicator.aria": "3장 중 2장",
+        "next-onboarding": "다음"
+      },
+      "step-3": {
+        "skip": "건너뛰기",
+        "title": "정산을 한눈에 확인해요",
+        "description": "받을 돈과 받은 돈을 언제든 한 화면에서 볼 수 있어요",
+        "illustration.alt": "정산 내역이 보이는 휴대폰 그림",
+        "page-indicator.aria": "3장 중 3장",
+        "go-login": "시작하기"
+      }
+    },
+    "permission-guide": {
+      "default": {
+        "title": "앱을 쓰려면 세 가지가 필요해요",
+        "description": "허용해 두면 주문을 놓치지 않아요",
+        "item.notification.title": "알림",
+        "item.notification.description": "새 주문이 오면 바로 알려 드려요",
+        "item.camera.title": "카메라",
+        "item.camera.description": "현장 사진과 영상을 앱 안에서 찍어요",
+        "item.location.title": "위치",
+        "item.location.description": "고객 집까지 거리와 도착 여부를 확인해요",
+        "allow-permissions": "허용하고 계속하기",
+        "skip-permission": "나중에 할게요",
+        "skip-warning-dialog": {
+          "title": "나중에 허용할까요?",
+          "description": "알림을 꺼 두면 새 주문을 놓칠 수 있고, 카메라를 막아 두면 사진을 찍을 수 없어요",
+          "confirm": "나중에 할게요",
+          "cancel": "지금 허용하기"
+        }
+      },
+      "denied": {
+        "title": "허용하지 않은 권한이 있어요",
+        "description": "기기 설정에서 켜면 주문 알림과 현장 촬영을 쓸 수 있어요",
+        "item.notification.title": "알림",
+        "item.notification.description": "새 주문이 오면 바로 알려 드려요",
+        "item.camera.title": "카메라",
+        "item.camera.description": "현장 사진과 영상을 앱 안에서 찍어요",
+        "item.location.title": "위치",
+        "item.location.description": "고객 집까지 거리와 도착 여부를 확인해요",
+        "item.state.off": "꺼져 있어요",
+        "item.state.on": "켜져 있어요",
+        "open-device-settings": "기기 설정 열기",
+        "skip-permission": "나중에 할게요",
+        "skip-warning-dialog": {
+          "title": "나중에 허용할까요?",
+          "description": "알림을 꺼 두면 새 주문을 놓칠 수 있고, 카메라를 막아 두면 사진을 찍을 수 없어요",
+          "confirm": "나중에 할게요",
+          "cancel": "지금 허용하기"
+        }
+      }
+    },
+    "legal-doc": {
+      "default": {
+        "top-bar-title": "{doc-title}",
+        "doc.terms": "이용약관",
+        "doc.privacy": "개인정보 처리방침",
+        "doc.location": "위치기반 서비스 이용약관",
+        "doc.marketing": "마케팅 정보 수신 동의",
+        "doc.license": "오픈소스 라이선스",
+        "effective-date": "{date} 시행",
+        "section.1.title": "제1조 (목적)",
+        "paragraph.1": "이 문서의 실제 내용은 법무 확인을 거쳐 이곳에 들어갑니다",
+        "section.2.title": "제2조 (적용 범위)",
+        "paragraph.2": "이 문단은 자리표시 문구이며 실제 약관 본문이 아닙니다",
+        "section.3.title": "제3조 (변경 안내)",
+        "paragraph.3": "내용이 바뀌면 시행 전에 앱 안에서 안내합니다",
+        "close-doc": "닫기",
+        "placeholder.title": "전문을 준비하고 있어요",
+        "placeholder.description": "법무 확인이 끝나면 이곳에서 전체 내용을 볼 수 있어요",
+        "placeholder.open-full": "전문 보기",
+        "placeholder.open-toast": "전문은 준비 중이에요"
+      },
+      "loading": {
+        "title": "문서를 불러오고 있어요"
+      },
+      "error": {
+        "title": "문서를 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "문서를 보려면 인터넷이 필요해요",
+        "description": "연결을 확인한 뒤 다시 열어 주세요",
+        "close-doc": "닫기"
+      }
+    },
+    "app-gate": {
+      "default": {
+        "title": "새 버전으로 업데이트해 주세요",
+        "description": "더 안전하고 빠른 새 버전이 나왔어요. 업데이트하면 이어서 쓸 수 있어요",
+        "version-note": "현재 버전 {current} · 최신 버전 {latest}",
+        "illustration.alt": "업데이트를 알리는 그림",
+        "open-store": "업데이트하기"
+      },
+      "maintenance": {
+        "title": "앱을 고치고 있어요",
+        "description": "{start} ~ {end} 동안 앱을 쓸 수 없어요. 끝나면 바로 이어서 쓸 수 있어요",
+        "kept-note": "진행하던 작업과 보관한 기록은 기기에 그대로 남아 있어요",
+        "illustration.alt": "앱을 고치는 중임을 알리는 그림",
+        "check-again": "끝났는지 확인하기",
+        "continue-work": "진행 중 작업 이어서 하기"
+      },
+      "session-expired": {
+        "title": "다시 로그인해 주세요",
+        "description": "로그인 시간이 지났거나 다른 기기에서 로그인했어요",
+        "kept-note": "진행하던 작업과 보관한 기록은 기기에 그대로 남아 있어요",
+        "illustration.alt": "로그인이 끝났음을 알리는 그림",
+        "go-login": "다시 로그인하기"
+      },
+      "account-suspended": {
+        "title": "계정 이용이 잠시 멈췄어요",
+        "description": "운영팀 확인이 필요해요. 자세한 내용은 전화로 알려 드려요",
+        "illustration.alt": "이용이 멈췄음을 알리는 그림",
+        "call-ops": "운영팀에 전화하기",
+        "call-ops-popover": {
+          "title": "운영팀에 전화해요",
+          "description": "통화는 {hours}에 연결돼요",
+          "confirm": "전화 걸기",
+          "close": "닫기"
+        }
+      },
+      "terms-update": {
+        "title": "약관이 바뀌었어요",
+        "description": "바뀐 내용을 확인하고 동의하면 계속 쓸 수 있어요",
+        "term.terms": "이용약관",
+        "term.privacy": "개인정보 처리방침",
+        "effective-note": "{date}부터 적용돼요",
+        "view-terms": "바뀐 내용 보기",
+        "agree-terms": "동의하고 계속하기",
+        "decline-terms": "동의하지 않을래요",
+        "terms-decline-dialog": {
+          "title": "동의하지 않으면 앱을 쓸 수 없어요",
+          "description": "새 약관에 동의해야 주문을 받고 작업을 이어갈 수 있어요. 아래 방법 중 하나를 골라 주세요",
+          "confirm": "동의하고 계속하기",
+          "contact-ops": "운영팀에 문의하기",
+          "withdraw": "회원 탈퇴하기",
+          "logout": "로그아웃하기",
+          "close": "닫기"
+        }
+      }
+    },
+    "notices": {
+      "default": {
+        "top-bar-title": "공지사항",
+        "tab.all": "전체",
+        "tab.service": "서비스",
+        "tab.policy": "정책",
+        "tab.training": "교육",
+        "tab.settlement": "정산",
+        "pinned-badge": "중요",
+        "unread-dot": "읽지 않은 공지",
+        "notice-row.date": "{date}",
+        "notice-row.aria": "{title}, {date}. 자세히 보기",
+        "open-notice": "자세히 보기",
+        "tab-group.aria": "공지 분류",
+        "tab.aria-on": "{label}, 선택됨",
+        "tab.aria-off": "{label}"
+      },
+      "notice-detail": {
+        "top-bar-title": "공지사항",
+        "notice-category": "{category}",
+        "notice-date": "{date}",
+        "notice-title": "{title}",
+        "notice-body": "{body}",
+        "back-to-list": "목록으로 가기"
+      },
+      "loading": {
+        "title": "공지를 불러오고 있어요"
+      },
+      "empty": {
+        "title": "새 공지가 없어요",
+        "description": "운영팀이 소식을 올리면 여기에 모아 드려요",
+        "open-home": "홈으로 가기"
+      },
+      "error": {
+        "title": "공지를 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "기기에 저장된 공지만 보여요",
+        "description": "연결되면 새 공지를 불러와요",
+        "open-notice": "자세히 보기",
+        "tab-group.aria": "공지 분류",
+        "tab.aria-on": "{label}, 선택됨",
+        "tab.aria-off": "{label}"
+      }
+    },
+    "support": {
+      "default": {
+        "top-bar-title": "운영팀 문의",
+        "title": "도움이 필요하세요?",
+        "description": "급하면 전화로, 천천히 물어보려면 글로 남겨 주세요",
+        "call-ops": "전화하기",
+        "start-inquiry": "문의하기",
+        "call-ops-popover": {
+          "title": "운영팀에 전화해요",
+          "description": "통화는 {hours}에 연결돼요",
+          "confirm": "전화 걸기",
+          "close": "닫기"
+        },
+        "faq.heading": "자주 묻는 질문",
+        "faq.1.question": "정산은 어디서 확인하나요?",
+        "faq.1.answer": "정산 화면에서 건별 지급 예정일과 받을 돈을 볼 수 있어요",
+        "faq.2.question": "방문 날짜를 바꾸고 싶어요",
+        "faq.2.answer": "작업 상세에서 일정 변경 요청을 보내면 고객에게 전달돼요",
+        "faq.3.question": "사진이 찍히지 않아요",
+        "faq.3.answer": "카메라 권한이 켜져 있는지 앱 설정에서 확인해 주세요",
+        "inquiries.heading": "내 문의 내역",
+        "inquiry-row.status.waiting": "답변 대기",
+        "inquiry-row.status.answered": "답변 완료",
+        "inquiry-row.aria": "{type}, {status}, {date}. 자세히 보기"
+      },
+      "empty": {
+        "title": "남긴 문의가 없어요",
+        "description": "궁금한 점이 생기면 편하게 물어보세요",
+        "call-ops": "전화하기",
+        "start-inquiry": "문의하기"
+      },
+      "inquiry-form": {
+        "top-bar-title": "문의하기",
+        "title": "어떤 일이 있나요?",
+        "type-field.label": "문의 유형",
+        "type-field.placeholder": "유형을 골라 주세요",
+        "job-field.label": "관련 작업",
+        "job-field.placeholder": "작업을 골라 주세요",
+        "job-field.none": "관련 작업 없음",
+        "body.label": "문의 내용",
+        "body.placeholder": "상황을 자세히 알려 주세요",
+        "body.count": "{n}자 / {max}자",
+        "photo-note": "사진은 첨부할 수 없어요. 필요하면 운영팀이 따로 알려 드려요",
+        "submit-inquiry": "문의 보내기",
+        "inquiry-type-sheet": {
+          "title": "문의 유형을 골라 주세요",
+          "option.job": "작업 · 일정",
+          "option.settlement": "정산",
+          "option.review": "가입 · 심사",
+          "option.app": "앱 사용",
+          "option.etc": "그 밖의 문의",
+          "close": "닫기"
+        },
+        "inquiry-job-sheet": {
+          "title": "어떤 작업이에요?",
+          "option.none": "특정 작업은 없어요",
+          "job-row": "{work} · {area} · {date}",
+          "close": "닫기"
+        },
+        "leave-dialog": {
+          "title": "저장하지 않고 나갈까요?",
+          "description": "쓴 내용이 사라져요",
+          "confirm": "나가기",
+          "cancel": "계속 쓰기"
+        }
+      },
+      "inquiry-submitted": {
+        "title": "문의를 보냈어요",
+        "description": "답변은 알림으로 알려 드려요",
+        "back-to-support": "문의 목록 보기",
+        "back-to-origin": "원래 화면으로 가기"
+      },
+      "inquiry-detail": {
+        "top-bar-title": "문의 내용",
+        "question.heading": "내가 남긴 문의",
+        "question.meta": "{type} · {date}",
+        "answer.heading": "운영팀 답변",
+        "status.waiting": "답변을 기다리고 있어요",
+        "status.answered": "답변이 도착했어요",
+        "answer.waiting-note": "확인하는 대로 알림으로 알려 드려요",
+        "ask-followup": "추가로 문의하기"
+      },
+      "loading": {
+        "title": "문의 내역을 불러오고 있어요"
+      },
+      "error": {
+        "title": "문의 내역을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "글 문의는 연결된 뒤에 보낼 수 있어요",
+        "description": "급하면 운영팀에 전화해 주세요",
+        "call-ops": "전화하기",
+        "call-ops-popover": {
+          "title": "운영팀에 전화해요",
+          "description": "통화는 {hours}에 연결돼요",
+          "confirm": "전화 걸기",
+          "close": "닫기"
+        }
+      }
+    },
+    "chat": {
+      "default": {
+        "top-bar-title": "고객 채팅",
+        "header.subtitle": "{work} · {area}",
+        "safe-number-note": "안심번호로 연결돼서 번호가 보이지 않아요",
+        "period-note": "작업이 끝나고 {days}일 동안 대화할 수 있어요",
+        "message.time": "{time}",
+        "message.read": "읽음",
+        "message.aria.mine": "내 메시지, {time}. {body}",
+        "message.aria.customer": "고객 메시지, {time}. {body}",
+        "input.placeholder": "메시지를 입력해 주세요",
+        "send-message": "보내기",
+        "quick-phrase-button": "빠른 문구",
+        "quick-phrase-sheet": {
+          "title": "빠른 문구",
+          "phrase.greeting": "안녕하세요, OPK 설치 기사예요",
+          "phrase.arrive-10": "10분 뒤 도착해요",
+          "phrase.arrived": "도착했어요. 문 앞에 있어요",
+          "phrase.parking": "주차할 곳이 있을까요?",
+          "phrase.call-me": "통화 가능하신가요?",
+          "close": "닫기"
+        },
+        "input.placeholder-short": "메시지를 써 주세요"
+      },
+      "empty": {
+        "top-bar-title": "고객 채팅",
+        "header.subtitle": "{work} · {area}",
+        "safe-number-note": "안심번호로 연결돼서 번호가 보이지 않아요",
+        "message.time": "{time}",
+        "message.read": "읽음",
+        "message.aria.mine": "내 메시지, {time}. {body}",
+        "message.aria.customer": "고객 메시지, {time}. {body}",
+        "title": "아직 대화가 없어요",
+        "description": "빠른 문구로 먼저 인사해 보세요",
+        "input.placeholder": "메시지를 입력해 주세요",
+        "send-message": "보내기",
+        "quick-phrase-button": "빠른 문구",
+        "quick-phrase-sheet": {
+          "title": "빠른 문구",
+          "phrase.greeting": "안녕하세요, OPK 설치 기사예요",
+          "phrase.arrive-10": "10분 뒤 도착해요",
+          "phrase.arrived": "도착했어요. 문 앞에 있어요",
+          "phrase.parking": "주차할 곳이 있을까요?",
+          "phrase.call-me": "통화 가능하신가요?",
+          "close": "닫기"
+        }
+      },
+      "send-failed": {
+        "top-bar-title": "고객 채팅",
+        "header.subtitle": "{work} · {area}",
+        "safe-number-note": "안심번호로 연결돼서 번호가 보이지 않아요",
+        "message.time": "{time}",
+        "message.read": "읽음",
+        "message.aria.mine": "내 메시지, {time}. {body}",
+        "message.aria.customer": "고객 메시지, {time}. {body}",
+        "problem-banner": "메시지를 보내지 못했어요",
+        "message.failed": "전송 실패",
+        "input.placeholder": "메시지를 입력해 주세요",
+        "resend-message": "다시 보내기",
+        "input.placeholder-short": "메시지를 써 주세요"
+      },
+      "closed": {
+        "top-bar-title": "고객 채팅",
+        "header.subtitle": "{work} · {area}",
+        "safe-number-note": "안심번호로 연결돼서 번호가 보이지 않아요",
+        "message.time": "{time}",
+        "message.read": "읽음",
+        "message.aria.mine": "내 메시지, {time}. {body}",
+        "message.aria.customer": "고객 메시지, {time}. {body}",
+        "closed-banner": "작업이 끝나고 {days}일이 지나서 읽기만 할 수 있어요",
+        "input.disabled": "메시지를 보낼 수 없어요"
+      },
+      "loading": {
+        "title": "대화를 불러오고 있어요"
+      },
+      "error": {
+        "title": "대화를 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "top-bar-title": "고객 채팅",
+        "header.subtitle": "{work} · {area}",
+        "safe-number-note": "안심번호로 연결돼서 번호가 보이지 않아요",
+        "message.time": "{time}",
+        "message.read": "읽음",
+        "message.aria.mine": "내 메시지, {time}. {body}",
+        "message.aria.customer": "고객 메시지, {time}. {body}",
+        "offline-banner": "인터넷이 끊겼어요",
+        "input.disabled": "연결되면 보낼 수 있어요",
+        "description": "급하면 고객에게 전화해 주세요",
+        "call-customer": "고객에게 전화",
+        "call-popover": {
+          "title": "안심번호로 연결돼요",
+          "description": "고객에게는 기사님 번호가 보이지 않아요",
+          "confirm": "전화 걸기"
+        }
+      }
+    },
+    "record-view": {
+      "default": {
+        "top-bar-title": "내 기록",
+        "read-only-note": "읽기만 할 수 있어요. 고치려면 운영팀에 문의해 주세요",
+        "open-photo": "크게 보기",
+        "photo.masked-count": "가림 {n}곳",
+        "section.dimensions": "실측 치수",
+        "dimension-row": "{point} 가로 {width}mm · 세로 {height}mm",
+        "section.photos": "가림 처리한 사진",
+        "section.quote": "보낸 견적",
+        "quote-view": "보낸 견적 보기",
+        "photo-viewer-dialog": {
+          "title": "{slot} 사진",
+          "description": "얼굴과 서류는 자동으로 가렸어요",
+          "masked-count": "가림 {n}곳",
+          "close": "닫기"
+        }
+      },
+      "install-record": {
+        "top-bar-title": "내 기록",
+        "read-only-note": "읽기만 할 수 있어요. 고치려면 운영팀에 문의해 주세요",
+        "open-photo": "크게 보기",
+        "photo.masked-count": "가림 {n}곳",
+        "section.before-photos": "시공 전 사진",
+        "section.after-photos": "시공 후 사진",
+        "section.video": "작동 영상",
+        "video-length": "{time}",
+        "photo-viewer-dialog": {
+          "title": "{slot} 사진",
+          "description": "얼굴과 서류는 자동으로 가렸어요",
+          "masked-count": "가림 {n}곳",
+          "close": "닫기"
+        }
+      },
+      "as-record": {
+        "top-bar-title": "내 기록",
+        "read-only-note": "읽기만 할 수 있어요. 고치려면 운영팀에 문의해 주세요",
+        "open-photo": "크게 보기",
+        "photo.masked-count": "가림 {n}곳",
+        "section.as-before": "점검 전 사진",
+        "section.as-after": "점검 후 사진",
+        "section.as-note": "조치 내용",
+        "photo-viewer-dialog": {
+          "title": "{slot} 사진",
+          "description": "얼굴과 서류는 자동으로 가렸어요",
+          "masked-count": "가림 {n}곳",
+          "close": "닫기"
+        }
+      },
+      "written-only": {
+        "top-bar-title": "내 기록",
+        "title": "글로만 남긴 기록이에요",
+        "description": "촬영 동의를 받지 못해 사진 없이 기록 글만 남았어요",
+        "section.written": "기록 글",
+        "read-only-note": "읽기만 할 수 있어요. 고치려면 운영팀에 문의해 주세요"
+      },
+      "loading": {
+        "title": "기록을 불러오고 있어요"
+      },
+      "error": {
+        "title": "기록을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "top-bar-title": "내 기록",
+        "read-only-note": "읽기만 할 수 있어요. 고치려면 운영팀에 문의해 주세요",
+        "open-photo": "크게 보기",
+        "photo.masked-count": "가림 {n}곳",
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "기기에 있는 기록만 보여요",
+        "photo-remote": "{slot}",
+        "photos-offline-hint": "연결되면 사진을 볼 수 있어요"
+      }
+    },
+    "app-settings": {
+      "default": {
+        "top-bar-title": "앱 설정",
+        "section.notification": "알림",
+        "row.new-order": "새 주문 · 작업",
+        "row.new-order.note": "업무에 꼭 필요해서 끌 수 없어요. 소리와 진동만 바꿀 수 있어요",
+        "row.reschedule": "일정 변경",
+        "row.reschedule.note": "방문 날짜가 바뀌면 꼭 알려 드려요. 업무에 꼭 필요해서 끌 수 없어요",
+        "row.reschedule.note-short": "업무에 꼭 필요해서 끌 수 없어요",
+        "row.settlement": "정산",
+        "row.settlement.note": "돈이 들어오거나 정산 상태가 바뀌면 알려 드려요",
+        "row.notice": "공지",
+        "row.notice.note": "서비스 · 교육 · 정책 소식을 알려 드려요",
+        "row.sound": "소리",
+        "row.sound.note": "알림이 올 때 소리를 내요",
+        "row.vibration": "진동",
+        "row.vibration.note": "알림이 올 때 진동해요",
+        "row.notify-time": "알림 받는 시간",
+        "row.notify-time.value": "{from} ~ {to}",
+        "switch.aria.on": "{label} 켜짐",
+        "switch.aria.off": "{label} 꺼짐",
+        "section.account": "계정",
+        "row.name": "이름",
+        "row.phone": "휴대폰 번호",
+        "phone-change-note": "휴대폰 번호를 바꾸려면 운영팀에 문의해 주세요",
+        "contact-ops": "운영팀에 문의하기",
+        "section.info": "앱 정보",
+        "row.version": "앱 버전",
+        "row.version.latest": "최신 버전이에요",
+        "row.version.update": "{version} 업데이트하기",
+        "row.terms": "이용약관",
+        "row.privacy": "개인정보 처리방침",
+        "row.license": "오픈소스 라이선스",
+        "withdraw-link": "회원 탈퇴",
+        "open-setting-item": "열기",
+        "row.new-order.note-short": "업무에 꼭 필요해서 끌 수 없어요",
+        "row.settlement.note-short": "정산 소식을 바로 알려 드려요"
+      },
+      "push-blocked": {
+        "top-bar-title": "앱 설정",
+        "section.notification": "알림",
+        "row.new-order": "새 주문 · 작업",
+        "row.new-order.note": "업무에 꼭 필요해서 끌 수 없어요. 소리와 진동만 바꿀 수 있어요",
+        "row.reschedule": "일정 변경",
+        "row.reschedule.note": "방문 날짜가 바뀌면 꼭 알려 드려요. 업무에 꼭 필요해서 끌 수 없어요",
+        "row.reschedule.note-short": "업무에 꼭 필요해서 끌 수 없어요",
+        "row.settlement": "정산",
+        "row.settlement.note": "돈이 들어오거나 정산 상태가 바뀌면 알려 드려요",
+        "row.notice": "공지",
+        "row.notice.note": "서비스 · 교육 · 정책 소식을 알려 드려요",
+        "row.sound": "소리",
+        "row.sound.note": "알림이 올 때 소리를 내요",
+        "row.vibration": "진동",
+        "row.vibration.note": "알림이 올 때 진동해요",
+        "row.notify-time": "알림 받는 시간",
+        "row.notify-time.value": "{from} ~ {to}",
+        "switch.aria.on": "{label} 켜짐",
+        "switch.aria.off": "{label} 꺼짐",
+        "section.account": "계정",
+        "row.name": "이름",
+        "row.phone": "휴대폰 번호",
+        "phone-change-note": "휴대폰 번호를 바꾸려면 운영팀에 문의해 주세요",
+        "contact-ops": "운영팀에 문의하기",
+        "section.info": "앱 정보",
+        "row.version": "앱 버전",
+        "row.version.latest": "최신 버전이에요",
+        "row.version.update": "{version} 업데이트하기",
+        "row.terms": "이용약관",
+        "row.privacy": "개인정보 처리방침",
+        "row.license": "오픈소스 라이선스",
+        "withdraw-link": "회원 탈퇴",
+        "open-setting-item": "열기",
+        "blocked-banner": "기기 알림이 꺼져 있어 새 주문을 못 받아요",
+        "blocked-description": "기기 설정에서 알림을 켜면 새 주문을 바로 받을 수 있어요",
+        "open-device-settings": "기기 설정 열기",
+        "open-push-settings": "알림 설정 열기",
+        "row.new-order.note-short": "업무에 꼭 필요해서 끌 수 없어요",
+        "row.settlement.note-short": "정산 소식을 바로 알려 드려요"
+      },
+      "error": {
+        "title": "설정을 불러오지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "top-bar-title": "앱 설정",
+        "section.notification": "알림",
+        "row.new-order": "새 주문 · 작업",
+        "row.new-order.note": "업무에 꼭 필요해서 끌 수 없어요. 소리와 진동만 바꿀 수 있어요",
+        "row.reschedule": "일정 변경",
+        "row.reschedule.note": "방문 날짜가 바뀌면 꼭 알려 드려요. 업무에 꼭 필요해서 끌 수 없어요",
+        "row.reschedule.note-short": "업무에 꼭 필요해서 끌 수 없어요",
+        "row.settlement": "정산",
+        "row.settlement.note": "돈이 들어오거나 정산 상태가 바뀌면 알려 드려요",
+        "row.notice": "공지",
+        "row.notice.note": "서비스 · 교육 · 정책 소식을 알려 드려요",
+        "row.sound": "소리",
+        "row.sound.note": "알림이 올 때 소리를 내요",
+        "row.vibration": "진동",
+        "row.vibration.note": "알림이 올 때 진동해요",
+        "row.notify-time": "알림 받는 시간",
+        "row.notify-time.value": "{from} ~ {to}",
+        "switch.aria.on": "{label} 켜짐",
+        "switch.aria.off": "{label} 꺼짐",
+        "section.account": "계정",
+        "row.name": "이름",
+        "row.phone": "휴대폰 번호",
+        "phone-change-note": "휴대폰 번호를 바꾸려면 운영팀에 문의해 주세요",
+        "contact-ops": "운영팀에 문의하기",
+        "section.info": "앱 정보",
+        "row.version": "앱 버전",
+        "row.version.latest": "최신 버전이에요",
+        "row.version.update": "{version} 업데이트하기",
+        "row.terms": "이용약관",
+        "row.privacy": "개인정보 처리방침",
+        "row.license": "오픈소스 라이선스",
+        "withdraw-link": "회원 탈퇴",
+        "open-setting-item": "열기",
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "연결되면 바꿀 수 있어요",
+        "description": "알림 설정은 인터넷이 연결된 뒤에 바꿀 수 있어요",
+        "offline-desc": "저장된 설정을 보여 드려요",
+        "row.new-order.note-short": "업무에 꼭 필요해서 끌 수 없어요",
+        "row.settlement.note-short": "정산 소식을 바로 알려 드려요"
+      }
+    },
+    "withdraw": {
+      "default": {
+        "top-bar-title": "회원 탈퇴",
+        "title": "탈퇴하기 전에 확인해 주세요",
+        "description": "탈퇴하면 되돌릴 수 없어요",
+        "notice.record": "기록은 {years}년 동안 보관한 뒤 지워져요",
+        "notice.settlement": "받을 돈이 남아 있으면 정산이 끝나야 탈퇴할 수 있어요",
+        "notice.rejoin": "다시 가입하려면 처음부터 심사를 받아야 해요",
+        "request-withdraw": "탈퇴하기",
+        "withdraw-reason-sheet": {
+          "title": "탈퇴하는 이유를 알려 주세요",
+          "description": "더 나은 앱을 만드는 데 참고해요",
+          "option.few-orders": "주문이 적어요",
+          "option.hard-to-use": "앱이 쓰기 어려워요",
+          "option.settlement": "정산이 아쉬워요",
+          "option.stop-work": "일을 그만둬요",
+          "option.other": "그 밖의 이유가 있어요",
+          "close": "닫기"
+        },
+        "withdraw-confirm-dialog": {
+          "title": "정말 탈퇴할까요?",
+          "description": "되돌릴 수 없어요. 기록은 {years}년이 지나면 지워져요",
+          "confirm": "탈퇴하기",
+          "cancel": "계속 쓸게요"
+        },
+        "keep-using": "탈퇴하지 않을게요"
+      },
+      "blocked": {
+        "top-bar-title": "회원 탈퇴",
+        "title": "지금은 탈퇴할 수 없어요",
+        "description": "진행 중인 작업 {jobs}건과 지급 대기 정산 {payments}건이 있어요. 모두 끝나면 탈퇴할 수 있어요",
+        "open-job-list": "진행 중인 작업 보기"
+      },
+      "company": {
+        "top-bar-title": "회원 탈퇴",
+        "title": "소속 해제는 관리자가 해요",
+        "description": "{company} 관리자가 소속을 해제하면 탈퇴할 수 있어요",
+        "notify-manager": "관리자에게 알리기",
+        "notify-manager-toast": "관리자에게 알렸어요"
+      },
+      "done": {
+        "title": "탈퇴를 마쳤어요",
+        "description": "그동안 함께해 주셔서 고마워요. 기록은 {years}년 보관한 뒤 지워져요",
+        "go-login": "처음으로 가기"
+      },
+      "loading": {
+        "title": "탈퇴할 수 있는지 확인하고 있어요"
+      },
+      "error": {
+        "title": "확인하지 못했어요",
+        "description": "인터넷 연결을 확인하고 다시 불러와 주세요",
+        "retry": "다시 불러오기"
+      },
+      "offline": {
+        "offline-banner": "인터넷이 끊겼어요",
+        "title": "탈퇴하려면 인터넷이 필요해요",
+        "description": "연결을 확인한 뒤 다시 열어 주세요"
+      },
+      "blocked-settlement": {
+        "top-bar-title": "회원 탈퇴",
+        "title": "정산이 끝나야 탈퇴할 수 있어요",
+        "description": "지급 대기 정산 {payments}건이 있어요. {date}에 지급될 예정이에요",
+        "open-settlement": "정산 보기"
+      }
+    }
+  },
+  "common": {
+    "button.retry": "다시 불러오기",
+    "button.close": "닫기",
+    "button.back": "뒤로",
+    "button.confirm": "확인",
+    "button.cancel": "취소",
+    "button.next": "다음",
+    "button.go-home": "홈으로",
+    "button.leave": "나가기",
+    "button.stay": "계속하기",
+    "banner.offline": "인터넷이 끊겼어요. 가능한 일은 계속할 수 있어요",
+    "banner.queued": "보관했어요. 연결되면 자동으로 보내요",
+    "tab.home": "홈",
+    "tab.schedule": "일정",
+    "tab.jobs": "작업",
+    "tab.settlement": "정산",
+    "tab.my": "마이",
+    "label.notifications": "알림",
+    "label.directions": "길찾기",
+    "label.call-customer": "고객에게 전화",
+    "deadline.remaining": "{time} 남음",
+    "deadline.accepted": "수락 완료",
+    "cta-suffix.minutes": "· {minutes}분 남음",
+    "cta-suffix.seconds": "· {seconds}초 남음",
+    "toast.saved": "저장했어요",
+    "toast.copied": "복사했어요",
+    "toast.connection-restored": "다시 연결됐어요. 보관한 내용을 보내고 있어요",
+    "photo-guide.stand": "바닥의 원 안에 서 주세요",
+    "photo-guide.front.title": "정면 사진",
+    "photo-guide.front": "문이 가운데 오게 정면에서 찍어요",
+    "photo-guide.left.title": "왼쪽 사진",
+    "photo-guide.left": "문틀 왼쪽이 보이게 비스듬히 찍어요",
+    "photo-guide.right.title": "오른쪽 사진",
+    "photo-guide.right": "문틀 오른쪽이 보이게 비스듬히 찍어요",
+    "photo-guide.ceiling.title": "천장 사진",
+    "photo-guide.ceiling": "문틀 위가 가운데 오게 올려다봐요",
+    "photo-guide.floor.title": "바닥 사진",
+    "photo-guide.floor": "문턱이 가운데 오게 내려다봐요",
+    "photo-guide.privacy": "얼굴과 서류는 알아서 가려져요",
+    "photo-guide.install.front": "문 전체가 보이게 정면에서 찍어요",
+    "photo-guide.install.open": "문을 연 채로 전체가 보이게 찍어요",
+    "photo-guide.install.closed": "문을 닫고 전체가 보이게 찍어요",
+    "photo-guide.install.hardware": "부품이 크게 보이게 가까이 찍어요",
+    "photo-guide.as.before": "고칠 곳이 가운데 오게 찍어요",
+    "photo-guide.as.after": "고친 곳이 가운데 오게 찍어요",
+    "photo-guide.card-title.next": "다음 차례 · {slot}",
+    "photo-guide.card-title.preview": "{slot} · 미리 보기",
+    "photo-guide.slot.front": "정면",
+    "photo-guide.slot.left": "왼쪽",
+    "photo-guide.slot.right": "오른쪽",
+    "photo-guide.slot.ceiling": "천장",
+    "photo-guide.slot.floor": "바닥",
+    "photo-guide.slot.open": "열린 상태",
+    "photo-guide.slot.closed": "닫힌 상태",
+    "photo-guide.slot.hardware": "부품 가까이",
+    "photo-guide.alt.front": "바닥의 원 안에 서서 폰을 문 정면으로 향해 찍는 모습",
+    "photo-guide.alt.left": "바닥의 원 안에서 폰을 왼쪽으로 돌려 문틀 왼쪽을 찍는 모습",
+    "photo-guide.alt.right": "바닥의 원 안에서 폰을 오른쪽으로 돌려 문틀 오른쪽을 찍는 모습",
+    "photo-guide.alt.ceiling": "바닥의 원 안에 서서 폰을 위로 들어 문틀 윗부분을 찍는 모습",
+    "photo-guide.alt.floor": "바닥의 원 안에 서서 폰을 아래로 향해 문턱을 찍는 모습",
+    "photo-guide.alt.install-front": "바닥의 원 안에 서서 문 전체가 보이게 정면에서 찍는 모습",
+    "photo-guide.alt.install-open": "바닥의 원 안에 서서 문을 연 채로 전체를 찍는 모습",
+    "photo-guide.alt.install-closed": "바닥의 원 안에 서서 문을 닫고 전체를 찍는 모습",
+    "photo-guide.alt.install-hardware": "폰을 부품 가까이 대고 크게 찍는 모습",
+    "photo-list.heading": "찍을 사진 {total}장",
+    "photo-list.count": "{done}장 찍었어요",
+    "photo-list.state.done": "찍었어요",
+    "photo-list.state.next": "다음 차례",
+    "photo-list.state.empty": "남았어요",
+    "photo-list.aria.done": "{slot}, 찍었어요. 사진 크게 보기",
+    "photo-list.aria.other": "{slot}, {state}. 촬영 안내 보기",
+    "photo-guide.slot.before": "조치 전",
+    "photo-guide.slot.after": "조치 후",
+    "photo-guide.alt.as-before": "고칠 곳이 가운데 오게 가까이서 찍는 모습",
+    "photo-guide.alt.as-after": "고친 곳이 가운데 오게 가까이서 찍는 모습",
+    "time.minutes-seconds": "{m}분 {s}초",
+    "time.seconds": "{s}초",
+    "time.minutes": "{m}분",
+    "time.hours-minutes": "{h}시간 {m}분",
+    "time.hours": "{h}시간",
+    "time.days": "{d}일",
+    "time.remaining": "{time} 남음",
+    "time.elapsed": "{time} 지남",
+    "time.ago": "{time} 전",
+    "time.later": "{time} 뒤",
+    "time.just-now": "방금",
+    "time.expired": "시간이 지났어요",
+    "time.aria.remaining": "{time} 남았어요",
+    "time.aria.elapsed": "{time} 지났어요",
+    "job-progress.step.reserve": "예약",
+    "job-progress.step.measure": "실측",
+    "job-progress.step.quote": "견적",
+    "job-progress.step.install": "시공",
+    "job-progress.step.done": "완료",
+    "job-progress.step.as.reserve": "예약",
+    "job-progress.step.as.check": "점검",
+    "job-progress.step.as.done": "완료",
+    "job-progress.aria-current": "{total}단계 중 {n}단계, 지금은 {step} 단계예요",
+    "job-progress.aria-done": "{step} 단계 끝났어요",
+    "job-progress.aria-todo": "{step} 단계는 아직이에요",
+    "job-detail.collapsed.line1": "{work} · {area}",
+    "work-kind.measure-only": "실측만",
+    "work-kind.measure-install": "실측 후 시공",
+    "work-kind.install-only": "시공만",
+    "housing.apartment": "아파트",
+    "housing.villa": "빌라",
+    "housing.house": "단독주택",
+    "housing.officetel": "오피스텔",
+    "photo-guide.card-title.done": "찍은 사진 {n}장",
+    "photo-guide.card-desc.done": "모두 찍었어요. 다음 단계로 넘어가요",
+    "photo-guide.card-desc.done-locked": "동의한 {n}장은 다 찍었어요. 잠긴 {locked}칸은 서면으로 남겨요",
+    "photo-guide.slot.video": "작동 영상",
+    "toast.reschedule-requested": "일정 변경을 요청했어요. 답이 오면 알려 드려요",
+    "toast.reschedule-resent": "일정 변경을 다시 요청했어요",
+    "toast.period-applied": "기간을 바꿨어요",
+    "toast.give-up-done": "이 작업을 포기했어요",
+    "toast.install-passed": "이번 시공은 넘겼어요",
+    "toast.proposal-sent": "다른 날짜를 제안했어요",
+    "toast.opinion-sent": "의견을 보냈어요",
+    "toast.device-settings": "기기 설정을 열었어요. 켠 뒤 앱으로 돌아와 주세요",
+    "toast.storage-settings": "저장 공간 설정을 열었어요. 공간을 비운 뒤 돌아와 주세요",
+    "toast.external-opened": "다른 앱에서 열었어요. 끝나면 앱으로 돌아와 주세요",
+    "toast.photo-added": "사진을 추가했어요",
+    "toast.training-opened": "교육 안내를 열었어요"
+  },
+  "notes": {
+    "offer-preview.default.title-meta": "키 추가(기존 값 변경 없음) · 제목 아래 메타 줄 · {work-kind} 는 common.work-kind.*(실측만 / 실측 후 시공 / 시공만), {housing} 은 common.housing.* 값 · 예: '실측 후 시공 · 아파트' · 360px 한 줄 · 가운뎃점은 짝 나열 예외 · company 상태도 같은 키",
+    "offer-preview.default.payout-formula-short": "키 추가(payout-formula 는 그대로) · 시안 B′ 계산 줄 · 360px 한 줄(한글 약 20자) · 기호 − 는 숫자 계산 자리라 허용 · 화면에는 짧은 식, 스크린리더 aria-label 에는 긴 문장 payout-formula 를 쓴다 · company · success 도 같은 키",
+    "common.work-kind": "키 추가 · 작업 범위 3가지 고정 표기 · 시안 값 '실측 후 시공' 기준",
+    "common.housing": "키 추가 · llm-inferred · 아파트 외 값(빌라·단독주택·오피스텔)은 PRD housingType 값 목록 확인 필요",
+    "offer-preview.default.title-line1": "시안 B′ 두 줄 제목의 첫 줄(키 추가, title 값은 변경 없음) · 360px 한 줄 기준 · order-meta 와 같은 값이라 두 곳에 쓰지 않도록 시안에서 택일",
+    "offer-preview.default.title-aria": "접근성 이름 · 두 줄을 한 문장으로 읽음, 가운뎃점과 km 를 소리 나는 말로 풀어 씀 · company 상태도 같은 키",
+    "offer-preview.default.accept-and-pick-slot": "writing:원칙2 · 버튼은 행동으로 끝남 · DR-6 한 줄(13자). 3분 이하는 common.cta-suffix.minutes 를 붙임",
+    "offer-preview.default.accept-and-pick-slot-short": "DR-6 · 360px 에서 한 줄이 안 되면 '수락하기 · 2분 남음'",
+    "offer-preview.default.decline-note": "writing:원칙9 · T-3 다음에 일어날 일 + T-4 불안 줄이기 · 문장 둘 사이에만 마침표",
+    "offer-preview.default.slot-sheet.description": "고르는 시트(날짜 미선택)에서만 '고르면' 사용",
+    "offer-preview.default.slot-sheet.confirm-description": "preview-review 회차 7: 확인 단계는 '수락하면'",
+    "offer-preview.success.slot-clash-reason": "preview-review 회차 7: 수락 전 문장('골라도 되지만')을 완료 상태 문장으로",
+    "offer-preview.success.toast": "pv-41: 상단 '수락 완료'·제목과 같은 말을 세 번 하지 않도록 '고객에게 알림을 보냈어요'(다른 정보)로 차별화. 3D 아이콘과 겹치면 토스트를 쓰지 않아도 됨(키를 쓰지 않으면 토스트 없음)",
+    "offer-preview.fail-taken.title": "prd §4 수락 실패 문구 기준 + 이유 뒤 다음 행동(원칙8·9)",
+    "offer-preview.fail-limit.description": "prd §9 예시 '진행 중인 작업을 먼저 끝내 주세요' 그대로 · 한도 5건은 가 값(placeholder)",
+    "offer-preview.fail-skill.title": "prd §4 · [교육 신청] 버튼은 apply-training",
+    "offer-preview.company.accept-on-behalf-and-pick-slot": "prd §4 '○○기업을 대신해 수락' — 기업명은 state-note 와 시트 제목에 두고 버튼은 14자 안팎으로 줄임",
+    "common.photo-guide.stand": "preview-review 회차 7: 3D 안내 컷(바닥의 원 · 휴대폰 방향)과 맞춘 임시 문구 정리",
+    "measure-flow.photos-incomplete.title": "design-rules §6: '사진 2장만 더 찍어 주세요'",
+    "job-detail.default.task-description": "writing:원칙3 · 버튼 이름을 따옴표로 짚어 알려 줌",
+    "issue-report.default.top-bar-title": "writing:원칙3 · A/S 는 영어 약어라 '시공 후 점검'으로 풀어 씀(project 용어 사전)",
+    "login.default.legal-note": "약관 안내는 하십시오체(core §6) · 끝 마침표 없음",
+    "home.default.todo-title": "T-2: 홈 섹션 제목은 짧은 명사구 허용(행 안은 문장)",
+    "settlement.default.pay-rule-popover.description": "지급 요일은 가 값이라 날짜를 쓰지 않음(llm-inferred)",
+    "issue-report.as-detail-warranty.description": "flows 'A/S 금액 세 갈래' · 무상은 정산 없음",
+    "placeholders": "{date} 11월 13일 · {dateTime} 11월 13일 오후 1시 ~ 4시 · {time} 14분 32초 · {amount}/{gross}/{fee} 숫자(쉼표) · {work} 실측/시공 · {area} 동 이름 · {company} 기업명 · {minutes}/{seconds} 내림 값(DR-6) · {slot} 사진 칸 이름 · {left}/{done}/{total}/{n} 숫자",
+    "common.photo-guide.front": "writing:원칙2 · 카드 안 한 줄(16자 안팎) · 3D 안내(바닥의 원 · 휴대폰 방향)와 일치",
+    "common.photo-guide.install.*": "writing:원칙2 · 시공 4컷 한 줄 · slot 이름(정면 · 열린 상태 · 닫힌 상태 · 부품 가까이)과 맞춤",
+    "common.photo-guide.as.*": "llm-inferred · A/S 조치 전·후 칸 이름이 계약에 없어 각도 대신 고칠 곳 기준으로 씀",
+    "common.photo-guide.privacy": "writing:원칙2 · 목록 아래 한 번만(DR-41), 줄마다 반복 금지",
+    "common.photo-list.state.*": "writing:원칙7 · 아이콘만으로 말하지 않고 글자 상태 문장(DR-41)",
+    "common.photo-list.aria.*": "writing:원칙1 · 스크린리더가 부위 + 상태 + 누르면 생기는 일을 읽음",
+    "common.photo-guide.alt.*": "writing:원칙1 · 3D 컷마다 서는 곳(바닥의 원)과 폰 방향을 말함",
+    "common.time.*": "writing:원칙6 · 분·초 단위 표기 통일. {m}·{s}·{h}·{d} 는 내림 값. 0인 단위는 생략하고 조합은 코드가 고름(1분 이상이면 분+초, 1분 미만이면 초만, 정각이면 분만). DR-6",
+    "common.photo-guide.slot.before": "prd · 시공 후 점검 사진 칸 이름(조치 전/조치 후) · 용어 사전 '시공 후 점검'",
+    "activity-settings.region-edit.range-*": "llm-inferred · seed-map 에 슬라이더 요소 없음. 코드에 슬라이더가 있을 때만 쓰는 예비 문구 — 계약(구조) 확인 필요",
+    "activity-settings.region-edit.region-district-pick.*": "writing:원칙1 · 접근성 이름은 상태(골랐어요/안 골랐어요)와 누르면 일어날 일을 함께",
+    "job-detail.*.row.*": "writing:원칙6 · 라벨은 용어 사전 확정 표기. 기업 소속 상태는 받는 돈 행을 두지 않음(금액 숨김)",
+    "home.default.new-order-row.*": "writing:원칙1 · 한 줄 14자 안팎(360px). 접근성 이름은 행 전체를 문장으로 읽고 마지막에 누르면 일어날 일",
+    "activity-settings.default.row.*.value": "writing:원칙2 · 현재 값은 설정 라벨 바로 아래 한 줄. 값이 없어도 빈칸 대신 말로(쉬는 기간 없음)",
+    "job-detail.company-install-offer.notify-manager": "writing:원칙9 · 키 추가 · 대신 수락 못 하는 기사님이 관리자에게 넘기는 보조 버튼, 한글 11자 · 토스트(notify-manager-toast)는 기존 값 유지",
+    "common.job-progress.step": "writing:원칙6 · 키 추가 · 단계 이름 2자 고정, 5칸 360px 한 줄 · as.* 는 A/S 흐름(예약·점검·완료) 3칸",
+    "job-detail.*.collapsing-header.line2": "writing:원칙3 · 키 추가 · 접힌 헤더 2줄째 '상태 · 날짜', 제안 상태는 날짜 대신 남은 시간 · line1 은 common.job-detail.collapsed.line1 · 상태 값은 state-badge 와 겹치면 같은 뜻으로 줄여 씀",
+    "home.default.install-offer-row": "writing:원칙2 · 키 추가 · 제목 문장형 해요체 · 마감 남은 시간은 meta 와 aria 에만(제목에 넣지 않음) · '점검'은 용어 사전의 '시공 후 점검'",
+    "install-flow.default.as-top-bar-title": "writing:원칙6 · 사전 '시공 후 점검'(A/S 약어 풀어 씀)",
+    "install-flow.default.item-meta.quantity": "writing:원칙6 · 주문 데이터 자리는 변수",
+    "install-flow.default.item-meta.damage": "prd · 확인할 곳 고정 안내",
+    "install-flow.damage-reported.damage-badge": "writing:원칙1 · 상태를 한눈에",
+    "install-flow.damage-continue-disabled.damage-badge": "writing:원칙1 · 상태를 한눈에",
+    "install-flow.consent-waiting.consent-other-method-button": "writing:원칙2 · 버튼은 행동으로 끝남",
+    "install-flow.as-consent-waiting.consent-other-method-button": "writing:원칙2 · 버튼은 행동으로 끝남",
+    "install-flow.photos-consent-pending.consent-other-method-button": "writing:원칙2 · 버튼은 행동으로 끝남",
+    "install-flow.as-photos-consent-pending.consent-other-method-button": "writing:원칙2 · 버튼은 행동으로 끝남",
+    "opk-camera.review.mask-tag.on": "writing:원칙1 · 가림 상태 태그",
+    "signup-review.business.disabled-next": "writing:원칙9 · 막힌 이유 안내",
+    "signup-review.training.disabled-next": "writing:원칙9 · 막힌 이유 안내",
+    "signup-review.confirm.sum.business": "writing:원칙6 · 회사 이름·번호는 데이터 변수",
+    "signup-review.confirm.sum.account": "writing:원칙6 · 계좌 끝자리는 데이터 변수",
+    "signup-review.default.step-hint.business": "llm-inferred · 소요 시간은 시안 가정, PRD 확인 필요",
+    "signup-review.default.step-hint.training": "llm-inferred · 소요 시간은 시안 가정",
+    "signup-review.default.step-hint.account": "llm-inferred · 소요 시간은 시안 가정",
+    "signup-review.default.total-time-note": "llm-inferred · 소요 시간은 시안 가정",
+    "login.default.welcome-title": "writing:원칙1 · 호칭은 한 번만",
+    "legal-doc.default.paragraph.1": "llm-inferred · 실제 약관 본문은 법무 확인 필요 · 이 문단은 자리표시 · 하십시오체(core §6 약관) · 실제 문서는 서버가 내려줄 값",
+    "legal-doc.default.doc": "키 추가 · 문서 이름 5종 고정 표기 · app-settings row.terms · row.privacy · row.license 와 같은 말",
+    "onboarding.*": "writing:원칙1 · 3장 = 주문 받기 · 현장 사진 견적 · 정산 · 제목은 해요체 문장 · 건너뛰기는 3장 모두 · 마지막 버튼 시작하기",
+    "app-gate.maintenance.kept-note": "llm-inferred · writing:원칙9 · 막힘 상황에서 작업 유실 불안 줄이기(자동 저장 · 보관됨 규칙과 맞춤) · 서버 판정이 있을 때만 열림",
+    "app-gate.account-suspended.description": "writing:원칙4 · 사용자를 탓하지 않음 · 이유는 전화로 안내 · hours 는 운영 값(변수)",
+    "support.default.faq": "llm-inferred · 질문 3개는 시안용 · 실제 FAQ 는 운영 자료 · 날짜 · 금액 약속 없음",
+    "support.inquiry-form.photo-note": "prd · 갤러리 · 첨부 불가(개인정보)를 이유와 함께 알림",
+    "chat.default.safe-number-note": "prd · 안심번호 · 번호가 화면에 없다는 이유를 한 줄로",
+    "chat.default.quick-phrase-sheet": "llm-inferred · 빠른 문구 5개는 현장 도착 · 인사 중심 · 짧게 줄여 장갑 낀 손으로 누르기 쉽게",
+    "record-view.written-only.description": "용어 사전 촬영 동의 · 서면 기록 건 설명",
+    "app-settings.default.row.new-order.note": "flows F14 · 새 주문 · 작업 알림은 끌 수 없음(가 값) · 이유를 같이 말함",
+    "withdraw.default.notice.record": "prd · 운영 정책 · {years} 는 보관 연수 변수(값 5 · 법무 확인 전 임시)",
+    "withdraw.default.notice.rejoin": "llm-inferred · 재가입 조건은 운영 정책 확인 필요",
+    "withdraw.blocked.description": "writing:원칙8 · 막힌 이유와 건수를 함께 · 다음 행동은 진행 중인 작업 보기",
+    "job-detail.quote-expired.task-description": "flows F17 · 실측비 안내는 measure-fee-note 로 분리(운영 정책 확정)",
+    "job-detail.quote-expired.measure-fee-note": "prd · 운영 정책 · 실측을 마친 경우에만 보임 · {amount} 숫자(쉼표), 뒤에 원 포함",
+    "job-detail.cancelled.measure-fee-note": "prd · 운영 정책 · 실측을 마친 경우에만 보임 · {amount} 숫자(쉼표), 뒤에 원 포함",
+    "chat.default.period-note": "prd · 운영 정책 · {days} 값 7",
+    "chat.closed.closed-banner": "prd · 운영 정책 · {days} 값 7",
+    "app-settings.default.row.reschedule.note": "prd · 운영 정책 · 일정 변경 알림도 끌 수 없음 · 토글 대신 안내만(prototype-builder 확인)",
+    "job-detail.cancelled.task-description": "writing:원칙9 · 취소 사실 + 기록이 남는다는 안심",
+    "job-detail.arrival-day.no-show-sheet": "install-arrival-day · as-arrival-day 도 같은 문구 · llm-inferred(현장 도메인)",
+    "job-detail.install-scheduled.reschedule-sheet": "default 와 같은 문구 재사용(flows F17 #9) · as-scheduled 는 포기 없이 일정 변경 · 전화만",
+    "measure-flow.site-check.stop-measure-sheet": "writing:원칙9 · 중단해도 입력이 저장된다는 안심 · 사유 4개",
+    "install-flow.default.stop-install-sheet": "파손은 damage-reported 로 따로 가므로 사유에 넣지 않음",
+    "opk-camera.storage-full.description": "writing:원칙9 · 필요한 용량(needed 는 변수)과 찍어 둔 사진이 안전하다는 안심",
+    "signup-review.terms": "llm-inferred(법적 필수) · 약관 이름은 legal-doc doc.* 와 같은 말 · 필수 · 선택 표시",
+    "signup-review.rejected.description": "writing:원칙4 · 사용자를 탓하지 않음 · 이유는 reason 변수",
+    "my-page.pending-submit.logout-pending-dialog": "writing:원칙8 · 잃을 수 있는 것(사진 · 견적)을 말함",
+    "login.default.login-help-sheet": "llm-inferred · 번호가 바뀐 경우는 전화 안내(로그인 전이라 글 문의 불가)",
+    "offer-preview.default.customer-photo-dialog": "prd · 고객이 올린 사진 · company 도 같은 키",
+    "home.push-blocked.push-blocked-banner": "flows F14 · prd · 배너는 보조, 주 행동은 default 와 같음 · 휴식 중과 겹치면 이 배너가 먼저(pc-55) · 누르면 app-settings push-blocked",
+    "withdraw.blocked-settlement.description": "writing:원칙8 · 건수와 지급 예정일을 함께 · date 는 변수 · flows pc-62",
+    "app-gate.terms-update.terms-decline-dialog": "writing:원칙9 · 거절의 결과(앱 사용 불가)를 먼저 말하고 세 갈래 길(운영팀 문의 · 회원 탈퇴 · 로그아웃)을 줌 · pc-55~63",
+    "job-detail.offline-arrival-day.no-show-sheet": "기존 no-show-sheet 문구 + offline-note 한 줄 · 다른 offline-*-arrival-day 도 같음",
+    "chat.offline.call-popover": "job-detail call-popover 와 같은 문구 재사용(안심번호)",
+    "common.photo-guide.card-desc.done-locked": "writing:원칙4 · 잠금 이유 대신 다음 행동(서면)을 안내",
+    "schedule.default.day-summary": "키 추가 · 선택한 날의 일정 수 한 줄 · writing:원칙3",
+    "schedule.default.next-schedule-chip": "키 추가 · 오늘 이후 가장 가까운 일정에 다는 칩 · writing:원칙3",
+    "job-list.default.filter-button": "키 추가 · 필터 시트를 여는 글자 버튼 · 시트 제목 '어떤 작업을 볼까요?' 와 짝",
+    "job-list.default.job-row.amount-paid-plus": "키 추가 · 받은 돈 앞 '+' 는 변수 {amount} 앞에 붙임 · 용어 '받는 돈' 계열",
+    "settlement.default.caption": "키 추가 · 큰 금액 위 캡션 · 용어 사전 '받는 돈'(때 나눔: 받을 돈) · writing:원칙6",
+    "settlement-detail.on-hold.row.hold-date": "키 추가 · 값이 없어도 말로 · 안심 한 줄 · writing:원칙9",
+    "settlement-detail.default.row.fee-rate": "키 추가 · 비율은 변수 {rate} (표본 데이터 변수 규칙)",
+    "measure-flow.consent-waiting.consent-paper-button": "키 추가 · 글자 버튼 · 시트 항목과 같은 말 · 동의 방법 이름은 고정 표기",
+    "measure-flow.offline.title": "키 추가 · 끊김 때 다음을 말해요 · writing:원칙9",
+    "notifications.default.filter.*": "writing:원칙4 · 종류 칩은 알림 제목의 짧은 이름",
+    "notifications.default.filter-empty": "writing:원칙8 · 비었다고만 말하지 않고 종류를 짚음",
+    "training.default.progress.caption": "writing:원칙1 · 숫자는 변수, 다음에 얻는 것을 한 문장으로",
+    "training.default.status.*": "writing:원칙4 · 상태 알약은 짧게",
+    "issue-report.default.hold-note": "writing:원칙9 · 정산 보류 가능성을 미리 알림(결과 먼저)",
+    "my-page.default.gauge.next-grade": "writing:원칙1 · 남은 건수는 변수",
+    "activity-settings.default.notify-switch.note": "writing:원칙2 · 스위치가 하는 일을 한 줄로",
+    "app-settings.default.row.new-order.note-short": "360px 한 줄(공백 포함 20자 이내) 대체 키 · 기존 note 값은 유지",
+    "app-settings.default.row.settlement.note-short": "360px 한 줄(공백 포함 20자 이내) 대체 키 · 기존 note 값은 유지",
+    "chat.default.input.placeholder-short": "360px 에서 잘리지 않는 대체 키 · 기존 placeholder 값은 유지",
+    "gallery.intro.*": "화면 모음 전용 한 줄 소개 · 해요체 · 사용자 관점 · 20~30자 · 끝 마침표 없음 · writing:원칙2 · writing:원칙6",
+    "gallery.name.*": "앱 상단 바 이름과 같게 — screens.json name 의 괄호 메모 · 'A/S' · '일정(캘린더)' 대체 · writing:원칙6",
+    "gallery.state.*": "상태 칩 이름 — 제출 · 서비스 점검 · 휴무 · 분쟁 같은 옛 말을 용어 사전 표기로 · writing:원칙6",
+    "job-detail.default.row.address-hidden": "기존 값 그대로 · 방문 전날 전에만 보임(default · install-accepting · product-preparing · install-scheduled · install-scheduled-reschedule · reschedule-requested · flag-reschedule · as-scheduled 에만 own 키) · 그 밖의 상태는 줄 없음 · writing:원칙8 · usability:정확성",
+    "job-detail.*.section.where": "지난 작업(견적 대기 이후 · 완료 · 문제 접수)은 '작업한 곳' · 날짜 행은 '실측한 날 · 시공한 날 · 점검한 날' · writing:원칙8",
+    "job-detail.install-offer.row.install-date-note": "시공 날짜를 고르기 전에는 이미 정해진 날짜처럼 보이지 않게 한 줄 · usability:정확성",
+    "home.*.order-title": "섹션 이름은 명사형 '새 주문' — 아래 '새로 온 주문이 없어요'와 부딪히지 않게 · writing:원칙8",
+    "home.default.rest-toggle.on": "스위치 이름 '오늘 주문 받기' 하나로 고정 · 켜짐 · 꺼짐은 스위치가 말함 · usability:예측가능성 · writing:원칙6",
+    "settlement.default.settlement-row.meta.scheduled": "금액 자리 이름은 받을 돈 · 받은 돈 · 보류된 돈 셋 · 행 날짜는 '완료' 날짜임을 붙이고 입금일은 따로 · writing:원칙6 · usability:정확성",
+    "notifications.default.type.settlement-paid": "정산 알림은 무슨 일인지(들어옴 · 예정 · 보류)를 제목에 · writing:원칙9",
+    "measure-flow.dimension-warning.banner": "어느 값이 튀는지 알려 줌 · 제목과 같은 말 반복 금지 · writing:원칙5",
+    "measure-flow.dimension-warning.field-hint.larger": "어긋난 칸 아래 안내 · 오류 선만으로는 이유를 모름 · writing:원칙9",
+    "withdraw.default.keep-using": "주 버튼은 '탈퇴하지 않을게요' · 확인 창 취소는 '계속 쓸게요' · '그만두기'는 일을 그만두는 말로 읽혀서 뺌 · usability:사전방지성",
+    "signup-review.default.member-type.title": "가입 첫 화면 개인사업자 · 기업 소속 선택 · 사용자 결정(flows) · prd",
+    "login.default.legal-note-linked": "두 링크(이용약관 · 개인정보 처리방침)로 나누는 문장 틀 · legal-note 는 링크 없는 대체 문장 · 하십시오체 허용(규칙 §4)",
+    "legal-doc.default.placeholder.title": "자리표시 문단 대신 '전문 보기' 구성 · 법무 확인 전 임시 · writing:원칙8",
+    "app-gate.maintenance.title": "'점검'은 시공 후 점검 전용 용어 · 서비스 점검은 '앱을 고치는 중'으로 · writing:원칙6",
+    "common.toast.reschedule-requested": "확정 결과 안내 토스트 묶음 · 되돌릴 수 없는 자리는 결과 한 줄 · writing:원칙9",
+    "common.toast.device-settings": "외부 연결 · 기기 설정 열기 안내 · 프로토타입에서는 실제로 열 수 없어 안내로 대체",
+    "my-page.offline.logout-disabled-reason": "끊김 상태 로그아웃 비활성 이유 · 보관한 기록을 잃지 않게 · writing:원칙9",
+    "measure-flow.offline.photos-description": "writing:원칙8 · rv-66 키 추가 · 사진 단계 끊김 상황 설명(문자 · QR 은 인터넷이 필요해 권하지 않음)",
+    "settlement-detail.row.deduction": "writing:원칙5 · rv-57 묶음 이름 '빼는 돈' · 항목 이름(미리 받은 실측비)과 겹치지 않게",
+    "text.nbsp": "writing:원칙3 · rv-14 가운뎃점 묶음 · 시공 후 점검은 줄바꿈 금지 공백(U+00A0)으로 묶음",
+    "training.default.scope.install-desc": "writing:원칙4 · 대화체 · 360 폭 칸 안쪽 약 122px 에 폴딩도어 시공해요(한글 8자+띄어쓰기 1) 한 줄(rv-94) · 문 종류명은 한글 종류명 한 개(prd-check)",
+    "job-detail.submit-reconfirm.amount-diff": "writing:원칙1 · 두 화면 같은 짜임(rv-106) · 단위 원 포함",
+    "measure-flow.submit-reconfirm.amount-diff": "writing:원칙1 · 두 화면 같은 짜임(rv-106) · 단위 원 포함",
+    "job-detail.*.state-badge": "ui-detail:A · rv-107 · 기존 칩과 같은 명사형 짧은 말(2~7자), 마침표 없음. 오늘 방문·시공·점검은 당일 상태"
+  },
+  "gallery": {
+    "start-button": "앱처럼 시작",
+    "how-title": "이 프로토타입 보는 법",
+    "how-1": "아래 화면 칩을 누르면 그 화면이 그 상태로 열려요",
+    "how-2": "'앱처럼 시작'을 누르면 스플래시부터 앱을 처음 여는 것처럼 써 볼 수 있어요",
+    "how-3": "시트 · 팝오버 · 확인 창 같은 겹침 화면은 화면 안의 버튼을 눌러 열어요",
+    "state-count": "{n}개 상태",
+    "group": {
+      "start": "시작 · 가입",
+      "home": "홈 · 주문",
+      "work": "작업 · 실측 · 시공",
+      "schedule": "일정 · 정산",
+      "my": "마이 · 설정 · 고객센터"
+    },
+    "name": {
+      "onboarding": "온보딩",
+      "login": "로그인",
+      "home": "홈",
+      "offer-preview": "새 주문",
+      "job-detail": "작업 상세",
+      "measure-flow": "실측",
+      "install-flow": "시공",
+      "opk-camera": "OPK 카메라",
+      "signup-review": "가입",
+      "schedule": "일정",
+      "job-list": "작업",
+      "settlement": "정산",
+      "settlement-detail": "정산 상세",
+      "training": "교육 · 자격",
+      "notifications": "알림",
+      "issue-report": "점검 · 문제 접수",
+      "my-page": "마이",
+      "activity-settings": "내 활동 설정",
+      "permission-guide": "권한 안내",
+      "legal-doc": "약관 · 개인정보 처리방침",
+      "app-gate": "앱 사용 안내",
+      "notices": "공지사항",
+      "support": "운영팀 문의",
+      "chat": "고객 채팅",
+      "record-view": "내 기록",
+      "app-settings": "앱 설정",
+      "withdraw": "회원 탈퇴"
+    },
+    "intro": {
+      "onboarding": "처음 열 때 앱이 하는 일을 3장으로 알려 줘요",
+      "login": "휴대폰 번호와 인증번호로 간편하게 로그인해요",
+      "home": "오늘 할 일과 새 주문을 한눈에 확인해요",
+      "offer-preview": "받을 돈 · 거리 · 날짜를 보고 주문을 수락해요",
+      "job-detail": "수락한 작업의 정보와 지금 할 일을 모아 봐요",
+      "measure-flow": "동의부터 견적까지 실측을 순서대로 기록해요",
+      "install-flow": "시공 전후 사진과 영상을 남기고 시공 기록을 보내요",
+      "opk-camera": "얼굴과 서류는 자동으로 가려서 사진을 찍어요",
+      "signup-review": "사업자 · 교육 · 정산 계좌를 확인받고 가입해요",
+      "schedule": "확정된 방문 일정을 날짜별로 확인해요",
+      "job-list": "진행 중 · 완료 · 포기한 작업을 찾아봐요",
+      "settlement": "이번 달 받을 돈과 받은 돈을 건별로 봐요",
+      "settlement-detail": "한 건의 금액 계산과 지급일을 자세히 봐요",
+      "training": "마친 교육과 시공할 수 있는 문을 확인해요",
+      "notifications": "새 주문 · 일정 · 견적 · 정산 소식을 모아 봐요",
+      "issue-report": "시공 후 점검 요청을 받고 방문 날짜를 정해요",
+      "my-page": "내 정보와 등급을 보고 설정으로 들어가요",
+      "activity-settings": "활동 지역 · 쉬는 기간 · 알림 시간을 바꿔요",
+      "permission-guide": "알림 · 카메라 · 위치 권한이 왜 필요한지 알려 줘요",
+      "legal-doc": "이용약관과 개인정보 처리방침을 읽어요",
+      "app-gate": "업데이트 · 로그인 만료 같은 앱 사용 안내예요",
+      "notices": "운영팀이 올린 공지를 목록으로 읽어요",
+      "support": "운영팀에 전화하거나 글로 문의하고 답변을 확인해요",
+      "chat": "방문 전에 고객과 안심번호로 메시지를 주고받아요",
+      "record-view": "내가 남긴 치수 · 사진 · 견적 기록을 다시 봐요",
+      "app-settings": "알림과 계정 정보 · 앱 버전을 확인해요",
+      "withdraw": "탈퇴 전에 확인할 내용을 보고 탈퇴해요"
+    },
+    "state": {
+      "default": "기본",
+      "step-2": "2장",
+      "step-3": "3장",
+      "splash": "스플래시",
+      "code-sent": "인증번호 보냄",
+      "code-failed": "인증 실패",
+      "not-registered": "가입 전 번호",
+      "loading": "불러오는 중",
+      "error": "오류",
+      "offline": "인터넷 끊김",
+      "empty": "비어 있음",
+      "pre-approval": "승인 전",
+      "resting": "오늘 쉬는 중",
+      "company": "기업 소속",
+      "push-blocked": "알림 꺼짐",
+      "accepting": "수락하는 중",
+      "success": "수락 완료",
+      "fail-taken": "먼저 수락됨",
+      "fail-limit": "수락 한도",
+      "fail-resting": "쉬는 중이라 못 받음",
+      "fail-region": "활동 지역 밖",
+      "fail-skill": "교육 필요",
+      "expired": "마감",
+      "arrival-day": "오늘 방문",
+      "measuring": "실측 중",
+      "quote-waiting": "견적 결제 대기",
+      "quote-expired": "견적 마감",
+      "submit-pending": "견적 보관됨",
+      "submit-failed": "견적 못 보냄",
+      "submit-reconfirm": "금액 재확인",
+      "submit-cancelled": "견적 보내기 취소",
+      "install-offer": "시공 제안",
+      "install-offer-expired": "시공 제안 마감",
+      "company-install-offer": "기업 시공 제안",
+      "install-accepting": "시공 수락 중",
+      "product-preparing": "제품 준비 중",
+      "install-scheduled": "시공 예정",
+      "install-arrival-day": "오늘 시공",
+      "install-scheduled-reschedule": "시공 일정 변경 요청",
+      "reschedule-requested": "일정 변경 요청함",
+      "installing": "시공 중",
+      "confirm-waiting": "고객 확인 대기",
+      "install-submit-pending": "시공 기록 보관됨",
+      "install-submit-failed": "시공 기록 못 보냄",
+      "install-submit-cancelled": "시공 기록 보내기 취소",
+      "done": "완료",
+      "company-done": "기업 완료",
+      "as-scheduled": "점검 예정",
+      "as-arrival-day": "오늘 점검",
+      "as-in-progress": "점검 중",
+      "as-submit-pending": "점검 기록 보관됨",
+      "as-submit-failed": "점검 기록 못 보냄",
+      "as-submit-cancelled": "점검 기록 보내기 취소",
+      "as-done": "점검 완료",
+      "as-done-warranty": "보증 점검 완료",
+      "company-as-done": "기업 점검 완료",
+      "flag-reschedule": "일정 변경 답 필요",
+      "flag-dispute": "문제 접수됨",
+      "flag-ops-check": "운영팀 확인 중",
+      "flag-consent-refused": "촬영 동의 거부",
+      "abandoned": "포기함",
+      "cancelled": "고객 취소",
+      "offline-arrival-day": "끊김 · 오늘 방문",
+      "offline-measuring": "끊김 · 실측 중",
+      "offline-install-arrival-day": "끊김 · 오늘 시공",
+      "offline-installing": "끊김 · 시공 중",
+      "offline-as-arrival-day": "끊김 · 오늘 점검",
+      "offline-as-in-progress": "끊김 · 점검 중",
+      "consent-waiting": "동의 기다리는 중",
+      "consent-agreed": "동의함",
+      "consent-partial": "일부만 동의",
+      "consent-refused": "동의 거부",
+      "site-check": "현장 확인",
+      "site-check-incomplete": "현장 확인 빠짐",
+      "dimensions": "치수 입력",
+      "dimensions-incomplete": "치수 빠짐",
+      "dimension-warning": "치수 차이 큼",
+      "photos": "사진 다 찍음",
+      "photos-incomplete": "사진 덜 찍음",
+      "photos-partial": "일부 사진만",
+      "photos-consent-pending": "사진 동의 대기",
+      "written-record": "서면 기록",
+      "proposal": "제품 제안",
+      "quote": "견적",
+      "submit-confirm": "견적 보내기 확인",
+      "submitted": "견적 보냄",
+      "submit-queued": "연결되면 견적 보냄",
+      "measure-stopped": "실측 중단",
+      "offline-consent": "끊김 · 동의",
+      "offline-submit": "끊김 · 견적 보내기",
+      "consent-again": "동의 다시 받기",
+      "before-photos-partial": "시공 전 일부 사진",
+      "after-photos-partial": "시공 후 일부 사진",
+      "product-damage": "제품 파손 신고",
+      "damage-reported": "파손 신고함",
+      "damage-continue-disabled": "파손 · 계속 불가",
+      "damage-hold": "파손 · 보류",
+      "install-stopped": "시공 중단",
+      "before-photos": "시공 전 사진",
+      "before-photos-incomplete": "시공 전 사진 덜 찍음",
+      "before-photos-guide": "시공 전 촬영 안내",
+      "after-photos": "시공 후 사진",
+      "after-photos-incomplete": "시공 후 사진 덜 찍음",
+      "video": "작동 영상",
+      "as-consent": "점검 동의",
+      "as-consent-reused": "이전 동의 재사용",
+      "as-consent-waiting": "점검 동의 대기",
+      "as-photos-consent-pending": "점검 사진 동의 대기",
+      "as-written-record": "점검 서면 기록",
+      "as-symptom-note": "증상 적기",
+      "as-before-photos": "점검 전 사진",
+      "as-note": "조치 내용 적기",
+      "as-after-photos": "점검 후 사진",
+      "as-photos-incomplete": "점검 사진 덜 찍음",
+      "as-photos-partial": "점검 일부 사진",
+      "as-out-of-warranty": "보증 밖",
+      "as-hold": "점검 보류",
+      "as-submit-confirm": "점검 기록 보내기 확인",
+      "as-submitted": "점검 기록 보냄",
+      "as-offline-submit": "끊김 · 점검 기록 보내기",
+      "as-submit-queued": "연결되면 점검 기록 보냄",
+      "locked": "권한 필요",
+      "storage-full": "저장 공간 부족",
+      "processing": "가림 처리 중",
+      "mask-failed": "가림 실패",
+      "review": "사진 확인",
+      "video-recording": "영상 촬영 중",
+      "terms": "약관 동의",
+      "business": "사업자 확인",
+      "verifying": "확인 중",
+      "verify-failed": "확인 실패",
+      "training": "교육 · 자격",
+      "account": "정산 계좌",
+      "company-member": "소속 기업",
+      "region": "활동 지역",
+      "confirm": "견적 보내기 확인",
+      "reviewing": "심사 중",
+      "needs-fix": "보완 필요",
+      "rejected": "반려",
+      "approved": "승인",
+      "rest-day": "쉬는 날",
+      "tab-done": "완료 탭",
+      "tab-gave-up": "포기 탭",
+      "on-hold": "보류",
+      "paid": "지급 완료",
+      "applied": "신청함",
+      "apply-done": "신청 완료",
+      "as-detail": "점검 요청 상세",
+      "company-as-detail": "기업 소속 점검 요청",
+      "as-detail-warranty": "보증 점검 요청",
+      "as-accepting": "점검 수락 중",
+      "as-accepted": "점검 수락 완료",
+      "as-fail-taken": "점검 먼저 수락됨",
+      "opinion-form": "의견 쓰기",
+      "opinion-submitted": "의견 보냄",
+      "new-master": "신규 기사",
+      "pending-submit": "보관한 기록",
+      "region-edit": "지역 바꾸기",
+      "rest-edit": "쉬는 기간 바꾸기",
+      "notify-edit": "알림 시간 바꾸기",
+      "account-edit": "계좌 바꾸기",
+      "account-identity": "본인 확인",
+      "account-verifying": "계좌 확인 중",
+      "account-verify-failed": "계좌 확인 실패",
+      "denied": "권한 거부",
+      "maintenance": "앱 고치는 중",
+      "session-expired": "로그인 만료",
+      "account-suspended": "이용 정지",
+      "terms-update": "약관 변경",
+      "notice-detail": "공지 상세",
+      "inquiry-form": "문의 쓰기",
+      "inquiry-submitted": "문의 보냄",
+      "inquiry-detail": "문의 상세",
+      "send-failed": "전송 실패",
+      "closed": "대화 종료",
+      "install-record": "시공 기록",
+      "as-record": "점검 기록",
+      "written-only": "서면만 있음",
+      "blocked": "탈퇴 막힘",
+      "blocked-settlement": "정산 때문에 막힘"
+    }
+  }
+}

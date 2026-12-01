@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "rv-90",
+  "phase": "before",
+  "screen": "signup-review",
+  "state": "default",
+  "overlay": null,
+  "url": "/signup-review?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:9767ffa96ccf203c94263bd4cbf18161edcc7d8577920a410bc7c46b4f0805c9",
+  "measuredAt": "2026-11-12T05:55:48.375Z",
+  "screenshot": "design/04-build/evidence/rv-90--signup-review--default--before.png",
+  "elements": [
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 0,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "개인사업자예요 사업자등록증과 정산 계좌가 필요해요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 341,
+        "width": 350,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 241, 234)",
+        "from": "div.k-pick-wrap"
+      },
+      "surface": "rgb(255, 241, 234)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 369
+          },
+          "rgb": "rgb(255, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 369
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.45,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 1,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "기업에 소속돼 있어요 정산은 기업이 받아서 계좌는 필요 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 405,
+        "width": 350,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 433
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 433
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 2,
+      "tag": "button.s3-sl-card.press",
+      "text": "사업자 확인 시작 전 사업자등록증을 준비해 주세요. 1분이면 돼요",
+      "disabled": false,
+      "rect": {
+        "x": 64,
+        "y": 473,
+        "width": 306,
+        "height": 80
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 70,
+            "y": 513
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 60,
+            "y": 513
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 3,
+      "tag": "button.s3-sl-card.press",
+      "text": "교육 · 자격 확인 시작 전 교육 이수증을 준비해 주세요. 1분이면 돼요",
+      "disabled": false,
+      "rect": {
+        "x": 64,
+        "y": 565,
+        "width": 306,
+        "height": 80
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 70,
+            "y": 605
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 60,
+            "y": 605
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".s-row, label.k-pick, .s3-sl-card",
+      "index": 4,
+      "tag": "button.s3-sl-card.press",
+      "text": "정산 계좌 확인 시작 전 본인 명의 계좌번호를 준비해 주세요. 1분이면 ",
+      "disabled": false,
+      "rect": {
+        "x": 64,
+        "y": 657,
+        "width": 306,
+        "height": 98
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 70,
+            "y": 706
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 60,
+            "y": 706
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

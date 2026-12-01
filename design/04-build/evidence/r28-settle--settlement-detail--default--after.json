@@ -1,0 +1,71 @@
+{
+  "tool": "measure",
+  "tag": "r28-settle",
+  "phase": "after",
+  "screen": "settlement-detail",
+  "state": "default",
+  "overlay": null,
+  "url": "/settlement-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:58a5c91ee28c33b336239c41338a7f60dba5a224472c1467d78f3ece4e0d4bb2",
+  "measuredAt": "2026-11-13T00:13:12.400Z",
+  "screenshot": "design/04-build/evidence/r28-settle--settlement-detail--default--after.png",
+  "elements": [
+    {
+      "selector": ".s-sec-h",
+      "index": 0,
+      "tag": "h2.seed-text.seed-text--textStyle_t7Bold",
+      "text": "지급 정보",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 602.6,
+        "width": 350,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t7Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 616.1
+          },
+          "rgb": "rgb(61, 62, 66)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 616.1
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 10.68
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/r28-settle--settlement-detail--default--before.json",
+    "beforeCodeHash": "sha256:6e1fb4c6306fb69aeda613cc6b28aca3eb6e740854046996a40edee5deca350d",
+    "changes": []
+  }
+}

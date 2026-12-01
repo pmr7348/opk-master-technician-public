@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-100",
+  "phase": "after",
+  "screen": "measure-flow",
+  "state": "offline-submit",
+  "overlay": null,
+  "url": "/measure-flow?state=offline-submit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:22:31.596Z",
+  "screenshot": "design/04-build/evidence/rv-100--measure-flow--offline-submit--after.png",
+  "elements": [
+    {
+      "selector": ".k-banner",
+      "index": 0,
+      "tag": "div.seed-page-banner__root.seed-page-banner__root--tone_warning",
+      "text": "인터넷이 끊겼어요 지금은 보낼 수 없어요. 보관하면 연결될 때 자동으로 ",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 80,
+        "width": 350,
+        "height": 79
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__title.seed-page-banner__title--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 119.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 119.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.07,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    },
+    {
+      "selector": ".k-banner .seed-page-banner__description",
+      "index": 0,
+      "tag": "span.seed-page-banner__description.seed-page-banner__description--tone_warning",
+      "text": "지금은 보낼 수 없어요. 보관하면 연결될 때 자동으로 보내요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 111,
+        "width": 318,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-page-banner__description.seed-page-banner__description--tone_warning",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-page-banner__root.seed-page-banner__root--tone_warning"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 130
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 130
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "baseUrl": "http://localhost:5331",
+  "routes": [
+    {
+      "screen": "schedule",
+      "state": "default",
+      "url": "/schedule?state=default",
+      "scenario": "schedule.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "month-picker-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "month-title-button"
+              }
+            ],
+            "waitFor": "month-picker-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "schedule",
+      "state": "loading",
+      "url": "/schedule?state=loading",
+      "scenario": "schedule.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "empty",
+      "url": "/schedule?state=empty",
+      "scenario": "schedule.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "error",
+      "url": "/schedule?state=error",
+      "scenario": "schedule.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "offline",
+      "url": "/schedule?state=offline",
+      "scenario": "schedule.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "pre-approval",
+      "url": "/schedule?state=pre-approval",
+      "scenario": "schedule.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "schedule",
+      "state": "rest-day",
+      "url": "/schedule?state=rest-day",
+      "scenario": "schedule.rest-day",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "default",
+      "url": "/job-list?state=default",
+      "scenario": "job-list.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "filter-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "filter-button"
+              }
+            ],
+            "waitFor": "filter-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "job-list",
+      "state": "loading",
+      "url": "/job-list?state=loading",
+      "scenario": "job-list.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "empty",
+      "url": "/job-list?state=empty",
+      "scenario": "job-list.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "tab-done",
+      "url": "/job-list?state=tab-done",
+      "scenario": "job-list.tab-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "tab-gave-up",
+      "url": "/job-list?state=tab-gave-up",
+      "scenario": "job-list.tab-gave-up",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "error",
+      "url": "/job-list?state=error",
+      "scenario": "job-list.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "offline",
+      "url": "/job-list?state=offline",
+      "scenario": "job-list.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "job-list",
+      "state": "pre-approval",
+      "url": "/job-list?state=pre-approval",
+      "scenario": "job-list.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "default",
+      "url": "/settlement?state=default",
+      "scenario": "settlement.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "period-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "period-select-button"
+              }
+            ],
+            "waitFor": "period-sheet"
+          }
+        },
+        {
+          "id": "pay-rule-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-rule-info-button"
+              }
+            ],
+            "waitFor": "pay-rule-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "settlement",
+      "state": "on-hold",
+      "url": "/settlement?state=on-hold",
+      "scenario": "settlement.on-hold",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "company",
+      "url": "/settlement?state=company",
+      "scenario": "settlement.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "loading",
+      "url": "/settlement?state=loading",
+      "scenario": "settlement.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "empty",
+      "url": "/settlement?state=empty",
+      "scenario": "settlement.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "error",
+      "url": "/settlement?state=error",
+      "scenario": "settlement.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "offline",
+      "url": "/settlement?state=offline",
+      "scenario": "settlement.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement",
+      "state": "pre-approval",
+      "url": "/settlement?state=pre-approval",
+      "scenario": "settlement.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "default",
+      "url": "/settlement-detail?state=default",
+      "scenario": "settlement-detail.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "deduction-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "deduction-help-button"
+              }
+            ],
+            "waitFor": "deduction-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "paid",
+      "url": "/settlement-detail?state=paid",
+      "scenario": "settlement-detail.paid",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "on-hold",
+      "url": "/settlement-detail?state=on-hold",
+      "scenario": "settlement-detail.on-hold",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "company",
+      "url": "/settlement-detail?state=company",
+      "scenario": "settlement-detail.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "loading",
+      "url": "/settlement-detail?state=loading",
+      "scenario": "settlement-detail.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "error",
+      "url": "/settlement-detail?state=error",
+      "scenario": "settlement-detail.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "offline",
+      "url": "/settlement-detail?state=offline",
+      "scenario": "settlement-detail.offline",
+      "viewport": "mobile"
+    }
+  ]
+}

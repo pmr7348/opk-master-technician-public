@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-64",
+  "phase": "after",
+  "screen": "job-list",
+  "state": "default",
+  "overlay": null,
+  "url": "/job-list?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:be4aaeb6f8bf566622f4152b30712783b71db5cc006e05d8f3e95fea5713ba4e",
+  "measuredAt": "2026-11-12T00:23:19.599Z",
+  "screenshot": "design/04-build/evidence/rv-64--job-list--default--after.png",
+  "elements": [
+    {
+      "selector": "[role=tab] .s-tab-n",
+      "index": 0,
+      "tag": "span.num.s-tab-n",
+      "text": "5",
+      "disabled": false,
+      "rect": {
+        "x": 97.7,
+        "y": 68,
+        "width": 10.5,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.num.s-tab-n",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 100.3,
+            "y": 79
+          },
+          "rgb": "rgb(183, 184, 185)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 93.7,
+            "y": 79
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.99
+      }
+    },
+    {
+      "selector": "[role=tab] .s-tab-n",
+      "index": 1,
+      "tag": "span.num.s-tab-n",
+      "text": "4",
+      "disabled": false,
+      "rect": {
+        "x": 205.6,
+        "y": 68,
+        "width": 10.5,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "span.num.s-tab-n",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 208.2,
+            "y": 79
+          },
+          "rgb": "rgb(134, 139, 148)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 201.6,
+            "y": 79
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.42,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.42
+      }
+    },
+    {
+      "selector": "[role=tab] .s-tab-n",
+      "index": 2,
+      "tag": "span.num.s-tab-n",
+      "text": "1",
+      "disabled": false,
+      "rect": {
+        "x": 322.3,
+        "y": 68,
+        "width": 10.5,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "span.num.s-tab-n",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#tabs:_r_0_:list.seed-tabs__list.seed-tabs__list--triggerLayout_fill"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 324.9,
+            "y": 79
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 318.3,
+            "y": 79
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.42,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-71",
+  "phase": "after",
+  "screen": "job-detail",
+  "state": "as-arrival-day",
+  "overlay": null,
+  "url": "/job-detail?state=as-arrival-day",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:b120a9305a8ba64e4d3c612e1b4cfe0037eb5374b438c9ab834ceebf5535c356",
+  "measuredAt": "2026-11-12T01:10:31.565Z",
+  "screenshot": "design/04-build/evidence/rv-71--job-detail--as-arrival-day--after.png",
+  "elements": [
+    {
+      "selector": "main",
+      "index": 0,
+      "tag": "main.b-scroll",
+      "text": "오늘 점검하는 날이에요 현장에 도착하면 눌러 주세요 예약 11.10 점검",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 652
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 382
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 382
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1280 @@
+{
+  "round": 6,
+  "reviewedAt": "2026-11-11",
+  "captureHash": "sha256:edb0ccbb3a709b4d7b04c04339c00b12959bcfb938b80c64baf15f2a286f38f5",
+  "currentHash": "sha256:edb0ccbb3a709b4d7b04c04339c00b12959bcfb938b80c64baf15f2a286f38f5",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "reviewed": [
+    "home.default",
+    "home.default.rest-toast",
+    "home.loading",
+    "home.empty",
+    "home.error",
+    "home.offline",
+    "home.pre-approval",
+    "home.resting",
+    "home.company",
+    "home.push-blocked",
+    "offer-preview.default",
+    "offer-preview.default.slot-sheet",
+    "offer-preview.default.propose-sheet",
+    "offer-preview.default.customer-photo-dialog",
+    "offer-preview.accepting",
+    "offer-preview.loading",
+    "offer-preview.error",
+    "offer-preview.offline",
+    "offer-preview.company",
+    "offer-preview.company.slot-sheet",
+    "offer-preview.company.propose-sheet",
+    "offer-preview.company.customer-photo-dialog",
+    "offer-preview.success",
+    "offer-preview.fail-taken",
+    "offer-preview.fail-limit",
+    "offer-preview.fail-resting",
+    "offer-preview.fail-region",
+    "offer-preview.fail-skill",
+    "offer-preview.expired",
+    "job-detail.default",
+    "job-detail.default.reschedule-sheet",
+    "job-detail.default.give-up-sheet",
+    "job-detail.default.give-up-confirm",
+    "job-detail.default.call-popover",
+    "job-detail.arrival-day",
+    "job-detail.arrival-day.no-show-sheet",
+    "job-detail.measuring",
+    "job-detail.quote-waiting",
+    "job-detail.quote-expired",
+    "job-detail.submit-pending",
+    "job-detail.submit-failed",
+    "job-detail.submit-reconfirm",
+    "job-detail.submit-cancelled",
+    "job-detail.install-offer",
+    "job-detail.install-offer.install-slot-sheet",
+    "job-detail.install-offer.pass-confirm",
+    "job-detail.install-offer-expired",
+    "job-detail.company-install-offer",
+    "job-detail.company-install-offer.notify-manager-toast",
+    "job-detail.install-accepting",
+    "job-detail.product-preparing",
+    "job-detail.install-scheduled",
+    "job-detail.install-scheduled.reschedule-sheet",
+    "job-detail.install-scheduled.give-up-sheet",
+    "job-detail.install-scheduled.give-up-confirm",
+    "job-detail.install-scheduled.call-popover",
+    "job-detail.install-arrival-day",
+    "job-detail.install-arrival-day.no-show-sheet",
+    "job-detail.install-scheduled-reschedule",
+    "job-detail.install-scheduled-reschedule.reschedule-reply-sheet",
+    "job-detail.reschedule-requested",
+    "job-detail.reschedule-requested.reschedule-cancel-dialog",
+    "job-detail.installing",
+    "job-detail.confirm-waiting",
+    "job-detail.install-submit-pending",
+    "job-detail.install-submit-failed",
+    "job-detail.install-submit-cancelled",
+    "job-detail.done",
+    "job-detail.company-done",
+    "job-detail.as-scheduled",
+    "job-detail.as-scheduled.reschedule-sheet",
+    "job-detail.as-scheduled.call-popover",
+    "job-detail.as-arrival-day",
+    "job-detail.as-arrival-day.no-show-sheet",
+    "job-detail.as-in-progress",
+    "job-detail.as-submit-pending",
+    "job-detail.as-submit-failed",
+    "job-detail.as-submit-cancelled",
+    "job-detail.as-done",
+    "job-detail.as-done-warranty",
+    "job-detail.company-as-done",
+    "job-detail.flag-reschedule",
+    "job-detail.flag-reschedule.reschedule-reply-sheet",
+    "job-detail.flag-dispute",
+    "job-detail.flag-ops-check",
+    "job-detail.flag-consent-refused",
+    "job-detail.abandoned",
+    "job-detail.cancelled",
+    "job-detail.loading",
+    "job-detail.error",
+    "job-detail.offline",
+    "job-detail.offline-arrival-day",
+    "job-detail.offline-arrival-day.no-show-sheet",
+    "job-detail.offline-measuring",
+    "job-detail.offline-install-arrival-day",
+    "job-detail.offline-install-arrival-day.no-show-sheet",
+    "job-detail.offline-installing",
+    "job-detail.offline-as-arrival-day",
+    "job-detail.offline-as-arrival-day.no-show-sheet",
+    "job-detail.offline-as-in-progress",
+    "measure-flow.default",
+    "measure-flow.default.consent-method-sheet",
+    "measure-flow.default.consent-qr-dialog",
+    "measure-flow.default.consent-sms-sheet",
+    "measure-flow.default.consent-assist-dialog",
+    "measure-flow.default.consent-decline-dialog",
+    "measure-flow.default.consent-paper-dialog",
+    "measure-flow.consent-waiting",
+    "measure-flow.consent-waiting.consent-other-method-sheet",
+    "measure-flow.consent-waiting.consent-paper-dialog",
+    "measure-flow.consent-agreed",
+    "measure-flow.consent-partial",
+    "measure-flow.consent-refused",
+    "measure-flow.site-check",
+    "measure-flow.site-check.stop-measure-sheet",
+    "measure-flow.site-check-incomplete",
+    "measure-flow.dimensions",
+    "measure-flow.dimensions.autosave-toast",
+    "measure-flow.dimensions-incomplete",
+    "measure-flow.dimension-warning",
+    "measure-flow.dimension-warning.proceed-anyway-sheet",
+    "measure-flow.photos",
+    "measure-flow.photos-incomplete",
+    "measure-flow.photos-partial",
+    "measure-flow.photos-consent-pending",
+    "measure-flow.photos-consent-pending.consent-other-method-sheet",
+    "measure-flow.photos-consent-pending.consent-paper-dialog",
+    "measure-flow.written-record",
+    "measure-flow.proposal",
+    "measure-flow.proposal.change-reason-sheet",
+    "measure-flow.quote",
+    "measure-flow.quote.extra-work-sheet",
+    "measure-flow.submit-confirm",
+    "measure-flow.submit-reconfirm",
+    "measure-flow.submitted",
+    "measure-flow.submit-queued",
+    "measure-flow.measure-stopped",
+    "measure-flow.loading",
+    "measure-flow.error",
+    "measure-flow.offline",
+    "measure-flow.offline-consent",
+    "measure-flow.offline-consent.consent-paper-dialog",
+    "measure-flow.offline-submit",
+    "install-flow.default",
+    "install-flow.default.damage-report-sheet",
+    "install-flow.default.stop-install-sheet",
+    "install-flow.consent-again",
+    "install-flow.consent-again.consent-method-sheet",
+    "install-flow.consent-again.consent-qr-dialog",
+    "install-flow.consent-again.consent-sms-sheet",
+    "install-flow.consent-again.consent-assist-dialog",
+    "install-flow.consent-again.consent-decline-dialog",
+    "install-flow.consent-again.consent-paper-dialog",
+    "install-flow.consent-waiting",
+    "install-flow.consent-waiting.consent-other-method-sheet",
+    "install-flow.consent-waiting.consent-paper-dialog",
+    "install-flow.consent-agreed",
+    "install-flow.consent-partial",
+    "install-flow.consent-refused",
+    "install-flow.written-record",
+    "install-flow.photos-consent-pending",
+    "install-flow.photos-consent-pending.consent-other-method-sheet",
+    "install-flow.photos-consent-pending.consent-paper-dialog",
+    "install-flow.before-photos-partial",
+    "install-flow.after-photos-partial",
+    "install-flow.product-damage",
+    "install-flow.damage-reported",
+    "install-flow.damage-reported.visit-handling-sheet",
+    "install-flow.damage-reported.resident-confirm-dialog",
+    "install-flow.damage-continue-disabled",
+    "install-flow.damage-continue-disabled.visit-handling-sheet",
+    "install-flow.damage-hold",
+    "install-flow.install-stopped",
+    "install-flow.before-photos",
+    "install-flow.before-photos-incomplete",
+    "install-flow.before-photos-guide",
+    "install-flow.after-photos",
+    "install-flow.after-photos-incomplete",
+    "install-flow.video",
+    "install-flow.submit-confirm",
+    "install-flow.submitted",
+    "install-flow.submit-queued",
+    "install-flow.as-consent",
+    "install-flow.as-consent.consent-method-sheet",
+    "install-flow.as-consent.consent-qr-dialog",
+    "install-flow.as-consent.consent-sms-sheet",
+    "install-flow.as-consent.consent-assist-dialog",
+    "install-flow.as-consent.consent-decline-dialog",
+    "install-flow.as-consent.consent-paper-dialog",
+    "install-flow.as-consent-reused",
+    "install-flow.as-consent-reused.consent-method-sheet",
+    "install-flow.as-consent-reused.consent-decline-dialog",
+    "install-flow.as-consent-waiting",
+    "install-flow.as-consent-waiting.consent-other-method-sheet",
+    "install-flow.as-consent-waiting.consent-paper-dialog",
+    "install-flow.as-photos-consent-pending",
+    "install-flow.as-photos-consent-pending.consent-other-method-sheet",
+    "install-flow.as-photos-consent-pending.consent-paper-dialog",
+    "install-flow.as-written-record",
+    "install-flow.as-symptom-note",
+    "install-flow.as-before-photos",
+    "install-flow.as-note",
+    "install-flow.as-after-photos",
+    "install-flow.as-photos-incomplete",
+    "install-flow.as-photos-partial",
+    "install-flow.as-out-of-warranty",
+    "install-flow.as-out-of-warranty.ops-check-handling-sheet",
+    "install-flow.as-hold",
+    "install-flow.as-submit-confirm",
+    "install-flow.as-submitted",
+    "install-flow.as-offline-submit",
+    "install-flow.as-submit-queued",
+    "install-flow.loading",
+    "install-flow.error",
+    "install-flow.offline",
+    "install-flow.offline-consent",
+    "install-flow.offline-consent.consent-paper-dialog",
+    "install-flow.offline-submit",
+    "opk-camera.default",
+    "opk-camera.loading",
+    "opk-camera.error",
+    "opk-camera.locked",
+    "opk-camera.storage-full",
+    "opk-camera.processing",
+    "opk-camera.mask-failed",
+    "opk-camera.review",
+    "opk-camera.review.mask-popover",
+    "opk-camera.video-recording",
+    "opk-camera.offline",
+    "schedule.default",
+    "schedule.default.month-picker-sheet",
+    "schedule.loading",
+    "schedule.empty",
+    "schedule.error",
+    "schedule.offline",
+    "schedule.pre-approval",
+    "schedule.rest-day",
+    "job-list.default",
+    "job-list.default.filter-sheet",
+    "job-list.loading",
+    "job-list.empty",
+    "job-list.tab-done",
+    "job-list.tab-gave-up",
+    "job-list.error",
+    "job-list.offline",
+    "job-list.pre-approval",
+    "settlement.default",
+    "settlement.default.period-sheet",
+    "settlement.default.pay-rule-popover",
+    "settlement.on-hold",
+    "settlement.company",
+    "settlement.loading",
+    "settlement.empty",
+    "settlement.error",
+    "settlement.offline",
+    "settlement.pre-approval",
+    "settlement-detail.default",
+    "settlement-detail.default.deduction-popover",
+    "settlement-detail.paid",
+    "settlement-detail.on-hold",
+    "settlement-detail.company",
+    "settlement-detail.loading",
+    "settlement-detail.error",
+    "settlement-detail.offline",
+    "onboarding.default",
+    "onboarding.step-2",
+    "onboarding.step-3",
+    "login.splash",
+    "login.default",
+    "login.default.login-help-sheet",
+    "login.code-sent",
+    "login.code-sent.resend-toast",
+    "login.code-failed",
+    "login.not-registered",
+    "login.loading",
+    "login.error",
+    "login.offline",
+    "signup-review.terms",
+    "signup-review.default",
+    "signup-review.business",
+    "signup-review.business.upload-source-sheet",
+    "signup-review.verifying",
+    "signup-review.verify-failed",
+    "signup-review.verify-failed.upload-source-sheet",
+    "signup-review.training",
+    "signup-review.training.upload-source-sheet",
+    "signup-review.account",
+    "signup-review.account.bank-sheet",
+    "signup-review.company-member",
+    "signup-review.region",
+    "signup-review.region.region-sheet",
+    "signup-review.confirm",
+    "signup-review.reviewing",
+    "signup-review.needs-fix",
+    "signup-review.needs-fix.upload-source-sheet",
+    "signup-review.rejected",
+    "signup-review.approved",
+    "signup-review.loading",
+    "signup-review.error",
+    "signup-review.offline",
+    "permission-guide.default",
+    "permission-guide.default.skip-warning-dialog",
+    "permission-guide.denied",
+    "permission-guide.denied.skip-warning-dialog",
+    "app-gate.default",
+    "app-gate.maintenance",
+    "app-gate.session-expired",
+    "app-gate.account-suspended",
+    "app-gate.account-suspended.call-ops-popover",
+    "app-gate.terms-update",
+    "app-gate.terms-update.terms-decline-dialog",
+    "training.default",
+    "training.default.training-apply-sheet",
+    "training.loading",
+    "training.empty",
+    "training.empty.training-apply-sheet",
+    "training.error",
+    "training.offline",
+    "training.pre-approval",
+    "training.needs-fix",
+    "training.applied",
+    "training.applied.apply-cancel-dialog",
+    "training.apply-done",
+    "notifications.default",
+    "notifications.default.notification-action-sheet",
+    "notifications.loading",
+    "notifications.empty",
+    "notifications.error",
+    "notifications.offline",
+    "notifications.pre-approval",
+    "issue-report.default",
+    "issue-report.loading",
+    "issue-report.empty",
+    "issue-report.error",
+    "issue-report.offline",
+    "issue-report.as-detail",
+    "issue-report.as-detail.as-slot-sheet",
+    "issue-report.company-as-detail",
+    "issue-report.company-as-detail.as-slot-sheet",
+    "issue-report.as-detail-warranty",
+    "issue-report.as-detail-warranty.as-slot-sheet",
+    "issue-report.as-accepting",
+    "issue-report.as-accepted",
+    "issue-report.as-fail-taken",
+    "issue-report.opinion-form",
+    "issue-report.opinion-form.issue-type-sheet",
+    "issue-report.opinion-form.leave-dialog",
+    "issue-report.opinion-submitted",
+    "my-page.default",
+    "my-page.default.logout-dialog",
+    "my-page.company",
+    "my-page.pre-approval",
+    "my-page.new-master",
+    "my-page.pending-submit",
+    "my-page.pending-submit.logout-pending-dialog",
+    "my-page.loading",
+    "my-page.error",
+    "my-page.offline",
+    "activity-settings.default",
+    "activity-settings.loading",
+    "activity-settings.empty",
+    "activity-settings.error",
+    "activity-settings.offline",
+    "activity-settings.pre-approval",
+    "activity-settings.region-edit",
+    "activity-settings.region-edit.leave-dialog",
+    "activity-settings.region-edit.save-toast",
+    "activity-settings.rest-edit",
+    "activity-settings.rest-edit.leave-dialog",
+    "activity-settings.rest-edit.rest-overlap-dialog",
+    "activity-settings.rest-edit.save-toast",
+    "activity-settings.notify-edit",
+    "activity-settings.notify-edit.leave-dialog",
+    "activity-settings.notify-edit.save-toast",
+    "activity-settings.account-edit",
+    "activity-settings.account-edit.bank-sheet",
+    "activity-settings.account-edit.leave-dialog",
+    "activity-settings.account-identity",
+    "activity-settings.account-verifying",
+    "activity-settings.account-verify-failed",
+    "activity-settings.company",
+    "legal-doc.default",
+    "legal-doc.loading",
+    "legal-doc.error",
+    "legal-doc.offline",
+    "notices.default",
+    "notices.notice-detail",
+    "notices.loading",
+    "notices.empty",
+    "notices.error",
+    "notices.offline",
+    "support.default",
+    "support.default.call-ops-popover",
+    "support.empty",
+    "support.inquiry-form",
+    "support.inquiry-form.inquiry-type-sheet",
+    "support.inquiry-form.inquiry-job-sheet",
+    "support.inquiry-form.leave-dialog",
+    "support.inquiry-submitted",
+    "support.inquiry-detail",
+    "support.loading",
+    "support.error",
+    "support.offline",
+    "support.offline.call-ops-popover",
+    "chat.default",
+    "chat.default.quick-phrase-sheet",
+    "chat.empty",
+    "chat.empty.quick-phrase-sheet",
+    "chat.send-failed",
+    "chat.closed",
+    "chat.loading",
+    "chat.error",
+    "chat.offline",
+    "chat.offline.call-popover",
+    "record-view.default",
+    "record-view.default.photo-viewer-dialog",
+    "record-view.install-record",
+    "record-view.install-record.photo-viewer-dialog",
+    "record-view.as-record",
+    "record-view.as-record.photo-viewer-dialog",
+    "record-view.written-only",
+    "record-view.loading",
+    "record-view.error",
+    "record-view.offline",
+    "app-settings.default",
+    "app-settings.push-blocked",
+    "app-settings.error",
+    "app-settings.offline",
+    "withdraw.default",
+    "withdraw.default.withdraw-reason-sheet",
+    "withdraw.default.withdraw-confirm-dialog",
+    "withdraw.blocked",
+    "withdraw.blocked-settlement",
+    "withdraw.company",
+    "withdraw.company.notify-manager-toast",
+    "withdraw.done",
+    "withdraw.loading",
+    "withdraw.error",
+    "withdraw.offline"
+  ],
+  "scores": {
+    "hierarchy": {
+      "score": 5,
+      "evidence": [
+        {
+          "at": "job-detail.quote-expired",
+          "where": "제목 · 설명 · 실측비 줄",
+          "observation": "제목 '견적 결제 기한이 지났어요' → 설명 → 실측비 안내(설명보다 진한 글자) → 진행 단계 순서, 하단 주 행동 '작업 목록 보기' 하나"
+        },
+        {
+          "at": "job-list.default",
+          "where": "진행 중 탭 목록",
+          "observation": "탭 '진행 중 5 · 완료 4 · 포기 1' 아래 5줄이 날짜 순, 상태 알약이 각 줄 셋째 줄 같은 자리"
+        },
+        {
+          "at": "home.default",
+          "where": "상단 로고 · 인사 · 토글",
+          "observation": "라운드 5 대비 변화 없음 — 오늘 일정 → 새 주문 → 해야 할 일 순서"
+        }
+      ]
+    },
+    "readability": {
+      "score": 5,
+      "evidence": [
+        {
+          "at": "chat.default",
+          "where": "안심번호 안내 · 7일 안내",
+          "observation": "두 줄 가운데 정렬 작은 회색 글자로 말풍선보다 약하게, 대화를 가리지 않음"
+        },
+        {
+          "at": "app-settings.default",
+          "where": "알림 섹션 잠긴 행",
+          "observation": "새 주문 · 작업 · 일정 변경 두 행이 같은 흐린 글자 + 연한 켜짐 토글로 '끌 수 없음'이 읽힘, 설명 '업무에 꼭 필요해서 끌 수 없어요' 두 행 같음"
+        }
+      ]
+    },
+    "density": {
+      "score": 5,
+      "evidence": [
+        {
+          "at": "withdraw.default",
+          "where": "안내 3줄",
+          "observation": "아이콘 그릇 + 두 줄 문장 3개가 같은 간격, 그만두기 · 탈퇴하기 두 버튼까지 첫 화면 안"
+        },
+        {
+          "at": "chat.default",
+          "where": "머리 아래 안내 두 줄",
+          "observation": "7일 안내가 한 줄 더해졌지만 첫 대화까지 여백 유지"
+        }
+      ]
+    },
+    "consistency": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "app-settings.default",
+          "where": "일정 변경 행",
+          "observation": "새 주문 · 작업 행과 같은 잠긴 켜짐 모양 · 같은 설명 문구"
+        },
+        {
+          "at": "withdraw.done",
+          "where": "설명",
+          "observation": "'기록은 5년 보관한 뒤 지워져요' = withdraw.default '5년 동안 보관한 뒤' · 확인 창 '5년이 지나면' — 숫자 같음"
+        },
+        {
+          "at": "issue-report.as-accepted",
+          "where": "진행 단계 날짜",
+          "observation": "rv-49 — '11/9 · 11/12' 빗금 형식, 다른 진행 단계는 '11.10' 점 형식"
+        }
+      ]
+    },
+    "usability": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "job-list.default",
+          "where": "진행 중 첫 줄",
+          "observation": "rv-44 해결 — 오늘 9시 실측 '방문 예정', 진행 중 5 = 탈퇴 막힘 5건 · 지급 대기 2건 = 정산 지급 예정 2건"
+        },
+        {
+          "at": "notifications.default",
+          "where": "일정 변경 요청 줄",
+          "observation": "rv-45 해결 — '11월 18일로 바꿔 달라는 요청' = flag-reschedule 고객 희망 11월 18일"
+        },
+        {
+          "at": "chat.closed",
+          "where": "7일 안내 아래 대화",
+          "observation": "rv-46 — 끝난 지 7일 지난 작업인데 대화는 '오늘 오후에 오시는 거 맞죠?'"
+        },
+        {
+          "at": "offer-preview.default",
+          "where": "날짜 후보",
+          "observation": "rv-47 — 겹침 표시가 13일(일정 없음)에 있고 12일 오전(오늘 9시 실측과 겹침)에는 없음"
+        }
+      ]
+    },
+    "writing": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "job-detail.quote-expired",
+          "where": "실측비 줄",
+          "observation": "rv-48 — '실측을 마쳤다면 …받아요' 조건문, 보일 때는 이미 마친 경우"
+        },
+        {
+          "at": "chat.closed",
+          "where": "상단 안내",
+          "observation": "'작업이 끝나고 7일이 지나서 읽기만 할 수 있어요' = content.json closed-banner({days}=7) 그대로"
+        },
+        {
+          "at": "withdraw.default",
+          "where": "첫 안내",
+          "observation": "'기록은 5년 동안 보관한 뒤 지워져요' = content.json notice.record({years}=5)"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "rv-01",
+      "at": "job-detail.default.give-up-sheet",
+      "where": "시트 본문 (설명 아래 · 주 버튼 위)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "usability:사전방지성",
+        "pyramid-2"
+      ],
+      "observation": "포기 사유 시트에 고를 사유가 하나도 없다 — 제목·설명 바로 아래가 [다음] 주 버튼이다(install-scheduled.give-up-sheet 도 같음). 일정 변경 시트(default · install-scheduled · as-scheduled 의 reschedule-sheet)도 바꿀 날짜를 고르는 줄 없이 [변경 요청 보내기]만 있다. flows F11(사유 고르기) · F12(다른 날짜 고르기) 단계가 화면에서 빠졌다. / (r2 해결) default · install-scheduled 포기 시트에 사유 3줄(흰 바탕 + 회색 선 선택지) · 고르기 전 [다음] 회색 비활성, reschedule-sheet 3종에 날짜 3줄 · [변경 요청 보내기] 비활성 확인. 사유 문구는 아직 mock 값(문구 키 필요 P5-1 ① — ux-writer)",
+      "suggestion": "포기 사유 선택지(계약 give-up-reason-schedule 등)와 일정 변경 날짜 선택 줄(DR-76 ④ 선택지 모양)을 시트에 넣고, 고르기 전에는 확정 버튼 비활성. 사유 문구 키가 없으면 ux-writer 에 요청",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-02",
+      "at": "job-detail.offline",
+      "where": "상태 카드 제목",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙8",
+        "usability:정확성"
+      ],
+      "observation": "제목 자리에 문구 대신 키 이름 'screens.job-detail.default.title' 이 그대로 보인다. 그 아래 설명 '저장해 둔 내용을 보여 드려요' 는 위 배너 둘째 줄과 같은 문장이 두 번이다. / (r2 해결) job-detail.offline 카드 제목이 '11월 14일 금요일 방문 예정이에요' — 키 이름 노출 없음, 설명 중복 없음",
+      "suggestion": "offline 상태 제목 키를 실제 키로(없으면 ux-writer 에 요청) · 설명은 배너와 중복되지 않게 한 곳만",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-03",
+      "at": "measure-flow.dimension-warning",
+      "where": "큰 제목 아래 설명 줄",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙8",
+        "ui-detail:I",
+        "usability:정확성"
+      ],
+      "observation": "설명이 '{point}의 차이가 {diff}mm예요.' 로 자리표시가 채워지지 않고 그대로 보인다(dimension-warning.proceed-sheet 뒤 화면도 같음). 아래 입력 값은 900 · 902 · 899 / 2100 · 2101 · 2100 이라 제목 '잰 값이 서로 많이 달라요' 와 맞지 않는다. / (r2 해결) 설명 '가운데 가로의 차이가 114mm예요.' — 값 채워짐, 입력 값 900 · 1013 · 899 로 제목과 맞음",
+      "suggestion": "point · diff 값을 넘겨 채우고, 경고 상태 mock 값은 실제로 차이가 큰 값으로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-04",
+      "at": "measure-flow.submit-reconfirm",
+      "where": "큰 금액 아래 비교 문장",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "writing:원칙8",
+        "usability:정확성"
+      ],
+      "observation": "비교 문장이 '이전 1,200,000원원 → 지금 1,285,000원원' 으로 '원' 이 두 번 붙는다(이미 '원' 이 붙은 금액을 '{before}원' 키에 다시 넣음). 돈을 다루는 확인 화면이다. job-detail.submit-reconfirm 은 '이전 85,000원 → 지금 92,000원' 으로 정상. / (r2 해결) measure-flow.submit-reconfirm 금액 비교가 '1,200,000원 › 1,285,000원' 으로 '원원' 없음",
+      "suggestion": "amount-compare 에는 숫자만 넘기기(job-detail 과 같은 방식)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-05",
+      "at": "install-flow.before-photos-guide",
+      "where": "'찍을 사진 5장' 첫 줄 '정면' 아래 알약",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:A",
+        "usability:이해가능성"
+      ],
+      "observation": "'다음 차례' 알약 글자가 흰색 · 바탕이 연한 살구색이라 거의 읽히지 않는다 — 글자색 rgb(255, 255, 255) · 알약 면 rgb(255, 226, 211) · 글자 16px · 폭 75 높이 26 — 측정: design/04-build/evidence/rv-14--install-flow--before-photos-guide--audit.json. 같은 알약이 measure-flow.photos-incomplete · install-flow.before-photos-incomplete · after-photos-incomplete · as-photos-incomplete · offline 에도 있다. / (r2 해결) '다음 차례' 알약 글자 rgb(166, 58, 11) · 면 rgb(255, 226, 211) · 글자↔면 대비 5.28:1 — 측정: design/04-build/evidence/rv-05--install-flow--before-photos-guide--audit.json",
+      "suggestion": "알약 = 연한 주황 면 + 진한 주황 글자(fg-brand-contrast) 또는 주황 채움 + 흰 글자(DR-10 · DR-69 ③)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-06",
+      "at": "install-flow.after-photos-partial",
+      "where": "하단 고정 버튼 바로 위(가림 안내 줄 · 섹션 제목)",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:M",
+        "ui-detail:G",
+        "usability:이해가능성"
+      ],
+      "observation": "(mobile 390×844) 첫 화면 끝이 '작업 내용' 첫 줄 '문 종류 / 스윙 도어 1짝' 글자 가운데에 걸려 위 절반만 보인다 — DR-4 '하단 고정 버튼 화면은 첫 화면 끝 잘림 금지' 위반(pv-42 와 같은 종류). 같은 잘림: measure-flow.photos-incomplete · install-flow.before-photos-incomplete 의 '천장 · 다음 차례' 줄, job-detail.submit-failed · install-submit-failed · as-submit-failed 의 섹션 제목 '고객이 요청한 내용'. 430×932 · 800 폭 참고 화면에서는 잘리지 않았다. / (r2 일부 해결 · 남음) offer-preview.default · 사진 미완료 화면은 줄 경계로 맞춰졌다. 남은 곳: ① install-flow.after-photos-partial 가림 안내 '얼굴과 서류는 알아서 가려져요' 줄(y 764.8 · 높이 22)이 하단 영역(y 772)에 아래쪽 15px 가 가려 글자가 잘린다 — 측정: design/04-build/evidence/rv-06--install-flow--after-photos-partial--audit.json ② job-detail.submit-failed · install-submit-failed 섹션 제목 '고객이 요청한 내용'(y 744 · 높이 27)이 하단 영역(y 772) 바로 위 페이드 띠 안에 들어가 흐리게 보인다 — 픽셀 면 rgb(205, 205, 206) — 측정: design/04-build/evidence/rv-06--job-detail--submit-failed--audit.json · design/04-build/evidence/rv-06--job-detail--install-submit-failed--audit.json, offline-measuring 도 같음(y 746) — 측정: design/04-build/evidence/rv-06--job-detail--offline-measuring--audit.json. as-submit-failed · offline-installing · offline-as-in-progress 도 같은 모양(캡처). / (r3 해결) 지적한 곳 모두 첫 화면 끝이 하단 영역 밖으로 정리됐다 — install-flow.after-photos-partial 가림 안내 줄 y 795.8(하단 영역 y 772 아래로 완전히 내려감, 첫 화면 끝은 '부품 가까이' 줄 아래 여백) — 측정: design/04-build/evidence/rv-06--install-flow--after-photos-partial--audit.json · job-detail.submit-failed · install-submit-failed · as-submit-failed · offline-measuring · offline-installing · offline-as-in-progress 의 '고객이 요청한 내용' 제목 y 776(하단 영역 y 772 뒤, 페이드 띠에 걸리지 않음) — 측정: design/04-build/evidence/rv-06--job-detail--submit-failed--audit.json · design/04-build/evidence/rv-06--job-detail--offline-as-in-progress--audit.json 외. 단, 이 줄 맞춤이 다른 상태에서 제목만 남기고 내용만 미는 새 문제를 만들었다 → rv-35",
+      "suggestion": "줄 맞춤(useBarSnap) 대상에 가림 안내 줄 · 섹션 제목을 넣어 첫 화면 끝이 섹션 제목 위 여백(구분 띠)에 떨어지게. 섹션 제목만 페이드에 걸리면 그 섹션을 통째로 아래로 민다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-07",
+      "at": "job-detail.install-offer-expired",
+      "where": "상단 바 오른쪽 · 상태 카드",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:정확성",
+        "ui-detail:H"
+      ],
+      "observation": "제목은 '시공 제안 시간이 지났어요' 인데 상단 바 오른쪽에 마감 링 + '14분 32초 남음' 이 그대로 돈다. 이 화면과 submit-cancelled · install-submit-cancelled · as-submit-cancelled 는 끝난 건인데 스테퍼가 진행 중(현재 단계 주황 표시)으로 그려진다. / (r2 해결) install-offer-expired 상단 카운트다운 · 스테퍼 없음, submit-cancelled · install-submit-cancelled · as-submit-cancelled 스테퍼 없음",
+      "suggestion": "끝난 상태(만료 · 취소)에서는 카운트다운을 숨기고 스테퍼를 그리지 않거나 끝난 표시로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-08",
+      "at": "my-page.default",
+      "where": "'다음 등급까지 2건 남았어요' 줄 앞 아이콘",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D"
+      ],
+      "observation": "면을 걷은 정보 묶음의 아이콘이 20px 여백선 밖으로 나와 있다 — 아이콘 x 12 · 묶음 x 20 — 측정: design/04-build/evidence/rv-08--my-page--default--audit.json. 같은 어긋남: my-page.company 회사 안내 아이콘 x 12(측정: design/04-build/evidence/rv-08--my-page--company--audit.json), issue-report.as-detail 보증 안내 아이콘 x 12(측정: design/04-build/evidence/rv-08--issue-report--as-detail--audit.json). 면이 있을 때 쓰던 음수 여백이 남았다. / (r2 해결) my-page.default · company · issue-report.as-detail 아이콘이 본문 여백선에 맞음(캡처 확인 · 이번 라운드 수치 재측정 없음)",
+      "suggestion": "면을 걷은 묶음은 음수 여백 제거 — 아이콘 시작 = 20px 여백선",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-09",
+      "at": "support.default.call-ops-popover",
+      "where": "말풍선 왼쪽 바깥 · 화면 왼쪽 끝",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:H"
+      ],
+      "observation": "전화 말풍선이 열린 화면 왼쪽 끝(딤 위)에 '기' 한 글자 조각이 보인다. app-gate.account-suspended.call-ops-popover · support.offline.call-ops-popover · chat.offline.call-popover 도 같다. / (r2 해결) app-gate · support · support.offline · chat.offline 전화 말풍선 바깥 글자 조각 없음 — [닫기]가 말풍선 안 아래로",
+      "suggestion": "말풍선 뒤에 남는 글자 조각 위치 정리",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-10",
+      "at": "offer-preview.fail-skill",
+      "where": "가운데 제목",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙5"
+      ],
+      "observation": "제목이 '이 작업은 방화문 시공 교육 / 교육을 이수해야 수락할 수 있어요' — 교육 이름 값에 '교육' 이 들어 있어 '교육' 이 두 번이다. / (r2 해결) '이 작업은 방화문 시공 교육을 이수해야 수락할 수 있어요' — 중복 없음",
+      "suggestion": "{training} 값에서 '교육' 을 빼거나 문구 조정(ux-writer)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-11",
+      "at": "withdraw.done",
+      "where": "가운데 완료 그림",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "law:유사의 법칙"
+      ],
+      "observation": "탈퇴 완료 그림(닫힌 문 + 체크)이 회색 · 흰색만으로 된 흑백 그림이다 — graphics.project.md '흑백만으로 된 그래픽은 쓰지 않는다'. opk-camera.storage-full 은 아직 인터넷 끊김 구름(오류 그림과 같음, pv-111 남은 것), home.error 는 빈 일정 달력 그림이라 다른 화면 오류 그림과 다르다. / (r2 해결) withdraw.done 주황 틴트 원 + 그린 체크 배지 컬러 그림, opk-camera.storage-full 전용 휴대폰 그림, home.error 공통 오류 그림",
+      "suggestion": "done-withdraw 에 브랜드 틴트 원 · 주황 포인트 한 곳 · storage-full 전용 그림 · home.error 는 공통 오류 그림",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-12",
+      "at": "job-detail.default.call-popover",
+      "where": "말풍선 안 [전화 걸기]",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:F"
+      ],
+      "observation": "작업 상세 전화 말풍선의 [전화 걸기]는 주황 선 버튼인데, support · app-gate · chat 의 같은 전화 말풍선은 주황 채움 버튼이다. / (r2 해결) 작업 상세 · support · app-gate · chat 전화 말풍선 [전화 걸기] 모두 주황 선 버튼(DR-64 ②)",
+      "suggestion": "전화 말풍선 확정 버튼 모양을 한 가지로(DR-64)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-13",
+      "at": "job-detail.offline-arrival-day.no-show-sheet",
+      "where": "시트 기록 줄 아래 '연결되면 보내요'",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "usability:행동유도성"
+      ],
+      "observation": "끊김 안내 '연결되면 보내요' 가 회색 선 상자 + 꺾쇠 줄로 그려져 누르는 선택지처럼 보인다(offline-install-arrival-day · offline-as-arrival-day 의 no-show-sheet 도 같음). / (r2 해결) offline no-show-sheet 3종 끊김 안내 = 아이콘 + 글자 한 줄, 선 · 꺾쇠 없음",
+      "suggestion": "안내 문구는 아이콘 + 글자 한 줄(면 · 선 · 꺾쇠 없음, DR-76 ②)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-14",
+      "at": "measure-flow.dimensions",
+      "where": "제목 아래 설명 둘째 줄",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "제목이 '11월 14일 금요일 시공 / 후 점검 예정이에요' 로 '시공 후 점검' 이 줄 사이에서 끊긴다. measure-flow.dimensions 설명 '…가로 / ·세로를' · site-check '철거· / 전기 작업' 도 가운데점에서 끊긴다. / (r2 일부 해결) as-scheduled 제목은 '…시공 후 / 점검 예정이에요' 로 낱말 경계에서 끊김 — 해결. measure-flow.dimensions 설명은 여전히 '…세 곳의 가로 / ·세로를 mm 단위로…' 로 둘째 줄이 가운뎃점으로 시작한다. / (r3 남음) build-log 라운드 10 은 해결로 적었지만 캡처는 그대로다 — measure-flow.dimensions 설명 '위, 가운데, 아래 세 곳의 가로 / ·세로를 mm 단위로 입력해요'(둘째 줄이 가운뎃점으로 시작) · measure-flow.site-check 설명 '벽, 천장, 바닥 상태와 철거· / 전기 작업이 필요한지 체크해요'(가운뎃점에서 끊김). / (r4 해결) measure-flow.dimensions 설명 둘째 줄이 '가로·세로를 mm 단위로 입력해요' 로 가운뎃점 묶음이 붙어 나온다. measure-flow.site-check 도 '철거·전기' 가 한 줄에 붙어 끊기지 않는다.",
+      "suggestion": "keep-all · balance 적용 또는 낱말 묶음",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-15",
+      "at": "support.inquiry-form",
+      "where": "'문의 유형 · 관련 작업' 값 자리",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:L",
+        "usability:행동유도성"
+      ],
+      "observation": "고르기 전 안내 '유형을 골라 주세요' · '작업을 골라 주세요' 가 고른 값처럼 굵고 진하다(pv-114 남은 부분). / (r2 해결) 고르기 전 안내 '유형을 골라 주세요' · '작업을 골라 주세요' 보통 굵기",
+      "suggestion": "고르기 전 안내는 옅은 회색 보통 굵기",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-16",
+      "at": "chat.loading",
+      "where": "상단 바 제목 아래",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8"
+      ],
+      "observation": "제목 '고객 채팅' 아래 부제 자리에 가운데점 '·' 하나만 보인다(값이 비어 있을 때). chat.error 도 같다. / (r2 해결) chat.loading 제목 아래 부제 줄 없음",
+      "suggestion": "값이 없으면 부제 줄을 숨김",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-17",
+      "at": "measure-flow.proposal.change-reason-sheet",
+      "where": "시트 설명 · 입력 칸 라벨",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙5"
+      ],
+      "observation": "설명 '한 줄이면 충분해요' 와 입력 칸 라벨 '한 줄이면 충분해요' 가 같은 문장으로 연달아 두 번 나온다. / (r2 해결) change-reason-sheet 입력 칸 라벨 제거 — 설명 한 번만(라벨 키는 P5-1 ② 남음)",
+      "suggestion": "라벨은 '바꾸는 이유' 등으로(ux-writer)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-18",
+      "at": "settlement.default",
+      "where": "탭 바 바로 위 마지막 줄",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:M"
+      ],
+      "observation": "(mobile 390×844) 탭 바 위 첫 화면 끝이 마지막 줄의 둘째 줄(날짜 · 상태) 가운데에 걸린다. my-page.default 도 '운영팀에 문의하기' 줄이 탭 바에 반쯤 가린다(DR-4 탭 화면 규칙). / (r2 해결) settlement.default 마지막 줄이 탭 바 위 줄 사이에서 끝남, my-page.default 는 '앱 설정' 줄 아래 여백에서 끝남",
+      "suggestion": "마지막 줄이 탭 바 위에서 줄 사이 여백에 떨어지게",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-19",
+      "at": "install-flow.offline",
+      "where": "사진 목록 '천장 · 다음 차례' 줄",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:H"
+      ],
+      "observation": "누르는 '사진 추가' 칸이 회색 면이다(DR-76 ③ 누르는 요소 회색 면 금지). install-flow.offline 의 '천장 · 다음 차례' 줄에도 회색 면이 남아 있다(DR-41 사진 줄 면 폐기). / (r2 일부 해결) issue-report.opinion-form 사진 추가 칸은 흰 바탕 + 회색 선으로 해결. install-flow.offline '천장 · 다음 차례' 줄 버튼은 아직 회색 면 — 배경 rgb(243, 244, 245) · 폭 350 높이 68 — 측정: design/04-build/evidence/rv-19--install-flow--offline--audit.json. app.css '.b-row.is-next .b-row-btn' 공통 규칙이라 다음 차례 줄이 보이는 사진 단계 화면 전부에 해당한다(DR-41 · DR-76 · §6 사진 줄 '보는 줄 회색 면 폐기'). / (r3 해결) install-flow.offline '천장 · 다음 차례' 줄 버튼 배경 rgba(0, 0, 0, 0) — 회색 면 없음, 다음 차례 표시는 썸네일 주황 테두리 + 알약만 — 측정: design/04-build/evidence/rv-19--install-flow--offline--audit.json",
+      "suggestion": ".b-row.is-next .b-row-btn 의 회색 배경 제거 — 다음 차례 표시는 썸네일 테두리 + 알약만(DR-41 ③ · §6)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-20",
+      "at": "home.empty",
+      "where": "설명 아래 · 주 버튼 위",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "prd"
+      ],
+      "observation": "빈 화면에서 설명 '새 주문이 오면 바로 알려 드릴게요' 와 주 버튼 [다른 날 일정 보기] 사이에 '오늘 주문 받는 중' 토글 줄이 끼어 있다 — 이번 라운드 사용자 결정 '빈 화면 · 오류 버튼은 설명 바로 아래' 와 다르다. / (r2 해결) home.empty · resting 주 버튼이 설명 바로 아래, 토글 줄은 그 아래",
+      "suggestion": "주 버튼을 설명 바로 아래로, 토글 줄은 그 아래 또는 다음 섹션으로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-21",
+      "at": "install-flow.product-damage",
+      "where": "'긁힘 · 깨짐 · 찌그러짐' 고른 표시",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:L",
+        "usability:일관성"
+      ],
+      "observation": "(pv-102 남은 것) 같은 파손 고르기가 시트(default.damage-report-sheet)에서는 그래파이트 체크 원, product-damage 화면에서는 주황 체크 원이다. / (r2 해결) product-damage · 시트 모두 주황 체크 원 + 연주황 면 고른 줄",
+      "suggestion": "고른 표시 한 가지로(DR-76 ④)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-22",
+      "at": "install-flow.written-record",
+      "where": "하단 [다음]",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:사전방지성"
+      ],
+      "observation": "(pv-115 남은 것) 서면 기록 칸이 모두 비어 있는데 [다음]이 켜져 있다. measure-flow.written-record · install-flow.as-written-record 도 같다. 사진 단계는 0장이면 끈다. / (r2 일부 해결) 세 서면 기록 화면 모두 칸이 비면 [다음] 회색 비활성 — 해결. 왜 못 누르는지 알려 주는 이유 한 줄이 없다(문구 키 없음 — build-log P5-1 ③). / (r3 해결) 세 서면 기록 화면 모두 빈 칸이면 [다음] 비활성 + 버튼 바로 위 이유 한 줄 '한 칸이라도 적으면 다음으로 갈 수 있어요'",
+      "suggestion": "비활성 이유 한 줄 키를 ux-writer 가 content.json 에 추가 → prototype-builder 가 사진 단계 비활성 이유 줄과 같은 자리에 표시. 빈 서면 허용 여부는 structure-builder 확인 남음",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-23",
+      "at": "issue-report.default",
+      "where": "화면 전체 · 하단",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "usability:예측가능성"
+      ],
+      "observation": "(pv-93 남은 것 · 반송 상태) offline 에는 막힌 [문제 접수하기]가 있는데 연결된 default 에는 그 버튼이 없다. / (r2 해결) 계약(offline policy none) 대로 offline 에서 막힌 버튼을 빼 default · offline 이 같아짐",
+      "suggestion": "screens.json default 에 문제 접수 시작 행동을 둘지 structure-builder 결정",
+      "owner": "structure-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-24",
+      "at": "opk-camera.review.mask-popover",
+      "where": "가림 말풍선",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:이해가능성"
+      ],
+      "observation": "(pv-104 남은 것) '가림 켜고 끄기' 말풍선에 어느 가림 상자를 가리키는지 꼬리 · 눌린 상자 강조가 없다. / (r2 해결) 누른 가림 상자 주황 테두리 강조 + 말풍선이 그 사진 바로 아래 붙음",
+      "suggestion": "누른 상자 쪽 꼬리 + 상자 강조",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-25",
+      "at": "activity-settings.account-edit.bank-sheet",
+      "where": "은행 고르기 시트",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성"
+      ],
+      "observation": "같은 은행 고르기가 signup-review 시트에서는 라디오 선택지 + 확인 버튼, 활동 설정에서는 꺾쇠 줄(누르면 바로 닫힘)이다. / (r2 해결) activity-settings 은행 시트 = 라디오 선택지 + [선택하기] — signup 과 같은 모양",
+      "suggestion": "은행 고르기 시트 한 모양으로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-26",
+      "at": "job-detail.submit-reconfirm",
+      "where": "상태 카드 금액 비교",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H"
+      ],
+      "observation": "바뀐 금액을 큰 비교(85,000원 › 92,000원 · +7,000)와 아래 문장(이전 85,000원 → 지금 92,000원)으로 두 번 말한다. measure-flow.submit-reconfirm 도 같다. / (r2 해결) job-detail.submit-reconfirm 큰 비교만 보이고 문장 줄 없음",
+      "suggestion": "비교 문장 줄은 빼거나 접근성 이름으로만",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-27",
+      "at": "measure-flow.default.consent-method-sheet",
+      "where": "시트 목록 넷째 줄과 다섯째 줄 사이",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:C",
+        "law:근접의 법칙"
+      ],
+      "observation": "동의 방법 시트 줄 간격이 고르지 않다 — 줄 y 390 · 454 · 518 · 582(64 간격) 다음 '종이로 받기' 가 y 696 으로 50px 빈 틈이 생긴다 — 측정: design/04-build/evidence/rv-27--measure-flow--default--consent-method-sheet--audit.json. consent-waiting.consent-other-method-sheet 도 'QR 코드 보여주기' y 544 다음 '문자 다시 보내기' y 632 로 24px 더 벌어진다 — 측정: design/04-build/evidence/rv-27--measure-flow--consent-waiting--consent-other-method-sheet--audit.json. install-flow 의 같은 시트들도 캡처에서 같은 틈이 보인다. / (r3 해결) 동의 방법 시트 다섯 줄 y 440 · 504 · 568 · 632 · 696 — 64 간격 고름 — 측정: design/04-build/evidence/rv-27--measure-flow--default--consent-method-sheet--audit.json · consent-other-method-sheet 세 줄 y 568 · 632 · 696 — 측정: design/04-build/evidence/rv-27--measure-flow--consent-waiting--consent-other-method-sheet--audit.json",
+      "suggestion": "PickSheet 목록(.s3-pick .s-list) 줄 사이 간격을 한 값으로 — 숨은 줄 · 조건부 줄이 자리를 차지하지 않게",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-29",
+      "at": "home.company",
+      "where": "회사 소속 안내 줄 · 정산 머리 날짜",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:정확성",
+        "writing:원칙6"
+      ],
+      "observation": "같은 기사의 소속 회사가 화면마다 다르다 — home.company · offer-preview.company · job-detail.company-* 은 '한울도어', my-page.company · issue-report.company-as-detail · activity-settings.company · 가입은 '한솔도어'. 계좌도 활동 설정 '신한 ···· 1234' · 계좌 편집 '110-482-337741' · 확인 중 '국민 ···· 7741' 로 다르다. 정산 머리는 '2025년 11월' 인데 약관 · 공지는 2026년이다. / (r3 해결) 회사 이름 한울도어로 통일(home.company · my-page.company · activity-settings.company · signup-review · withdraw.company · issue-report.company-as-detail) · 계좌 신한 ···· 1234 / 110-482-331234 통일 · 정산 머리 2026년. (activity-settings.account-edit.leave-dialog 뒤 입력 칸 '110123456789' 는 routes.json 의 이탈 확인을 열기 위한 입력 조작 값이라 지적 아님.) 연도를 2026 으로 바꾼 뒤 남은 요일 · 지급일 어긋남은 rv-38",
+      "suggestion": "mock 데이터의 회사 이름 · 계좌 · 연도를 한 값으로(src/mocks/data.ts 의 한울도어 등)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-31",
+      "at": "notifications.default.notification-action-sheet",
+      "where": "시트 제목",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8",
+        "writing:원칙7"
+      ],
+      "observation": "알림 더보기 시트 제목이 '이 알림을' 로 끝맺지 않은 말이다(아래 버튼 '읽음으로 표시' · '삭제하기' 와 이어 읽어야 뜻이 됨). / (r3 해결) 시트 제목 '이 알림을 어떻게 할까요?' — 완결된 문장",
+      "suggestion": "'이 알림을 어떻게 할까요?' 처럼 완결된 문장으로(content.json notifications.default.notification-action-sheet.title)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-32",
+      "at": "measure-flow.submit-reconfirm",
+      "where": "단계 목록 6줄의 오른쪽 상태 알약",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙8",
+        "ui-detail:H",
+        "usability:정확성"
+      ],
+      "observation": "금액이 바뀌어 다시 보내는 확인 화면인데 단계 6줄(촬영 동의 ~ 견적) 오른쪽 상태 알약에 글자가 없다 — 빈 연그린 조각 폭 20 높이 8 — 측정: design/04-build/evidence/rv-32--measure-flow--submit-reconfirm--audit.json. 같은 목록의 submit-confirm 은 '확인했어요' 가 보인다. 코드(src/ui/b2/MeasureFlow.tsx 제출 화면)가 submit-reconfirm 문구 묶음에서 summary.state.done 을 찾는데 그 키는 submit-confirm 에만 있다. / (r3 해결) 단계 6줄 오른쪽 상태 알약 모두 '확인했어요' · 폭 80.5 높이 28 · 글자↔면 대비 4.7:1 — 측정: design/04-build/evidence/rv-32--measure-flow--submit-reconfirm--audit.json",
+      "suggestion": "제출 화면 상태 알약은 submit-confirm 의 summary.state.done 키를 함께 쓰거나, 값 없는 키를 빈 알약으로 그리지 않게",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-33",
+      "at": "app-gate.terms-update",
+      "where": "약관 줄 아래 시행일 안내",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙2",
+        "writing:원칙6"
+      ],
+      "observation": "앱 화면 문구 '2026년 12월 1일부터 적용됩니다' 만 합니다체다 — 같은 화면 다른 문구와 앱 전체는 해요체(프로젝트 규칙의 하십시오체 예외는 약관 본문 자리표시만). / (r3 해결) '2026년 12월 1일부터 적용돼요' — 해요체",
+      "suggestion": "'12월 1일부터 적용돼요' 등 해요체로(content.json app-gate.terms-update.effective-note)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-34",
+      "at": "job-detail.as-done",
+      "where": "제목 아래 결과 줄",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "usability:정확성",
+        "writing:원칙8"
+      ],
+      "observation": "(mobile 390×844) 점검을 마친 화면이 '이 작업으로 85,000원을 받아요' 라고 말한다. 같은 점검 건을 수락하는 issue-report.as-detail 은 '점검하면 25,000원을 받아요' 다. 85,000원은 실측 · 시공 작업의 받는 돈(offer-preview · job-detail 공통)이고, 점검 금액은 25,000원이다(src/mocks/bundle5.ts as.amount). 기사가 돈을 확인하는 완료 화면에서 수락 때 본 금액과 3배 넘게 다르다. / (r4 해결) job-detail.as-done 결과 줄이 '이 작업으로 25,000원을 받아요' — issue-report.as-detail '점검하면 25,000원을 받아요' 와 같다.",
+      "suggestion": "job-detail 의 점검 상태(as-*) 금액을 점검 표본 금액(25,000)으로 — 작업 종류별로 표본 금액을 나눠 쓰게(src/mocks/data.ts job-detail payoutText)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-35",
+      "at": "job-detail.measuring",
+      "where": "하단 고정 버튼 바로 위 섹션 제목",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "law:근접의 법칙",
+        "ui-detail:M",
+        "usability:이해가능성"
+      ],
+      "observation": "(mobile 390×844 · rv-06 줄 맞춤의 부작용) 첫 화면 끝에 섹션 제목만 보이고 그 내용 줄은 모두 하단 영역 뒤로 밀렸다 — 제목 아래가 빈 채로 버튼이 이어져 '내용이 없는 섹션' 처럼 읽힌다. job-detail.measuring '고객이 요청한 내용' 제목 y 722 · 높이 27, 하단 영역 y 772, 첫 줄은 그 아래 — 측정: design/04-build/evidence/rv-35--job-detail--measuring--audit.json · installing 제목 y 722 · 첫 줄 '문 종류' y 795 — 측정: design/04-build/evidence/rv-35--job-detail--installing--audit.json · reschedule-requested 제목 y 686 · 다음 섹션 제목 y 1028(같은 섹션이 다른 상태에서는 y 900 → 1175 로 275 높이인데 342 로 벌어짐) — 측정: design/04-build/evidence/rv-35--job-detail--reschedule-requested--audit.json · install-scheduled-reschedule 제목 y 686 — 측정: design/04-build/evidence/rv-35--job-detail--install-scheduled-reschedule--audit.json · submit-reconfirm '방문 일정' 제목 y 673(하단 영역 y 772 · 다음 섹션 y 900) — 측정: design/04-build/evidence/rv-35--job-detail--submit-reconfirm--audit.json · flag-reschedule '방문 일정' 제목 y 681 · 첫 줄 '방문 날짜' y 783 — 측정: design/04-build/evidence/rv-35--job-detail--flag-reschedule--audit.json. 라운드 2 제안('첫 화면 끝이 섹션 제목 위 여백(구분 띠)에 떨어지게') · DR-4 · DR-58 취지와 다르다. / (r4 해결) 6개 상태 모두 첫 화면 끝이 구분 띠 · 여백에 떨어지고 섹션 제목이 내용과 함께 다음 화면으로 밀렸다. 측정(같은 선택자 main h2 · footer, .b-bar): measuring '고객이 요청한 내용' 제목 y 776 · 하단 영역 y 772 — 측정: design/04-build/evidence/rv-35--job-detail--measuring--audit.json · installing 제목 y 776 · 하단 영역 y 772 — 측정: design/04-build/evidence/rv-35--job-detail--installing--audit.json · reschedule-requested 제목 y 784 · 하단 영역 y 780 — 측정: design/04-build/evidence/rv-35--job-detail--reschedule-requested--audit.json · install-scheduled-reschedule 제목 y 776 · 하단 영역 y 772 — 측정: design/04-build/evidence/rv-35--job-detail--install-scheduled-reschedule--audit.json · submit-reconfirm '방문 일정' 제목 y 776 · 하단 영역 y 772 — 측정: design/04-build/evidence/rv-35--job-detail--submit-reconfirm--audit.json · flag-reschedule '방문 일정' 제목 y 776 · 하단 영역 y 772 — 측정: design/04-build/evidence/rv-35--job-detail--flag-reschedule--audit.json. 제목만 남는 칸은 없다. 그 대신 하단 버튼 위에 흰 여백이 생긴다(submit-reconfirm · flag-reschedule 에서 눈에 띔) — 구분 띠에서 끝나 '내용이 더 있다'가 읽히므로 지적하지 않는다.",
+      "suggestion": "줄 맞춤(useBarSnap)이 섹션 첫 줄을 밀 때 그 섹션 제목도 함께 민다 — 제목과 첫 줄이 다른 부모(h2 · ul)여도 '제목 + 첫 줄' 을 한 묶음으로. 결과 첫 화면 끝이 구분 띠에 떨어지는지 6개 상태에서 측정",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-36",
+      "at": "install-flow.as-consent-reused",
+      "where": "제목 아래 설명 · 항목 목록",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8",
+        "usability:정확성"
+      ],
+      "observation": "설명이 '11월 8일에 받은 동의예요. 항목 3개가 포함돼 있어요' 인데 바로 아래 동의 항목 목록은 한 줄('사진 · 영상 촬영')뿐이다. 코드가 개수를 3 으로 고정해 넣는다(src/ui/b2/InstallB.tsx as-consent-reused, n: 3). / (r4 해결) 설명이 '11월 8일에 받은 동의예요. 항목 1개가 포함돼 있어요' — 아래 목록 1줄(조치 전 · 사진 · 영상 촬영)과 맞는다.",
+      "suggestion": "개수를 실제 목록 길이로 넣거나, 목록을 3항목으로 보여 주기",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-37",
+      "at": "measure-flow.submit-confirm",
+      "where": "단계 목록 6줄 왼쪽 아이콘",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "law:유사의 법칙",
+        "usability:이해가능성"
+      ],
+      "observation": "제출 확인 목록 6줄(촬영 동의 · 현장 확인 · 치수 · 사진 · 제품 제안 · 견적)의 아이콘이 모두 같은 카메라다. 치수 · 견적 · 제품 제안까지 카메라라 줄을 아이콘으로 구분할 수 없다. measure-flow.submit-reconfirm 도 같다. 다른 화면은 같은 항목에 줄자 · 원화 · 문 아이콘을 쓴다(job-detail '문 크기' 줄자 · '받는 돈' 원화). / (r4 해결) 6줄 아이콘이 단계별로 다르다(방패 · 위치 핀 · 줄자 · 카메라 · 문 · 원화). submit-reconfirm 도 같다. 아이콘 그릇 색이 섞인 문제는 rv-40 으로 따로 둔다.",
+      "suggestion": "단계마다 그 단계 아이콘(동의 = 방패 · 현장 = 집 · 치수 = 줄자 · 사진 = 카메라 · 제품 = 문 · 견적 = 원화)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-38",
+      "at": "notices.notice-detail",
+      "where": "공지 본문 · 정산 지급일",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:정확성",
+        "ui-detail:I"
+      ],
+      "observation": "같은 정산 지급일이 화면마다 다르다 — 공지 '11월 정산은 12월 5일에 지급돼요', withdraw.blocked-settlement '11월 28일에 지급될 예정이에요', 정산 표본 지급 예정일 11월 21일(src/mocks/bundle3.ts). 또 rv-29 로 연도를 2026 으로 맞춘 뒤 요일이 2025년 달력 그대로다 — '11월 14일 금요일' · '11월 12일 수요일' · '11월 18일 화요일' 은 2026년에는 토 · 목 · 수요일이다(정산 머리 '2026년 11월' · 약관 '2026년 11월 1일 시행' 과 같은 앱 안). / (r4 해결) 지급일이 12월 5일 하나로 맞다(notices.notice-detail '12월 5일에 지급돼요' · withdraw.blocked-settlement '12월 5일에 지급될 예정이에요' · settlement.default '다음 지급일은 12월 5일이에요'). 요일도 2026년 달력과 맞다(11월 14일 토요일 · 11월 12일 목요일 · 11월 18일 수요일 · 11월 22일 일요일).",
+      "suggestion": "표본 지급일을 하나로(공지 · 탈퇴 막힘 · 정산) · 요일을 2026년 달력에 맞추거나 표본 연도 표기를 날짜와 맞는 해로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-39",
+      "at": "install-flow.default.stop-install-sheet",
+      "where": "시트 하단 [중단하기]",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:사전방지성",
+        "usability:일관성"
+      ],
+      "observation": "시공 중단 시트에서 사유 세 줄 중 아무것도 고르지 않았는데 [중단하기]가 켜진 주황 버튼이다. 같은 '사유 고르기 → 확정' 시트인 작업 포기(job-detail.default.give-up-sheet)는 고르기 전 [다음]이 꺼져 있다. / (r4 해결) install-flow.default.stop-install-sheet · measure-flow.site-check.stop-measure-sheet 둘 다 사유를 고르기 전 [중단하기]가 회색 비활성이다 — 포기 시트와 같다.",
+      "suggestion": "사유를 고르기 전에는 [중단하기]를 끄기(포기 시트와 같게) — 사유가 선택이면 '고르지 않아도 돼요' 류 안내 키를 ux-writer 에게",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-40",
+      "at": "measure-flow.submit-confirm",
+      "where": "단계 목록 6줄 왼쪽 아이콘 그릇",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "law:유사의 법칙",
+        "usability:일관성"
+      ],
+      "observation": "(mobile 390×844) rv-37 로 아이콘은 단계마다 달라졌지만 그릇 색이 섞였다 — 6줄 모두 '확인했어요'(같은 상태)인데 촬영 동의는 회색 그릇 · 사진은 초록 그릇 · 나머지 넷은 주황 그릇이다. 같은 상태 목록에서 색이 의미 없이 갈려 사진 줄만 '완료', 동의 줄만 '비활성'처럼 읽힌다. graphics.project.md 의 아이콘 색 규칙(사진 · 위치 · 문 · 돈 = 주황 계열, 의미가 있을 때만 그린 · 무채)과도 다르다. measure-flow.submit-reconfirm 도 같다.",
+      "suggestion": "같은 상태 목록의 그릇은 한 색 계열로(주황 틴트 그릇 + 진한 글리프) — 완료 표시는 오른쪽 '확인했어요' 알약이 맡는다. 동의(방패)도 같은 계열로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-41",
+      "at": "job-detail.install-scheduled",
+      "where": "제목 · 진행 단계 날짜 · 방문 일정 줄",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "usability:정확성",
+        "prd"
+      ],
+      "observation": "(mobile 390×844 · 앞 라운드에서 놓친 지적) 작업 상세의 날짜가 서로 맞지 않는다. ① 시공 단계 상태들(install-scheduled · install-arrival-day · installing · install-submit-* · done 등)의 진행 단계는 실측 11.14 · 견적 11.16 · 시공 11.20 인데, 제목은 '11월 14일 토요일 시공 예정이에요' 이고 '방문 일정' 줄도 '11월 14일 토요일 오전 10시' 다 — 견적(11.16)보다 시공(11.14)이 먼저다. job-detail.done 은 시공 · 완료 11.20 인데 방문 일정 11월 14일. ② job-detail.install-scheduled-reschedule.reschedule-reply-sheet · flag-reschedule.reschedule-reply-sheet 가 '고객이 원하는 날짜는 11월 14일 토요일이에요' 인데 지금 방문 일정도 11월 14일 토요일이다 — 바꿀 날짜가 지금 날짜와 같다. ③ arrival-day · install-arrival-day · as-arrival-day 는 '오늘 방문하는 날이에요' 인데 방문 일정은 11월 14일이고, 앱의 오늘은 11월 12일 목요일이다(schedule.default '12일 목요일 오늘'). 원인: src/mocks/data.ts 의 dateTime · date 가 모든 상태에 '11월 14일 토요일' 하나로 고정, stepDates 는 따로.",
+      "suggestion": "job-detail 표본 날짜를 단계에 맞게 — 방문 일정 · 제목 날짜를 그 상태의 현재 단계 날짜(stepDates)에서 가져오기(실측 단계 = 11.14 · 시공 단계 = 11.20), '오늘 …하는 날' 상태는 오늘(11월 12일)과 맞추거나 오늘 표본을 그 날짜로, 고객이 원하는 새 날짜는 지금 일정과 다른 날(예: 11월 18일 수요일 — data.ts to 값)로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-42",
+      "at": "home.default",
+      "where": "상단 인사 · 오늘 일정 카드",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:I"
+      ],
+      "observation": "(mobile 390×844) 화면 사이 표본이 서로 다르다. ① 기사 이름 — home '김민준 기사님, 안녕하세요' ↔ my-page · app-settings · 계좌 예금주 '김도어'(src/mocks/data.ts name: '김민준' ↔ bundle4 · 5 · 6 '김도어'). ② 오늘(12일) 일정 — home '오전 10시 방문 실측 · 수원시 영통구 정자동' ↔ schedule.default 오늘 '오전 9시 실측 · 분당구 정자동' · job-list '실측 · 정자동 11월 12일 오전 9시'. ③ settlement-detail.paid '11월 14일에 지급됐어요' — 앱의 오늘(11월 12일)보다 뒤 날짜를 지난 일로 말한다.",
+      "suggestion": "표본 기사 이름을 하나로 · home 오늘 일정을 schedule/job-list 오늘 첫 일정과 같은 값으로 · 지급 완료 날짜를 오늘 이전 날짜로(예: 11월 10일)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-43",
+      "at": "signup-review.rejected",
+      "where": "이유 블록 아래 재신청 안내 줄",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D"
+      ],
+      "observation": "(mobile 390×844) '이유' 라벨과 이유 문장은 왼쪽 기준선(x 20)에 붙는데, 바로 아래 '11월 24일 이후에 다시 신청할 수 있어요' 만 가운데 정렬(x 69.6)이라 한 블록 안에서 기준선이 둘이다 — 측정: design/04-build/evidence/rv-43--signup-review--rejected--audit.json.",
+      "suggestion": "재신청 안내 줄을 이유 블록과 같은 왼쪽 정렬로(또는 이유 블록 전체를 위 제목처럼 가운데로)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-44",
+      "at": "job-list.default",
+      "where": "진행 중 탭 첫 줄 상태 표시 · (home.default 오늘 일정 카드)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:I"
+      ],
+      "observation": "(mobile 390×844) rv-42 로 home 오늘 일정이 schedule · job-list 와 같은 작업(오전 9시 실측 · 성남시 분당구 정자동 · 스윙도어 1짝)이 됐는데, 그 작업의 '지금 상태'가 화면마다 다르다. ① home.default · home.offline · home.resting 은 '2시간 뒤에 시작해요', schedule.default 는 같은 줄에 '다음 일정' 알약 — 아직 시작 전이다. ② job-list.default · job-list.offline 은 같은 줄에 '실측 진행 중 · 6단계 중 4단계' — 이미 실측 중이다. ③ 개수도 어긋난다 — withdraw.blocked '진행 중인 작업 2건과 지급 대기 정산 1건' · withdraw.blocked-settlement '지급 대기 정산 1건' ↔ job-list '진행 중 4' · settlement.default '지급 예정 2건'(src/mocks/bundle6.ts withdraw = { jobs: 2, payments: 1 }). / (r6 해결) job-list.default · offline 의 오늘 '실측 · 정자동 11월 12일 오전 9시' 줄이 '방문 예정' 알약으로 바뀌어 home '2시간 뒤에 시작해요' · schedule '다음 일정'과 같은 상태다. 진행 중 예시는 다른 건(시공 · 이매동 11월 11일 오후 4시 · 시공 진행 중 · 5단계 중 4단계). 개수도 맞다 — job-list '진행 중 5' = withdraw.blocked '진행 중 작업 5건과 지급 대기 정산 2건' · settlement.default '지급 예정 2건' = withdraw.blocked-settlement '지급 대기 정산 2건 · 12월 5일에 지급될 예정'(settlement '다음 지급일은 12월 5일'). offer-preview.fail-limit '한 번에 5건까지'와도 맞다.",
+      "suggestion": "오늘 9시 실측의 상태를 한 원본(timeline.ts)에서 — 시작 전이면 job-list 상태 알약을 '방문 예정'으로, 진행 중이면 home 을 '진행 중'으로. 탈퇴 막힘 개수는 job-list 진행 중 개수 · settlement 지급 예정 개수에서 가져오기",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-45",
+      "at": "notifications.default",
+      "where": "오늘 묶음 두 번째 줄 '일정 변경 요청이 왔어요' · (chat.default 첫 대화)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:I"
+      ],
+      "observation": "(mobile 390×844) rv-41 · 42 시간표 정리에서 빠진 날짜 표본 두 곳. ① notifications.default · notifications.offline '11월 14일로 바꿔 달라는 요청이에요' — 누르면 job-detail(기본 상태)로 가는데(src/screens/notifications/index.tsx TARGET reschedule → job-detail) 거기 방문 일정이 이미 '11월 14일 토요일 오전 10시'이고 변경 요청 표시도 없다. 고객이 원하는 새 날짜는 flag-reschedule 에서 11월 18일 · 시공 일정 변경에서 11월 25일이다(src/mocks/bundle5.ts n2 date '11월 14일'). ② chat.default · send-failed · closed · offline 대화 '내일 오전에 오시는 거 맞죠?' / '네, 10시쯤 도착할게요' — 앱의 오늘(11월 12일) 기준 내일은 11월 13일인데 schedule.default 13일에는 일정이 없고, 채팅 머리의 '스윙도어 시공 · 분당구' 시공은 11월 20일(install-scheduled) 또는 오늘이다(src/mocks/bundle6.ts 채팅 표본). / (r6 해결) ① notifications.default · offline '11월 18일로 바꿔 달라는 요청이에요' = job-detail.flag-reschedule 응답 시트 '고객이 원하는 날짜는 11월 18일 수요일이에요', job-detail 기본 방문 일정 11월 14일과도 다르다(src/mocks/bundle5.ts n2 ← timeline RESCHEDULE_WANT). 누르면 job-detail 기본 상태로 가는 것은 앱 안 이동이 모두 기본 시나리오로 가는 프로토타입 규칙(src/lib/nav.ts go)이라 지적하지 않는다. ② chat 대화가 '오늘 오후에 오시는 거 맞죠?' / '네, 2시쯤 도착할게요'로 바뀌어 schedule.default 오늘 오후 2시 시공과 시간이 맞는다 — 남은 어긋남은 rv-46.",
+      "suggestion": "알림의 새 날짜를 flag-reschedule 의 고객 희망 날짜(11월 18일)와 같게 하고 누르면 job-detail?state=flag-reschedule 로 · 채팅 표본은 실제 방문일과 맞게(예: 시공 11월 20일이면 '20일 오전에 오시는 거 맞죠?', 또는 timeline 에 13일 방문을 추가)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-46",
+      "at": "chat.closed",
+      "where": "상단 안내 '작업이 끝나고 7일이 지나서 읽기만 할 수 있어요' 아래 대화 · (chat.default 머리 '스윙도어 시공 · 분당구')",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:I",
+        "prd"
+      ],
+      "observation": "(mobile 390×844) 이번 라운드에 들어간 운영 정책 안내(closed-banner '작업이 끝나고 7일이 지나서 읽기만 할 수 있어요')와 그 아래 대화가 어긋난다 — 대화는 chat.default 와 똑같이 '오늘 오후에 오시는 거 맞죠?'(오전 9:12) · '네, 2시쯤 도착할게요'(읽음 오전 9:14) · '알겠습니다'로 오늘 방문을 앞둔 대화다. 끝난 지 7일이 지난 작업의 대화로 읽히지 않는다(src/mocks/bundle6.ts chat() 가 closed 에도 같은 메시지를 준다). 함께: 채팅 머리는 '스윙도어 시공 · 분당구'인데 오늘 오후 2시 시공은 schedule.default · job-list.default 에서 '분당구 서현동 · 미닫이문 1짝'이다.",
+      "suggestion": "closed 표본은 끝난 작업의 대화(날짜 구분선 '11월 3일' 등)로 따로 주고, 머리 작업명을 오늘 오후 2시 시공(미닫이문 시공 · 분당구)과 맞추기 — 원본은 bundle3 schedule j2 하나에서",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-47",
+      "at": "offer-preview.default",
+      "where": "'고객이 원하는 방문 날짜' 목록 둘째 줄 '11월 13일 금요일 오후 1시 ~ 4시 · 내 일정과 겹쳐요' · (accepting · success · company · slot-sheet 같은 표본)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:I",
+        "pyramid-2"
+      ],
+      "observation": "(mobile 390×844) 새 주문 날짜 후보의 '내 일정과 겹쳐요' 표시가 일정 화면과 반대다. ① '11월 13일 금요일 오후 1시 ~ 4시'에 겹침 표시가 있고 accepting · success 는 '그날 오후 1시 ~ 4시에 다른 일정이 있어요'라고 하지만 schedule.default 13일(금)에는 일정이 없다. ② 반대로 '11월 12일 목요일 오전 9시 ~ 12시'는 schedule · home 의 오늘 '오전 9시 실측 · 정자동'과 실제로 겹치는데 표시가 없다(src/mocks/data.ts slots: 12일 clash false · 13일 clash true). 앞 라운드부터 있던 표본이며 이번에 처음 지적한다. 겹침 안내는 중복 예약을 막는 신뢰 장치라 표본이 틀리면 기능이 틀려 보인다 — 다만 화면 사이 표본 어긋남이라 rv-42 · 44 와 같은 기준으로 Minor.",
+      "suggestion": "겹침 여부를 timeline/bundle3 schedule 원본에서 계산 — 12일 오전 9~12시에 겹침 표시, 13일은 표시 없음(또는 13일에 실제 일정을 추가)",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-48",
+      "at": "job-detail.quote-expired",
+      "where": "제목 '견적 결제 기한이 지났어요' 설명 아래 줄 '실측을 마쳤다면 실측비 30,000원은 받아요'",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8",
+        "writing:원칙5",
+        "prd"
+      ],
+      "observation": "(mobile 390×844) 이번에 들어간 실측비 안내가 조건문('마쳤다면')이다. 그런데 이 줄은 실측을 마친 경우에만 보이고(content.json 메모 '실측을 마친 경우에만 보임'), 같은 화면 진행 단계에도 실측 11.12 완료가 표시돼 있다 — 기사가 '내가 받는 건지'를 다시 따져야 한다. 같은 문구를 job-detail.cancelled 도 쓴다(이번 표본은 실측 전 취소라 숨김).",
+      "suggestion": "보일 때는 이미 마친 경우이므로 단정형으로 — 예: '실측비 30,000원은 받아요' / '실측비 30,000원은 정산돼요'. content.json 기존 값 변경이라 G3 재승인 대상",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-49",
+      "at": "issue-report.as-accepted",
+      "where": "'이렇게 진행돼요' 진행 단계 날짜 '11/9' · '11/12'",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "writing:원칙6"
+      ],
+      "observation": "(mobile 390×844) 진행 단계 날짜가 '11/9 · 11/12'(빗금)인데 앱의 다른 진행 단계는 모두 '11.10 · 11.12'(점) 형식이다 — job-detail 모든 상태의 진행 단계. (src/mocks/bundle5.ts stepDates). 앞 라운드부터 있던 표본, 이번에 처음 지적.",
+      "suggestion": "timeline.ts 의 stepDay(m, d) 로 같은 형식('11.09' · '11.12')을 쓰기",
+      "owner": "prototype-builder",
+      "status": "open"
+    }
+  ],
+  "verdict": "PASS",
+  "notes": "라운드 6 재검수 — G5 승인(15:02) 뒤 변경분(build-log 라운드 13 · 13-b: rv-44 · rv-45 표본 데이터, 운영 정책 문구 — G3 재승인 15:37, 배포용 msw 켜기 · 화면 모음, ScreenPage 첫 렌더 버그 수정). 코드 해시 캡처 = 현재(sha256:edb0ccbb…f38f5, code-hash 직접 실행). 캡처 범위: 화면×필수 상태 313칸 + 겹침 126 = 439장, index.json 과 screens.json 계약이 같음(빠진 칸 · 빠진 겹침 · 파일 누락 0). 판정 방법: 390×844 캡처 439장을 4×2 묶음 이미지 55장으로 모두 열었다(작업 중 사용량 한도로 한 번 끊긴 뒤 이어서 마침 — 55장 모두 열람). 바뀐 화면(job-list · withdraw · notifications · chat · job-detail.cancelled/quote-expired · app-settings)은 목업 원본(src/mocks/bundle3 · 5 · 6 · timeline.ts · data.ts)과 content.json 키를 대조했다. 이번 라운드 새 수치 측정 없음(지적에 수치 없음). ScreenPage 수정 영향: 캡처는 모두 ?state= 주소로 찍혀 앱 안 이동 직후 첫 렌더는 캡처로 볼 수 없다 — 439장 모두 해당 화면 · 상태로 그려졌고 다른 화면 응답이 섞이거나 불러오는 중으로 남은 칸은 없었다(회귀 없음). 스플래시 → 온보딩 이동 자체는 build-log 의 vite preview 확인에 기댄 것으로 이 검수에서 직접 보지 않았다. 라운드 5 대비 회귀: 바뀌지 않은 화면에서 레이아웃 · 버튼 체계(DR-64) · 회색 면(DR-76) · 2D 그래픽 · 로고 · 좌우 20 · 구분 띠 · 빈/오류 버튼 위치의 회귀를 찾지 못했다. 운영 정책 문구 확인: chat.default 7일 안내(안심번호 안내 아래) · chat.closed closed-banner · job-detail.quote-expired 실측비 30,000원(cancelled 는 실측 전 표본이라 숨김 — 의도대로) · app-settings 일정 변경 행 잠긴 켜짐(push-blocked 는 모두 꺼짐, offline 은 모두 흐림) · withdraw 5년(default · 확인 창 · done 같은 숫자). rv-44 · rv-45 해결. 새 지적 4개 모두 Minor: rv-46(chat.closed 대화가 '오늘' 대화 · 머리 작업명) · rv-47(새 주문 날짜 겹침 표시가 일정과 반대 — 앞 라운드부터 있던 표본, 이번에 처음 발견) · rv-48(실측비 안내 조건문 — ux-writer, content 값 변경이라 G3 재승인 필요) · rv-49(진행 단계 날짜 형식 11/9 — 앞 라운드부터 있던 표본). quality · graphics · motion: 캡처가 정지(motion freeze)라 모션은 최종 상태 깨짐만 봤고 깨진 곳 없음. 누름 · 포커스 · 터치 44 는 정지 캡처로 판정하지 않았다. 조작 직후 눌림 상태로 더 어둡게 찍힌 버튼(install-flow damage-report-sheet [신고하기] · withdraw.company · job-detail.company-install-offer 의 notify-manager-toast · activity-settings 저장 토스트 칸)은 앞 라운드와 같이 지적하지 않았다. 화면 모음(/, 계약 밖 — 판정 대상 아님, design/04-build/evidence/gallery-390.png · gallery-1000.png 참고): 로고 · 안내 3줄 · '앱처럼 시작' 주 버튼 · 묶음 제목 · 화면 이름 + 상태 수 · 칩(한국어 이름 + 작은 id)이 390 · 1000(가운데 폭) 모두 깨짐 없이 정렬됨. 눈에 띈 점: ① 화면 소개 줄이 screens.json purpose 를 그대로 옮겨 '~알려 준다' · '~받는다' 같은 설계 문서 말투와 괄호 메모('(건너뛰기는 항상 보임)' · '(로그아웃 뒤 돌아오는 곳)')가 보여, 같은 화면 안내 문구('~열려요')와 말투가 다르다 ② 1000 폭에서 가운데 콘텐츠 밖 좌우가 같은 흰 면이라 폰 폭 영역 경계가 약하다 — 둘 다 참고만. 점수 기준: 5 지적 없음 · 4 Minor 만 · 3 Major 1개 이상. 모든 차원 4점 이상 · 미해결 Critical 0 · Major 0 → PASS. 미해결 Minor 4(rv-46 ~ rv-49)는 통과를 막지 않는다. G5 승인 뒤 변경분이므로 재승인 여부는 코디네이터 · 사용자 판단."
+}

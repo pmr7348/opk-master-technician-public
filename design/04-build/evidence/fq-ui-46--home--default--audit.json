@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-46",
+  "phase": "audit",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:07:43.642Z",
+  "screenshot": "design/04-build/evidence/fq-ui-46--home--default--audit.png",
+  "elements": [
+    {
+      "selector": "nav .s-tab span",
+      "index": 0,
+      "tag": "span",
+      "text": "홈",
+      "disabled": false,
+      "rect": {
+        "x": 33.4,
+        "y": 821.5,
+        "width": 11.3,
+        "height": 15
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.s-tabbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36.2,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29.4,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "nav .s-tab span",
+      "index": 1,
+      "tag": "span",
+      "text": "일정",
+      "disabled": false,
+      "rect": {
+        "x": 105.8,
+        "y": 821.5,
+        "width": 22.5,
+        "height": 15
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.s-tabbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 111.4,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 101.8,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "nav .s-tab span",
+      "index": 2,
+      "tag": "span",
+      "text": "작업",
+      "disabled": false,
+      "rect": {
+        "x": 183.8,
+        "y": 821.5,
+        "width": 22.5,
+        "height": 15
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.s-tabbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 189.4,
+            "y": 829
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 179.8,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "nav .s-tab span",
+      "index": 3,
+      "tag": "span",
+      "text": "정산",
+      "disabled": false,
+      "rect": {
+        "x": 261.8,
+        "y": 821.5,
+        "width": 22.5,
+        "height": 15
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.s-tabbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 267.4,
+            "y": 829
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 257.8,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "nav .s-tab span",
+      "index": 4,
+      "tag": "span",
+      "text": "마이",
+      "disabled": false,
+      "rect": {
+        "x": 339.8,
+        "y": 821.5,
+        "width": 22.5,
+        "height": 15
+      },
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.s-tabbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 345.4,
+            "y": 829
+          },
+          "rgb": "rgb(85, 118, 177)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 335.8,
+            "y": 829
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.55
+      }
+    }
+  ]
+}

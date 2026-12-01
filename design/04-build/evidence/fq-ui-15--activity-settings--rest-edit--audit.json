@@ -1,0 +1,336 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-15",
+  "phase": "audit",
+  "screen": "activity-settings",
+  "state": "rest-edit",
+  "overlay": null,
+  "url": "/activity-settings?state=rest-edit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:06:02.600Z",
+  "screenshot": "design/04-build/evidence/fq-ui-15--activity-settings--rest-edit--audit.png",
+  "elements": [
+    {
+      "selector": ".k-chips",
+      "index": 0,
+      "tag": "div.k-chips.a-pick-chips",
+      "text": "11월 18일 수요일 11월 19일 목요일 11월 20일 금요일 11월 ",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 374,
+        "width": 350,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 400
+          },
+          "rgb": "rgb(255, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 400
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".k-chips button",
+      "index": 0,
+      "tag": "button.k-chip.press",
+      "text": "11월 18일 수요일",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 378,
+        "width": 141.3,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 241, 234)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 241, 234)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 398
+          },
+          "rgb": "rgb(255, 241, 234)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 398
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.45,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".k-chips button",
+      "index": 1,
+      "tag": "button.k-chip.press",
+      "text": "11월 19일 목요일",
+      "disabled": false,
+      "rect": {
+        "x": 169.3,
+        "y": 378,
+        "width": 140.5,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 175.3,
+            "y": 398
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 165.3,
+            "y": 398
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".k-chips button",
+      "index": 2,
+      "tag": "button.k-chip.press",
+      "text": "11월 20일 금요일",
+      "disabled": false,
+      "rect": {
+        "x": 317.8,
+        "y": 378,
+        "width": 142.7,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 323.8,
+            "y": 398
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 313.8,
+            "y": 398
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".k-chips button",
+      "index": 3,
+      "tag": "button.k-chip.press",
+      "text": "11월 21일 토요일",
+      "disabled": false,
+      "rect": {
+        "x": 468.5,
+        "y": 378,
+        "width": 140,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 474.5,
+            "y": 398
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 464.5,
+            "y": 398
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".k-chips button",
+      "index": 4,
+      "tag": "button.k-chip.press",
+      "text": "11월 22일 일요일",
+      "disabled": false,
+      "rect": {
+        "x": 616.5,
+        "y": 378,
+        "width": 142.3,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 622.5,
+            "y": 398
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 612.5,
+            "y": 398
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".k-chips button",
+      "index": 5,
+      "tag": "button.k-chip.press",
+      "text": "11월 24일 화요일",
+      "disabled": false,
+      "rect": {
+        "x": 766.9,
+        "y": 378,
+        "width": 142.8,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.k-chip.press",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 772.9,
+            "y": 398
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 762.9,
+            "y": 398
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "baseUrl": "http://localhost:5331",
+  "routes": [
+    {
+      "screen": "legal-doc",
+      "state": "default",
+      "url": "/legal-doc?state=default",
+      "scenario": "legal-doc.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "loading",
+      "url": "/legal-doc?state=loading",
+      "scenario": "legal-doc.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "error",
+      "url": "/legal-doc?state=error",
+      "scenario": "legal-doc.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "offline",
+      "url": "/legal-doc?state=offline",
+      "scenario": "legal-doc.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "default",
+      "url": "/notices?state=default",
+      "scenario": "notices.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "notice-detail",
+      "url": "/notices?state=notice-detail",
+      "scenario": "notices.notice-detail",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "loading",
+      "url": "/notices?state=loading",
+      "scenario": "notices.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "empty",
+      "url": "/notices?state=empty",
+      "scenario": "notices.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "error",
+      "url": "/notices?state=error",
+      "scenario": "notices.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notices",
+      "state": "offline",
+      "url": "/notices?state=offline",
+      "scenario": "notices.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "default",
+      "url": "/support?state=default",
+      "scenario": "support.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-ops-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-ops-button"
+              }
+            ],
+            "waitFor": "call-ops-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "support",
+      "state": "empty",
+      "url": "/support?state=empty",
+      "scenario": "support.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-form",
+      "url": "/support?state=inquiry-form",
+      "scenario": "support.inquiry-form",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "inquiry-type-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "inquiry-type-select"
+              }
+            ],
+            "waitFor": "inquiry-type-sheet"
+          }
+        },
+        {
+          "id": "inquiry-job-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "inquiry-job-select"
+              }
+            ],
+            "waitFor": "inquiry-job-sheet"
+          }
+        },
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "inquiry-body",
+                "value": "문의 내용"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-submitted",
+      "url": "/support?state=inquiry-submitted",
+      "scenario": "support.inquiry-submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-detail",
+      "url": "/support?state=inquiry-detail",
+      "scenario": "support.inquiry-detail",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "loading",
+      "url": "/support?state=loading",
+      "scenario": "support.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "error",
+      "url": "/support?state=error",
+      "scenario": "support.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "support",
+      "state": "offline",
+      "url": "/support?state=offline",
+      "scenario": "support.offline",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-ops-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-ops-button"
+              }
+            ],
+            "waitFor": "call-ops-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "chat",
+      "state": "default",
+      "url": "/chat?state=default",
+      "scenario": "chat.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "quick-phrase-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quick-phrase-button"
+              }
+            ],
+            "waitFor": "quick-phrase-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "chat",
+      "state": "empty",
+      "url": "/chat?state=empty",
+      "scenario": "chat.empty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "quick-phrase-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "quick-phrase-button"
+              }
+            ],
+            "waitFor": "quick-phrase-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "chat",
+      "state": "send-failed",
+      "url": "/chat?state=send-failed",
+      "scenario": "chat.send-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "closed",
+      "url": "/chat?state=closed",
+      "scenario": "chat.closed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "loading",
+      "url": "/chat?state=loading",
+      "scenario": "chat.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "error",
+      "url": "/chat?state=error",
+      "scenario": "chat.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "offline",
+      "url": "/chat?state=offline",
+      "scenario": "chat.offline",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-button"
+              }
+            ],
+            "waitFor": "call-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "default",
+      "url": "/record-view?state=default",
+      "scenario": "record-view.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "photo-viewer-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "photo-tile-front"
+              }
+            ],
+            "waitFor": "photo-viewer-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "install-record",
+      "url": "/record-view?state=install-record",
+      "scenario": "record-view.install-record",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "photo-viewer-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "photo-tile-before-front"
+              }
+            ],
+            "waitFor": "photo-viewer-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "as-record",
+      "url": "/record-view?state=as-record",
+      "scenario": "record-view.as-record",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "photo-viewer-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "photo-tile-as-before"
+              }
+            ],
+            "waitFor": "photo-viewer-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "record-view",
+      "state": "written-only",
+      "url": "/record-view?state=written-only",
+      "scenario": "record-view.written-only",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "record-view",
+      "state": "loading",
+      "url": "/record-view?state=loading",
+      "scenario": "record-view.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "record-view",
+      "state": "error",
+      "url": "/record-view?state=error",
+      "scenario": "record-view.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "record-view",
+      "state": "offline",
+      "url": "/record-view?state=offline",
+      "scenario": "record-view.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "default",
+      "url": "/app-settings?state=default",
+      "scenario": "app-settings.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "push-blocked",
+      "url": "/app-settings?state=push-blocked",
+      "scenario": "app-settings.push-blocked",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "error",
+      "url": "/app-settings?state=error",
+      "scenario": "app-settings.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-settings",
+      "state": "offline",
+      "url": "/app-settings?state=offline",
+      "scenario": "app-settings.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "url": "/withdraw?state=default",
+      "scenario": "withdraw.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "withdraw-reason-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "withdraw-button"
+              }
+            ],
+            "waitFor": "withdraw-reason-sheet"
+          }
+        },
+        {
+          "id": "withdraw-confirm-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "withdraw-button"
+              },
+              {
+                "click": "withdraw-reason-other"
+              }
+            ],
+            "waitFor": "withdraw-confirm-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked",
+      "url": "/withdraw?state=blocked",
+      "scenario": "withdraw.blocked",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked-settlement",
+      "url": "/withdraw?state=blocked-settlement",
+      "scenario": "withdraw.blocked-settlement",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "company",
+      "url": "/withdraw?state=company",
+      "scenario": "withdraw.company",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "notify-manager-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-manager-button"
+              }
+            ],
+            "waitFor": "notify-manager-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "withdraw",
+      "state": "done",
+      "url": "/withdraw?state=done",
+      "scenario": "withdraw.done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "loading",
+      "url": "/withdraw?state=loading",
+      "scenario": "withdraw.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "error",
+      "url": "/withdraw?state=error",
+      "scenario": "withdraw.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "offline",
+      "url": "/withdraw?state=offline",
+      "scenario": "withdraw.offline",
+      "viewport": "mobile"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "rv-32",
+  "phase": "audit",
+  "screen": "measure-flow",
+  "state": "submit-reconfirm",
+  "overlay": null,
+  "url": "/measure-flow?state=submit-reconfirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:36ccf66fe9a3bbccbe056ef4beb9e128cf10e3b49a50e5555cd4705a1e8836fc",
+  "measuredAt": "2026-11-11T04:26:31.668Z",
+  "screenshot": "design/04-build/evidence/rv-32--measure-flow--submit-reconfirm--audit.png",
+  "elements": [
+    {
+      "selector": "main .s-pill",
+      "index": 0,
+      "tag": "span.s-pill.is-positive",
+      "text": "확인했어요",
+      "disabled": false,
+      "rect": {
+        "x": 289.5,
+        "y": 335,
+        "width": 80.5,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(46, 125, 56)",
+      "textFrom": "span.s-pill.is-positive",
+      "backgroundColor": "rgb(238, 248, 239)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(238, 248, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295.5,
+            "y": 349
+          },
+          "rgb": "rgb(238, 248, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285.5,
+            "y": 349
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.7,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    },
+    {
+      "selector": "main .s-pill",
+      "index": 1,
+      "tag": "span.s-pill.is-positive",
+      "text": "확인했어요",
+      "disabled": false,
+      "rect": {
+        "x": 289.5,
+        "y": 399,
+        "width": 80.5,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(46, 125, 56)",
+      "textFrom": "span.s-pill.is-positive",
+      "backgroundColor": "rgb(238, 248, 239)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(238, 248, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295.5,
+            "y": 413
+          },
+          "rgb": "rgb(238, 248, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285.5,
+            "y": 413
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.7,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    },
+    {
+      "selector": "main .s-pill",
+      "index": 2,
+      "tag": "span.s-pill.is-positive",
+      "text": "확인했어요",
+      "disabled": false,
+      "rect": {
+        "x": 289.5,
+        "y": 463,
+        "width": 80.5,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(46, 125, 56)",
+      "textFrom": "span.s-pill.is-positive",
+      "backgroundColor": "rgb(238, 248, 239)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(238, 248, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295.5,
+            "y": 477
+          },
+          "rgb": "rgb(238, 248, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285.5,
+            "y": 477
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.7,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    },
+    {
+      "selector": "main .s-pill",
+      "index": 3,
+      "tag": "span.s-pill.is-positive",
+      "text": "확인했어요",
+      "disabled": false,
+      "rect": {
+        "x": 289.5,
+        "y": 527,
+        "width": 80.5,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(46, 125, 56)",
+      "textFrom": "span.s-pill.is-positive",
+      "backgroundColor": "rgb(238, 248, 239)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(238, 248, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295.5,
+            "y": 541
+          },
+          "rgb": "rgb(238, 248, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285.5,
+            "y": 541
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.7,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    },
+    {
+      "selector": "main .s-pill",
+      "index": 4,
+      "tag": "span.s-pill.is-positive",
+      "text": "확인했어요",
+      "disabled": false,
+      "rect": {
+        "x": 289.5,
+        "y": 591,
+        "width": 80.5,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(46, 125, 56)",
+      "textFrom": "span.s-pill.is-positive",
+      "backgroundColor": "rgb(238, 248, 239)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(238, 248, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295.5,
+            "y": 605
+          },
+          "rgb": "rgb(238, 248, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285.5,
+            "y": 605
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.7,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    },
+    {
+      "selector": "main .s-pill",
+      "index": 5,
+      "tag": "span.s-pill.is-positive",
+      "text": "확인했어요",
+      "disabled": false,
+      "rect": {
+        "x": 289.5,
+        "y": 655,
+        "width": 80.5,
+        "height": 28
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(46, 125, 56)",
+      "textFrom": "span.s-pill.is-positive",
+      "backgroundColor": "rgb(238, 248, 239)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(238, 248, 239)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295.5,
+            "y": 669
+          },
+          "rgb": "rgb(238, 248, 239)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285.5,
+            "y": 669
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.7,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    }
+  ]
+}

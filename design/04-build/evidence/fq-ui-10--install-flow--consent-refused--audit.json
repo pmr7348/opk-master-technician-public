@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-10",
+  "phase": "audit",
+  "screen": "install-flow",
+  "state": "consent-refused",
+  "overlay": null,
+  "url": "/install-flow?state=consent-refused",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:06:53.122Z",
+  "screenshot": "design/04-build/evidence/fq-ui-10--install-flow--consent-refused--audit.png",
+  "elements": [
+    {
+      "selector": "text=고객님이 촬영을 원하지 않아요",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "고객님이 촬영을 원하지 않아요",
+      "disabled": false,
+      "rect": {
+        "x": 69.1,
+        "y": 298,
+        "width": 251.9,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 75.1,
+            "y": 313
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 65.1,
+            "y": 313
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

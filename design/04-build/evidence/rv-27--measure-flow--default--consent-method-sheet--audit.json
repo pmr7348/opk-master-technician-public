@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "rv-27",
+  "phase": "audit",
+  "screen": "measure-flow",
+  "state": "default",
+  "overlay": "consent-method-sheet",
+  "url": "/measure-flow?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:36ccf66fe9a3bbccbe056ef4beb9e128cf10e3b49a50e5555cd4705a1e8836fc",
+  "measuredAt": "2026-11-11T04:26:57.405Z",
+  "screenshot": "design/04-build/evidence/rv-27--measure-flow--default--consent-method-sheet--audit.png",
+  "elements": [
+    {
+      "selector": ".b-sheet .s-li",
+      "index": 0,
+      "tag": "li.s-li",
+      "text": "QR 코드 보여주기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 440,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 472
+          },
+          "rgb": "rgb(230, 233, 236)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 472
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.22
+      }
+    },
+    {
+      "selector": ".b-sheet .s-li",
+      "index": 1,
+      "tag": "li.s-li",
+      "text": "문자로 보내기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 504,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 536
+          },
+          "rgb": "rgb(205, 239, 212)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 536
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.24
+      }
+    },
+    {
+      "selector": ".b-sheet .s-li",
+      "index": 2,
+      "tag": "li.s-li",
+      "text": "고객님이 휴대폰을 쓰기 어려워요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 568,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 600
+          },
+          "rgb": "rgb(230, 233, 236)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 600
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.22
+      }
+    },
+    {
+      "selector": ".b-sheet .s-li",
+      "index": 3,
+      "tag": "li.s-li",
+      "text": "촬영을 원하지 않아요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 632,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 664
+          },
+          "rgb": "rgb(230, 233, 236)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 664
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.22
+      }
+    },
+    {
+      "selector": ".b-sheet .s-li",
+      "index": 4,
+      "tag": "li.s-li",
+      "text": "종이로 받기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 696,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 728
+          },
+          "rgb": "rgb(205, 239, 212)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 728
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.24
+      }
+    }
+  ]
+}

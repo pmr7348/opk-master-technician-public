@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-92",
+  "phase": "after",
+  "screen": "job-detail",
+  "state": "default",
+  "overlay": "reschedule-sheet",
+  "url": "/job-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:21:12.607Z",
+  "screenshot": "design/04-build/evidence/rv-92--job-detail--default--reschedule-sheet--after.png",
+  "elements": [
+    {
+      "selector": "[class*=bottom-sheet__description]",
+      "index": 0,
+      "tag": "p#_r_0_-description.seed-bottom-sheet__description.seed-bottom-sheet__description--headerAlign_left",
+      "text": "고객에게 요청이 가요. 답이 오기 전까지는 원래 일정이에요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 416,
+        "width": 350,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p#_r_0_-description.seed-bottom-sheet__description.seed-bottom-sheet__description--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 438
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 438
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "startButton": "앱처럼 시작",
+  "howTitle": "이 프로토타입 보는 법",
+  "howLines": [
+    "아래 화면 칩을 누르면 그 화면이 그 상태로 열려요.",
+    "'앱처럼 시작'을 누르면 앱을 처음 여는 것처럼 스플래시부터 이어서 써 볼 수 있어요.",
+    "시트 · 팝오버 · 확인 창 같은 겹침 화면은 화면 안의 버튼을 눌러 열어요."
+  ],
+  "stateCount": "{n}개 상태",
+  "groups": [
+    { "title": "시작 · 가입", "ids": ["onboarding", "login", "signup-review", "permission-guide", "app-gate", "legal-doc"] },
+    { "title": "홈 · 주문", "ids": ["home", "offer-preview", "notifications"] },
+    { "title": "작업 · 실측 · 시공", "ids": ["job-list", "job-detail", "measure-flow", "install-flow", "opk-camera", "issue-report", "chat", "record-view"] },
+    { "title": "일정 · 정산", "ids": ["schedule", "settlement", "settlement-detail"] },
+    { "title": "마이 · 설정 · 고객센터", "ids": ["my-page", "training", "activity-settings", "app-settings", "withdraw", "notices", "support"] }
+  ],
+  "states": {
+    "default": "기본", "step-2": "2장", "step-3": "3장", "splash": "스플래시", "code-sent": "인증번호 보냄", "code-failed": "인증 실패", "not-registered": "가입 전 번호",
+    "loading": "불러오는 중", "error": "오류", "offline": "인터넷 끊김", "empty": "비어 있음", "pre-approval": "승인 전", "resting": "오늘 쉬는 중", "company": "기업 소속",
+    "push-blocked": "알림 꺼짐", "accepting": "수락하는 중", "success": "수락 완료", "fail-taken": "먼저 수락됨", "fail-limit": "수락 한도", "fail-resting": "쉬는 중이라 못 받음",
+    "fail-region": "활동 지역 밖", "fail-skill": "교육 필요", "expired": "마감", "arrival-day": "오늘 방문", "measuring": "실측 중", "quote-waiting": "견적 결제 대기",
+    "quote-expired": "견적 마감", "submit-pending": "제출 대기", "submit-failed": "제출 실패", "submit-reconfirm": "금액 재확인", "submit-cancelled": "제출 취소",
+    "install-offer": "시공 제안", "install-offer-expired": "시공 제안 마감", "company-install-offer": "기업 시공 제안", "install-accepting": "시공 수락 중", "product-preparing": "제품 준비 중",
+    "install-scheduled": "시공 예정", "install-arrival-day": "오늘 시공", "install-scheduled-reschedule": "시공 일정 변경 요청", "reschedule-requested": "일정 변경 요청함", "installing": "시공 중",
+    "confirm-waiting": "고객 확인 대기", "install-submit-pending": "시공 제출 대기", "install-submit-failed": "시공 제출 실패", "install-submit-cancelled": "시공 제출 취소", "done": "완료",
+    "company-done": "기업 완료", "as-scheduled": "점검 예정", "as-arrival-day": "오늘 점검", "as-in-progress": "점검 중", "as-submit-pending": "점검 제출 대기", "as-submit-failed": "점검 제출 실패",
+    "as-submit-cancelled": "점검 제출 취소", "as-done": "점검 완료", "as-done-warranty": "보증 점검 완료", "company-as-done": "기업 점검 완료", "flag-reschedule": "일정 변경 답 필요",
+    "flag-dispute": "분쟁 접수됨", "flag-ops-check": "운영팀 확인 중", "flag-consent-refused": "촬영 동의 거부", "abandoned": "포기함", "cancelled": "고객 취소",
+    "offline-arrival-day": "끊김 · 오늘 방문", "offline-measuring": "끊김 · 실측 중", "offline-install-arrival-day": "끊김 · 오늘 시공", "offline-installing": "끊김 · 시공 중",
+    "offline-as-arrival-day": "끊김 · 오늘 점검", "offline-as-in-progress": "끊김 · 점검 중", "consent-waiting": "동의 기다리는 중", "consent-agreed": "동의함", "consent-partial": "일부만 동의",
+    "consent-refused": "동의 거부", "site-check": "현장 확인", "site-check-incomplete": "현장 확인 빠짐", "dimensions": "치수 입력", "dimensions-incomplete": "치수 빠짐", "dimension-warning": "치수 차이 큼",
+    "photos": "사진 다 찍음", "photos-incomplete": "사진 덜 찍음", "photos-partial": "일부 사진만", "photos-consent-pending": "사진 동의 대기", "written-record": "서면 기록",
+    "proposal": "제품 제안", "quote": "견적", "submit-confirm": "제출 확인", "submitted": "제출 완료", "submit-queued": "연결되면 제출", "measure-stopped": "실측 중단", "offline-consent": "끊김 · 동의",
+    "offline-submit": "끊김 · 제출", "consent-again": "동의 다시 받기", "before-photos-partial": "시공 전 일부 사진", "after-photos-partial": "시공 후 일부 사진", "product-damage": "제품 파손 신고",
+    "damage-reported": "파손 신고함", "damage-continue-disabled": "파손 · 계속 불가", "damage-hold": "파손 · 보류", "install-stopped": "시공 중단", "before-photos": "시공 전 사진",
+    "before-photos-incomplete": "시공 전 사진 덜 찍음", "before-photos-guide": "시공 전 촬영 안내", "after-photos": "시공 후 사진", "after-photos-incomplete": "시공 후 사진 덜 찍음", "video": "작동 영상",
+    "as-consent": "점검 동의", "as-consent-reused": "이전 동의 재사용", "as-consent-waiting": "점검 동의 대기", "as-photos-consent-pending": "점검 사진 동의 대기", "as-written-record": "점검 서면 기록",
+    "as-symptom-note": "증상 적기", "as-before-photos": "점검 전 사진", "as-note": "조치 내용 적기", "as-after-photos": "점검 후 사진", "as-photos-incomplete": "점검 사진 덜 찍음",
+    "as-photos-partial": "점검 일부 사진", "as-out-of-warranty": "보증 밖", "as-hold": "점검 보류", "as-submit-confirm": "점검 제출 확인", "as-submitted": "점검 제출 완료",
+    "as-offline-submit": "끊김 · 점검 제출", "as-submit-queued": "연결되면 점검 제출", "locked": "권한 필요", "storage-full": "저장 공간 부족", "processing": "가림 처리 중", "mask-failed": "가림 실패",
+    "review": "사진 확인", "video-recording": "영상 촬영 중", "terms": "약관 동의", "business": "사업자 확인", "verifying": "확인 중", "verify-failed": "확인 실패", "training": "교육 · 자격",
+    "account": "정산 계좌", "company-member": "소속 기업", "region": "활동 지역", "confirm": "제출 확인", "reviewing": "심사 중", "needs-fix": "보완 필요", "rejected": "반려", "approved": "승인",
+    "rest-day": "쉬는 날", "tab-done": "완료 탭", "tab-gave-up": "포기 탭", "on-hold": "보류", "paid": "지급 완료", "applied": "신청함", "apply-done": "신청 완료", "as-detail": "점검 요청 상세",
+    "company-as-detail": "기업 점검 요청", "as-detail-warranty": "보증 점검 요청", "as-accepting": "점검 수락 중", "as-accepted": "점검 수락 완료", "as-fail-taken": "점검 먼저 수락됨",
+    "opinion-form": "의견 쓰기", "opinion-submitted": "의견 보냄", "new-master": "신규 기사", "pending-submit": "보내지 못한 제출", "region-edit": "지역 바꾸기", "rest-edit": "휴무 바꾸기",
+    "notify-edit": "알림 시간 바꾸기", "account-edit": "계좌 바꾸기", "account-identity": "본인 확인", "account-verifying": "계좌 확인 중", "account-verify-failed": "계좌 확인 실패", "denied": "권한 거부",
+    "maintenance": "서비스 점검", "session-expired": "로그인 만료", "account-suspended": "이용 정지", "terms-update": "약관 변경", "notice-detail": "공지 상세", "inquiry-form": "문의 쓰기",
+    "inquiry-submitted": "문의 보냄", "inquiry-detail": "문의 상세", "send-failed": "전송 실패", "closed": "대화 종료", "install-record": "시공 기록", "as-record": "점검 기록", "written-only": "서면만 있음",
+    "blocked": "탈퇴 막힘", "blocked-settlement": "정산 때문에 막힘"
+  }
+}

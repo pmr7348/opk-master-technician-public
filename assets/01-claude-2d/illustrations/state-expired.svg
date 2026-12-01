@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 168" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img"><title>마감됐어요</title>
+<rect width="280" height="168" rx="20" fill="#EEF8EC"/>
+<ellipse cx="140" cy="146" rx="70" ry="8" fill="#DDF0D9"/>
+<circle cx="140" cy="84" r="52" fill="#FFFFFF" stroke="#3D4143" stroke-width="7"/>
+<path d="M140 52v34l22 14" stroke="#3D4143" stroke-width="7"/>
+<path d="M140 32a52 52 0 0 1 49 34" stroke="#53B548" stroke-width="7"/>
+<circle cx="140" cy="86" r="5" fill="#2B8024"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "script": "lint-tokens",
+  "gate": "G4",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 6,
+  "total": 6,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-13T12:57:33+09:00"
+}

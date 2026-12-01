@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-10",
+  "phase": "audit",
+  "screen": "offer-preview",
+  "state": "fail-resting",
+  "overlay": null,
+  "url": "/offer-preview?state=fail-resting",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:06:55.876Z",
+  "screenshot": "design/04-build/evidence/fq-ui-10--offer-preview--fail-resting--audit.png",
+  "elements": [
+    {
+      "selector": "text=오늘은 쉬는 중으로 설정돼 있어요",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "오늘은 쉬는 중으로 설정돼 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 57.7,
+        "y": 428,
+        "width": 274.6,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 63.7,
+            "y": 443
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 53.7,
+            "y": 443
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    }
+  ]
+}

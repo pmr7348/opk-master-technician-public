@@ -1,0 +1,487 @@
+{
+ "jobs": [
+  [
+   "정자동",
+   11,
+   12,
+   "실측",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   10,
+   "실측",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   20,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   25,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   10,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   12,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   13,
+   "실측",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   18,
+   "실측",
+   "여닫이문"
+  ],
+  [
+   "야탑동",
+   11,
+   13,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "야탑동",
+   11,
+   9,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "이매동",
+   11,
+   12,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "이매동",
+   11,
+   10,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "백현동",
+   11,
+   11,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "백현동",
+   11,
+   9,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "판교동",
+   10,
+   28,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "판교동",
+   10,
+   26,
+   "점검",
+   "여닫이문"
+  ],
+  [
+   "서현동",
+   11,
+   12,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "서현동",
+   11,
+   3,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "서현동",
+   11,
+   5,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "서현동",
+   11,
+   7,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   8,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   10,
+   28,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   10,
+   30,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "정자동",
+   11,
+   2,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "구미동",
+   11,
+   6,
+   "실측",
+   "여닫이문"
+  ],
+  [
+   "구미동",
+   11,
+   4,
+   "실측",
+   "여닫이문"
+  ],
+  [
+   "이매동",
+   11,
+   3,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "이매동",
+   10,
+   22,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "이매동",
+   10,
+   24,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "이매동",
+   10,
+   27,
+   "시공",
+   "미닫이문"
+  ],
+  [
+   "서현동",
+   11,
+   2,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "서현동",
+   10,
+   20,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "서현동",
+   10,
+   22,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "서현동",
+   10,
+   26,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   10,
+   30,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   10,
+   18,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   10,
+   20,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   10,
+   24,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   11,
+   1,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   10,
+   28,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "야탑동",
+   10,
+   2,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "야탑동",
+   3,
+   14,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "이매동",
+   10,
+   20,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "백현동",
+   3,
+   14,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "판교동",
+   12,
+   20,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "수내동",
+   11,
+   5,
+   "시공",
+   "여닫이문"
+  ],
+  [
+   "서현동",
+   11,
+   10,
+   "시공",
+   null
+  ]
+ ],
+ "pays": [
+  {
+   "id": "p1",
+   "status": "scheduled",
+   "net": "83,500",
+   "job": "d1"
+  },
+  {
+   "id": "p2",
+   "status": "scheduled",
+   "net": "34,000",
+   "job": "d2"
+  },
+  {
+   "id": "p3",
+   "status": "paid",
+   "net": "126,000",
+   "job": "d3"
+  },
+  {
+   "id": "p4",
+   "status": "paid",
+   "net": "98,000",
+   "job": "d4"
+  },
+  {
+   "id": "p5",
+   "status": "hold",
+   "net": "74,000",
+   "job": "d5"
+  }
+ ],
+ "payouts": {
+  "default": "85,000",
+  "arrival-day": "85,000",
+  "measuring": "85,000",
+  "quote-waiting": "85,000",
+  "submit-pending": "85,000",
+  "submit-failed": "85,000",
+  "submit-reconfirm": "85,000",
+  "submit-cancelled": null,
+  "install-offer": "85,000",
+  "install-offer-expired": null,
+  "company-install-offer": null,
+  "install-accepting": "85,000",
+  "product-preparing": "85,000",
+  "install-scheduled": "85,000",
+  "install-arrival-day": "85,000",
+  "install-scheduled-reschedule": "85,000",
+  "reschedule-requested": "85,000",
+  "installing": "85,000",
+  "confirm-waiting": "85,000",
+  "install-submit-pending": "85,000",
+  "install-submit-failed": "85,000",
+  "install-submit-cancelled": null,
+  "done": "83,500",
+  "company-done": null,
+  "as-scheduled": "25,000",
+  "as-arrival-day": "25,000",
+  "as-in-progress": "25,000",
+  "as-submit-pending": "25,000",
+  "as-submit-failed": "25,000",
+  "as-submit-cancelled": null,
+  "as-done": "25,000",
+  "as-done-warranty": null,
+  "company-as-done": null,
+  "flag-reschedule": "85,000",
+  "flag-dispute": "85,000",
+  "flag-ops-check": "85,000",
+  "flag-consent-refused": "85,000",
+  "abandoned": null,
+  "offline": "85,000",
+  "offline-arrival-day": "85,000",
+  "offline-measuring": "85,000",
+  "offline-install-arrival-day": "85,000",
+  "offline-installing": "85,000",
+  "offline-as-arrival-day": "25,000",
+  "offline-as-in-progress": "25,000",
+  "quote-expired": "34,000",
+  "cancelled": null
+ },
+ "hidden": {
+  "default": false,
+  "arrival-day": false,
+  "measuring": false,
+  "quote-waiting": false,
+  "submit-pending": false,
+  "submit-failed": false,
+  "submit-reconfirm": false,
+  "submit-cancelled": false,
+  "install-offer": true,
+  "install-offer-expired": false,
+  "company-install-offer": true,
+  "install-accepting": true,
+  "product-preparing": true,
+  "install-scheduled": true,
+  "install-arrival-day": false,
+  "install-scheduled-reschedule": true,
+  "reschedule-requested": true,
+  "installing": false,
+  "confirm-waiting": false,
+  "install-submit-pending": false,
+  "install-submit-failed": false,
+  "install-submit-cancelled": false,
+  "done": false,
+  "company-done": false,
+  "as-scheduled": false,
+  "as-arrival-day": false,
+  "as-in-progress": false,
+  "as-submit-pending": false,
+  "as-submit-failed": false,
+  "as-submit-cancelled": false,
+  "as-done": false,
+  "as-done-warranty": false,
+  "company-as-done": false,
+  "flag-reschedule": false,
+  "flag-dispute": false,
+  "flag-ops-check": false,
+  "flag-consent-refused": false,
+  "abandoned": false,
+  "offline": false,
+  "offline-arrival-day": false,
+  "offline-measuring": false,
+  "offline-install-arrival-day": false,
+  "offline-installing": false,
+  "offline-as-arrival-day": false,
+  "offline-as-in-progress": false,
+  "quote-expired": false,
+  "cancelled": false
+ },
+ "companyStates": [
+  "company-install-offer",
+  "company-done",
+  "company-as-done"
+ ],
+ "companyDone": [
+  {
+   "id": "d1",
+   "area": "정자동"
+  },
+  {
+   "id": "d3",
+   "area": "이매동"
+  },
+  {
+   "id": "d4",
+   "area": "서현동"
+  }
+ ],
+ "ongoingLimit": 5,
+ "today": [
+  11,
+  12
+ ]
+}

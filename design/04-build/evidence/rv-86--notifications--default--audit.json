@@ -1,0 +1,831 @@
+{
+  "tool": "measure",
+  "tag": "rv-86",
+  "phase": "audit",
+  "screen": "notifications",
+  "state": "default",
+  "overlay": null,
+  "url": "/notifications?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:12a0f79010dd2680d631aa9284a9ae96d80113ea14b7564493d0643e7cfde8b4",
+  "measuredAt": "2026-11-12T03:00:41.759Z",
+  "screenshot": "design/04-build/evidence/rv-86--notifications--default--audit.png",
+  "elements": [
+    {
+      "selector": ".n-title",
+      "index": 0,
+      "tag": "span.n-title",
+      "text": "새 주문이 왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 159,
+        "width": 133.2,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 171
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 171
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 1,
+      "tag": "span.n-title",
+      "text": "일정 변경 요청이 왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 248,
+        "width": 184,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 260
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 260
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 2,
+      "tag": "span.n-title",
+      "text": "새 정산이 생겼어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 337,
+        "width": 132.8,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 349
+          },
+          "rgb": "rgb(86, 94, 110)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 349
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.52
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 3,
+      "tag": "span.n-title",
+      "text": "새 주문이 왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 473,
+        "width": 117.2,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 485
+          },
+          "rgb": "rgb(86, 94, 110)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 485
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.52
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 4,
+      "tag": "span.n-title",
+      "text": "126,000원이 들어왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 562,
+        "width": 183.8,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 574
+          },
+          "rgb": "rgb(105, 112, 126)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 574
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.98
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 5,
+      "tag": "span.n-title",
+      "text": "분당구 구미동 견적 결제 기한이 지났어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 673,
+        "width": 266,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 697
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 697
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 6,
+      "tag": "span.n-title",
+      "text": "견적 결과가 나왔어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 786,
+        "width": 148.3,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 798
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 798
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 7,
+      "tag": "span.n-title",
+      "text": "정산이 잠시 보류됐어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 897,
+        "width": 163.9,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 909
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 909
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".n-title",
+      "index": 8,
+      "tag": "span.n-title",
+      "text": "분당구 정자동 고객이 견적을 결제했어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 986,
+        "width": 266,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1010
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1010
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 0,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "실측 · 분당구 정자동 · 6.4km",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 187,
+        "width": 183.8,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 198
+          },
+          "rgb": "rgb(179, 180, 181)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 198
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.08
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 1,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "11월 18일로 바꿔 달라는 요청이에요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 276,
+        "width": 226.6,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 287
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 287
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 2,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "83,500원을 받을 예정이에요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 365,
+        "width": 184.2,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 376
+          },
+          "rgb": "rgb(235, 236, 238)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 376
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.18
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 3,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "시공 · 분당구 서현동 · 3.1km",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 501,
+        "width": 179.7,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 512
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 512
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 4,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "정산이 끝났어요. 정산에서 자세히 볼 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 590,
+        "width": 266,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 612
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 612
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 5,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "실측비는 정산돼요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 725,
+        "width": 114.6,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 736
+          },
+          "rgb": "rgb(196, 199, 204)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 736
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.7
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 6,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "분당구 구미동 견적이 결제됐는지 확인해 보세요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 814,
+        "width": 266,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 836
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 836
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 7,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "74,000원은 문제가 풀리면 지급돼요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 925,
+        "width": 227.7,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 936
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 936
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".n-body",
+      "index": 8,
+      "tag": "span.seed-text.seed-text--textStyle_t5Regular",
+      "text": "시공 제안이 곧 와요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 1038,
+        "width": 122.7,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1049
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1049
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

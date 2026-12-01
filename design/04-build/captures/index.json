@@ -1,0 +1,3777 @@
+{
+  "codeHash": "sha256:a8e92c3ebb307afcea75d4a89d817143cc227128700607d283232236b2d6ea77",
+  "capturedAt": "2026-11-13T04:23:05.201Z",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "baseUrl": "http://localhost:5331",
+  "captures": [
+    {
+      "screen": "home",
+      "state": "default",
+      "url": "/home?state=default",
+      "file": "design/04-build/captures/home--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "default",
+      "overlay": "rest-toast",
+      "kind": "toast",
+      "url": "/home?state=default",
+      "file": "design/04-build/captures/home--default--rest-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "loading",
+      "url": "/home?state=loading",
+      "file": "design/04-build/captures/home--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "empty",
+      "url": "/home?state=empty",
+      "file": "design/04-build/captures/home--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "error",
+      "url": "/home?state=error",
+      "file": "design/04-build/captures/home--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "offline",
+      "url": "/home?state=offline",
+      "file": "design/04-build/captures/home--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "pre-approval",
+      "url": "/home?state=pre-approval",
+      "file": "design/04-build/captures/home--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "resting",
+      "url": "/home?state=resting",
+      "file": "design/04-build/captures/home--resting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "company",
+      "url": "/home?state=company",
+      "file": "design/04-build/captures/home--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "home",
+      "state": "push-blocked",
+      "url": "/home?state=push-blocked",
+      "file": "design/04-build/captures/home--push-blocked.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "default",
+      "url": "/offer-preview?state=default",
+      "file": "design/04-build/captures/offer-preview--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "default",
+      "overlay": "slot-sheet",
+      "kind": "sheet",
+      "url": "/offer-preview?state=default",
+      "file": "design/04-build/captures/offer-preview--default--slot-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "default",
+      "overlay": "propose-sheet",
+      "kind": "sheet",
+      "url": "/offer-preview?state=default",
+      "file": "design/04-build/captures/offer-preview--default--propose-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "default",
+      "overlay": "customer-photo-dialog",
+      "kind": "dialog",
+      "url": "/offer-preview?state=default",
+      "file": "design/04-build/captures/offer-preview--default--customer-photo-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "accepting",
+      "url": "/offer-preview?state=accepting",
+      "file": "design/04-build/captures/offer-preview--accepting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "loading",
+      "url": "/offer-preview?state=loading",
+      "file": "design/04-build/captures/offer-preview--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "error",
+      "url": "/offer-preview?state=error",
+      "file": "design/04-build/captures/offer-preview--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "offline",
+      "url": "/offer-preview?state=offline",
+      "file": "design/04-build/captures/offer-preview--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "company",
+      "url": "/offer-preview?state=company",
+      "file": "design/04-build/captures/offer-preview--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "company",
+      "overlay": "slot-sheet",
+      "kind": "sheet",
+      "url": "/offer-preview?state=company",
+      "file": "design/04-build/captures/offer-preview--company--slot-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "company",
+      "overlay": "propose-sheet",
+      "kind": "sheet",
+      "url": "/offer-preview?state=company",
+      "file": "design/04-build/captures/offer-preview--company--propose-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "company",
+      "overlay": "customer-photo-dialog",
+      "kind": "dialog",
+      "url": "/offer-preview?state=company",
+      "file": "design/04-build/captures/offer-preview--company--customer-photo-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "success",
+      "url": "/offer-preview?state=success",
+      "file": "design/04-build/captures/offer-preview--success.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-taken",
+      "url": "/offer-preview?state=fail-taken",
+      "file": "design/04-build/captures/offer-preview--fail-taken.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-limit",
+      "url": "/offer-preview?state=fail-limit",
+      "file": "design/04-build/captures/offer-preview--fail-limit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-resting",
+      "url": "/offer-preview?state=fail-resting",
+      "file": "design/04-build/captures/offer-preview--fail-resting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-region",
+      "url": "/offer-preview?state=fail-region",
+      "file": "design/04-build/captures/offer-preview--fail-region.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "fail-skill",
+      "url": "/offer-preview?state=fail-skill",
+      "file": "design/04-build/captures/offer-preview--fail-skill.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "offer-preview",
+      "state": "expired",
+      "url": "/offer-preview?state=expired",
+      "file": "design/04-build/captures/offer-preview--expired.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "default",
+      "url": "/job-detail?state=default",
+      "file": "design/04-build/captures/job-detail--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "default",
+      "overlay": "reschedule-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=default",
+      "file": "design/04-build/captures/job-detail--default--reschedule-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "default",
+      "overlay": "give-up-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=default",
+      "file": "design/04-build/captures/job-detail--default--give-up-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "default",
+      "overlay": "give-up-confirm",
+      "kind": "dialog",
+      "url": "/job-detail?state=default",
+      "file": "design/04-build/captures/job-detail--default--give-up-confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "default",
+      "overlay": "call-popover",
+      "kind": "popover",
+      "url": "/job-detail?state=default",
+      "file": "design/04-build/captures/job-detail--default--call-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "arrival-day",
+      "url": "/job-detail?state=arrival-day",
+      "file": "design/04-build/captures/job-detail--arrival-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "arrival-day",
+      "overlay": "no-show-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=arrival-day",
+      "file": "design/04-build/captures/job-detail--arrival-day--no-show-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "measuring",
+      "url": "/job-detail?state=measuring",
+      "file": "design/04-build/captures/job-detail--measuring.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "quote-waiting",
+      "url": "/job-detail?state=quote-waiting",
+      "file": "design/04-build/captures/job-detail--quote-waiting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "quote-expired",
+      "url": "/job-detail?state=quote-expired",
+      "file": "design/04-build/captures/job-detail--quote-expired.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-pending",
+      "url": "/job-detail?state=submit-pending",
+      "file": "design/04-build/captures/job-detail--submit-pending.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-failed",
+      "url": "/job-detail?state=submit-failed",
+      "file": "design/04-build/captures/job-detail--submit-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-reconfirm",
+      "url": "/job-detail?state=submit-reconfirm",
+      "file": "design/04-build/captures/job-detail--submit-reconfirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "submit-cancelled",
+      "url": "/job-detail?state=submit-cancelled",
+      "file": "design/04-build/captures/job-detail--submit-cancelled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-offer",
+      "url": "/job-detail?state=install-offer",
+      "file": "design/04-build/captures/job-detail--install-offer.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-offer",
+      "overlay": "install-slot-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=install-offer",
+      "file": "design/04-build/captures/job-detail--install-offer--install-slot-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-offer",
+      "overlay": "pass-confirm",
+      "kind": "dialog",
+      "url": "/job-detail?state=install-offer",
+      "file": "design/04-build/captures/job-detail--install-offer--pass-confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-offer-expired",
+      "url": "/job-detail?state=install-offer-expired",
+      "file": "design/04-build/captures/job-detail--install-offer-expired.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-install-offer",
+      "url": "/job-detail?state=company-install-offer",
+      "file": "design/04-build/captures/job-detail--company-install-offer.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-install-offer",
+      "overlay": "notify-manager-toast",
+      "kind": "toast",
+      "url": "/job-detail?state=company-install-offer",
+      "file": "design/04-build/captures/job-detail--company-install-offer--notify-manager-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-accepting",
+      "url": "/job-detail?state=install-accepting",
+      "file": "design/04-build/captures/job-detail--install-accepting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "product-preparing",
+      "url": "/job-detail?state=product-preparing",
+      "file": "design/04-build/captures/job-detail--product-preparing.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled",
+      "url": "/job-detail?state=install-scheduled",
+      "file": "design/04-build/captures/job-detail--install-scheduled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled",
+      "overlay": "reschedule-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=install-scheduled",
+      "file": "design/04-build/captures/job-detail--install-scheduled--reschedule-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled",
+      "overlay": "give-up-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=install-scheduled",
+      "file": "design/04-build/captures/job-detail--install-scheduled--give-up-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled",
+      "overlay": "give-up-confirm",
+      "kind": "dialog",
+      "url": "/job-detail?state=install-scheduled",
+      "file": "design/04-build/captures/job-detail--install-scheduled--give-up-confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled",
+      "overlay": "call-popover",
+      "kind": "popover",
+      "url": "/job-detail?state=install-scheduled",
+      "file": "design/04-build/captures/job-detail--install-scheduled--call-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-arrival-day",
+      "url": "/job-detail?state=install-arrival-day",
+      "file": "design/04-build/captures/job-detail--install-arrival-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-arrival-day",
+      "overlay": "no-show-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=install-arrival-day",
+      "file": "design/04-build/captures/job-detail--install-arrival-day--no-show-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled-reschedule",
+      "url": "/job-detail?state=install-scheduled-reschedule",
+      "file": "design/04-build/captures/job-detail--install-scheduled-reschedule.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-scheduled-reschedule",
+      "overlay": "reschedule-reply-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=install-scheduled-reschedule",
+      "file": "design/04-build/captures/job-detail--install-scheduled-reschedule--reschedule-reply-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "reschedule-requested",
+      "url": "/job-detail?state=reschedule-requested",
+      "file": "design/04-build/captures/job-detail--reschedule-requested.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "reschedule-requested",
+      "overlay": "reschedule-cancel-dialog",
+      "kind": "dialog",
+      "url": "/job-detail?state=reschedule-requested",
+      "file": "design/04-build/captures/job-detail--reschedule-requested--reschedule-cancel-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "installing",
+      "url": "/job-detail?state=installing",
+      "file": "design/04-build/captures/job-detail--installing.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "confirm-waiting",
+      "url": "/job-detail?state=confirm-waiting",
+      "file": "design/04-build/captures/job-detail--confirm-waiting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-submit-pending",
+      "url": "/job-detail?state=install-submit-pending",
+      "file": "design/04-build/captures/job-detail--install-submit-pending.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-submit-failed",
+      "url": "/job-detail?state=install-submit-failed",
+      "file": "design/04-build/captures/job-detail--install-submit-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "install-submit-cancelled",
+      "url": "/job-detail?state=install-submit-cancelled",
+      "file": "design/04-build/captures/job-detail--install-submit-cancelled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "done",
+      "url": "/job-detail?state=done",
+      "file": "design/04-build/captures/job-detail--done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-done",
+      "url": "/job-detail?state=company-done",
+      "file": "design/04-build/captures/job-detail--company-done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-scheduled",
+      "url": "/job-detail?state=as-scheduled",
+      "file": "design/04-build/captures/job-detail--as-scheduled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-scheduled",
+      "overlay": "reschedule-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=as-scheduled",
+      "file": "design/04-build/captures/job-detail--as-scheduled--reschedule-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-scheduled",
+      "overlay": "call-popover",
+      "kind": "popover",
+      "url": "/job-detail?state=as-scheduled",
+      "file": "design/04-build/captures/job-detail--as-scheduled--call-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-arrival-day",
+      "url": "/job-detail?state=as-arrival-day",
+      "file": "design/04-build/captures/job-detail--as-arrival-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-arrival-day",
+      "overlay": "no-show-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=as-arrival-day",
+      "file": "design/04-build/captures/job-detail--as-arrival-day--no-show-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-in-progress",
+      "url": "/job-detail?state=as-in-progress",
+      "file": "design/04-build/captures/job-detail--as-in-progress.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-submit-pending",
+      "url": "/job-detail?state=as-submit-pending",
+      "file": "design/04-build/captures/job-detail--as-submit-pending.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-submit-failed",
+      "url": "/job-detail?state=as-submit-failed",
+      "file": "design/04-build/captures/job-detail--as-submit-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-submit-cancelled",
+      "url": "/job-detail?state=as-submit-cancelled",
+      "file": "design/04-build/captures/job-detail--as-submit-cancelled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-done",
+      "url": "/job-detail?state=as-done",
+      "file": "design/04-build/captures/job-detail--as-done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "as-done-warranty",
+      "url": "/job-detail?state=as-done-warranty",
+      "file": "design/04-build/captures/job-detail--as-done-warranty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "company-as-done",
+      "url": "/job-detail?state=company-as-done",
+      "file": "design/04-build/captures/job-detail--company-as-done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-reschedule",
+      "url": "/job-detail?state=flag-reschedule",
+      "file": "design/04-build/captures/job-detail--flag-reschedule.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-reschedule",
+      "overlay": "reschedule-reply-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=flag-reschedule",
+      "file": "design/04-build/captures/job-detail--flag-reschedule--reschedule-reply-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-dispute",
+      "url": "/job-detail?state=flag-dispute",
+      "file": "design/04-build/captures/job-detail--flag-dispute.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-ops-check",
+      "url": "/job-detail?state=flag-ops-check",
+      "file": "design/04-build/captures/job-detail--flag-ops-check.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "flag-consent-refused",
+      "url": "/job-detail?state=flag-consent-refused",
+      "file": "design/04-build/captures/job-detail--flag-consent-refused.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "abandoned",
+      "url": "/job-detail?state=abandoned",
+      "file": "design/04-build/captures/job-detail--abandoned.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "cancelled",
+      "url": "/job-detail?state=cancelled",
+      "file": "design/04-build/captures/job-detail--cancelled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "loading",
+      "url": "/job-detail?state=loading",
+      "file": "design/04-build/captures/job-detail--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "error",
+      "url": "/job-detail?state=error",
+      "file": "design/04-build/captures/job-detail--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline",
+      "url": "/job-detail?state=offline",
+      "file": "design/04-build/captures/job-detail--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-arrival-day",
+      "url": "/job-detail?state=offline-arrival-day",
+      "file": "design/04-build/captures/job-detail--offline-arrival-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-arrival-day",
+      "overlay": "no-show-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=offline-arrival-day",
+      "file": "design/04-build/captures/job-detail--offline-arrival-day--no-show-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-measuring",
+      "url": "/job-detail?state=offline-measuring",
+      "file": "design/04-build/captures/job-detail--offline-measuring.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-install-arrival-day",
+      "url": "/job-detail?state=offline-install-arrival-day",
+      "file": "design/04-build/captures/job-detail--offline-install-arrival-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-install-arrival-day",
+      "overlay": "no-show-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=offline-install-arrival-day",
+      "file": "design/04-build/captures/job-detail--offline-install-arrival-day--no-show-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-installing",
+      "url": "/job-detail?state=offline-installing",
+      "file": "design/04-build/captures/job-detail--offline-installing.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-as-arrival-day",
+      "url": "/job-detail?state=offline-as-arrival-day",
+      "file": "design/04-build/captures/job-detail--offline-as-arrival-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-as-arrival-day",
+      "overlay": "no-show-sheet",
+      "kind": "sheet",
+      "url": "/job-detail?state=offline-as-arrival-day",
+      "file": "design/04-build/captures/job-detail--offline-as-arrival-day--no-show-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-detail",
+      "state": "offline-as-in-progress",
+      "url": "/job-detail?state=offline-as-in-progress",
+      "file": "design/04-build/captures/job-detail--offline-as-in-progress.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "overlay": "consent-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default--consent-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "overlay": "consent-qr-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default--consent-qr-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "overlay": "consent-sms-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default--consent-sms-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "overlay": "consent-assist-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default--consent-assist-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "overlay": "consent-decline-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default--consent-decline-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "default",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=default",
+      "file": "design/04-build/captures/measure-flow--default--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-waiting",
+      "url": "/measure-flow?state=consent-waiting",
+      "file": "design/04-build/captures/measure-flow--consent-waiting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-waiting",
+      "overlay": "consent-other-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=consent-waiting",
+      "file": "design/04-build/captures/measure-flow--consent-waiting--consent-other-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-waiting",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=consent-waiting",
+      "file": "design/04-build/captures/measure-flow--consent-waiting--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-agreed",
+      "url": "/measure-flow?state=consent-agreed",
+      "file": "design/04-build/captures/measure-flow--consent-agreed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-partial",
+      "url": "/measure-flow?state=consent-partial",
+      "file": "design/04-build/captures/measure-flow--consent-partial.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "consent-refused",
+      "url": "/measure-flow?state=consent-refused",
+      "file": "design/04-build/captures/measure-flow--consent-refused.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "site-check",
+      "url": "/measure-flow?state=site-check",
+      "file": "design/04-build/captures/measure-flow--site-check.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "site-check",
+      "overlay": "stop-measure-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=site-check",
+      "file": "design/04-build/captures/measure-flow--site-check--stop-measure-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "site-check-incomplete",
+      "url": "/measure-flow?state=site-check-incomplete",
+      "file": "design/04-build/captures/measure-flow--site-check-incomplete.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimensions",
+      "url": "/measure-flow?state=dimensions",
+      "file": "design/04-build/captures/measure-flow--dimensions.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimensions",
+      "overlay": "autosave-toast",
+      "kind": "toast",
+      "url": "/measure-flow?state=dimensions",
+      "file": "design/04-build/captures/measure-flow--dimensions--autosave-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimensions-incomplete",
+      "url": "/measure-flow?state=dimensions-incomplete",
+      "file": "design/04-build/captures/measure-flow--dimensions-incomplete.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimension-warning",
+      "url": "/measure-flow?state=dimension-warning",
+      "file": "design/04-build/captures/measure-flow--dimension-warning.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "dimension-warning",
+      "overlay": "proceed-anyway-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=dimension-warning",
+      "file": "design/04-build/captures/measure-flow--dimension-warning--proceed-anyway-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos",
+      "url": "/measure-flow?state=photos",
+      "file": "design/04-build/captures/measure-flow--photos.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-incomplete",
+      "url": "/measure-flow?state=photos-incomplete",
+      "file": "design/04-build/captures/measure-flow--photos-incomplete.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-partial",
+      "url": "/measure-flow?state=photos-partial",
+      "file": "design/04-build/captures/measure-flow--photos-partial.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-consent-pending",
+      "url": "/measure-flow?state=photos-consent-pending",
+      "file": "design/04-build/captures/measure-flow--photos-consent-pending.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-consent-pending",
+      "overlay": "consent-other-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=photos-consent-pending",
+      "file": "design/04-build/captures/measure-flow--photos-consent-pending--consent-other-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "photos-consent-pending",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=photos-consent-pending",
+      "file": "design/04-build/captures/measure-flow--photos-consent-pending--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "written-record",
+      "url": "/measure-flow?state=written-record",
+      "file": "design/04-build/captures/measure-flow--written-record.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "proposal",
+      "url": "/measure-flow?state=proposal",
+      "file": "design/04-build/captures/measure-flow--proposal.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "proposal",
+      "overlay": "change-reason-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=proposal",
+      "file": "design/04-build/captures/measure-flow--proposal--change-reason-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "quote",
+      "url": "/measure-flow?state=quote",
+      "file": "design/04-build/captures/measure-flow--quote.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "quote",
+      "overlay": "extra-work-sheet",
+      "kind": "sheet",
+      "url": "/measure-flow?state=quote",
+      "file": "design/04-build/captures/measure-flow--quote--extra-work-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submit-confirm",
+      "url": "/measure-flow?state=submit-confirm",
+      "file": "design/04-build/captures/measure-flow--submit-confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submit-reconfirm",
+      "url": "/measure-flow?state=submit-reconfirm",
+      "file": "design/04-build/captures/measure-flow--submit-reconfirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submitted",
+      "url": "/measure-flow?state=submitted",
+      "file": "design/04-build/captures/measure-flow--submitted.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "submit-queued",
+      "url": "/measure-flow?state=submit-queued",
+      "file": "design/04-build/captures/measure-flow--submit-queued.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "measure-stopped",
+      "url": "/measure-flow?state=measure-stopped",
+      "file": "design/04-build/captures/measure-flow--measure-stopped.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "loading",
+      "url": "/measure-flow?state=loading",
+      "file": "design/04-build/captures/measure-flow--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "error",
+      "url": "/measure-flow?state=error",
+      "file": "design/04-build/captures/measure-flow--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline",
+      "url": "/measure-flow?state=offline",
+      "file": "design/04-build/captures/measure-flow--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline-consent",
+      "url": "/measure-flow?state=offline-consent",
+      "file": "design/04-build/captures/measure-flow--offline-consent.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline-consent",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/measure-flow?state=offline-consent",
+      "file": "design/04-build/captures/measure-flow--offline-consent--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "measure-flow",
+      "state": "offline-submit",
+      "url": "/measure-flow?state=offline-submit",
+      "file": "design/04-build/captures/measure-flow--offline-submit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "default",
+      "url": "/install-flow?state=default",
+      "file": "design/04-build/captures/install-flow--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "default",
+      "overlay": "damage-report-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=default",
+      "file": "design/04-build/captures/install-flow--default--damage-report-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "default",
+      "overlay": "stop-install-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=default",
+      "file": "design/04-build/captures/install-flow--default--stop-install-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "overlay": "consent-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again--consent-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "overlay": "consent-qr-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again--consent-qr-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "overlay": "consent-sms-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again--consent-sms-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "overlay": "consent-assist-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again--consent-assist-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "overlay": "consent-decline-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again--consent-decline-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-again",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=consent-again",
+      "file": "design/04-build/captures/install-flow--consent-again--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-waiting",
+      "url": "/install-flow?state=consent-waiting",
+      "file": "design/04-build/captures/install-flow--consent-waiting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-waiting",
+      "overlay": "consent-other-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=consent-waiting",
+      "file": "design/04-build/captures/install-flow--consent-waiting--consent-other-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-waiting",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=consent-waiting",
+      "file": "design/04-build/captures/install-flow--consent-waiting--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-agreed",
+      "url": "/install-flow?state=consent-agreed",
+      "file": "design/04-build/captures/install-flow--consent-agreed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-partial",
+      "url": "/install-flow?state=consent-partial",
+      "file": "design/04-build/captures/install-flow--consent-partial.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "consent-refused",
+      "url": "/install-flow?state=consent-refused",
+      "file": "design/04-build/captures/install-flow--consent-refused.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "written-record",
+      "url": "/install-flow?state=written-record",
+      "file": "design/04-build/captures/install-flow--written-record.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "photos-consent-pending",
+      "url": "/install-flow?state=photos-consent-pending",
+      "file": "design/04-build/captures/install-flow--photos-consent-pending.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "photos-consent-pending",
+      "overlay": "consent-other-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=photos-consent-pending",
+      "file": "design/04-build/captures/install-flow--photos-consent-pending--consent-other-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "photos-consent-pending",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=photos-consent-pending",
+      "file": "design/04-build/captures/install-flow--photos-consent-pending--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos-partial",
+      "url": "/install-flow?state=before-photos-partial",
+      "file": "design/04-build/captures/install-flow--before-photos-partial.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "after-photos-partial",
+      "url": "/install-flow?state=after-photos-partial",
+      "file": "design/04-build/captures/install-flow--after-photos-partial.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "product-damage",
+      "url": "/install-flow?state=product-damage",
+      "file": "design/04-build/captures/install-flow--product-damage.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-reported",
+      "url": "/install-flow?state=damage-reported",
+      "file": "design/04-build/captures/install-flow--damage-reported.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-reported",
+      "overlay": "visit-handling-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=damage-reported",
+      "file": "design/04-build/captures/install-flow--damage-reported--visit-handling-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-reported",
+      "overlay": "resident-confirm-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=damage-reported",
+      "file": "design/04-build/captures/install-flow--damage-reported--resident-confirm-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-continue-disabled",
+      "url": "/install-flow?state=damage-continue-disabled",
+      "file": "design/04-build/captures/install-flow--damage-continue-disabled.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-continue-disabled",
+      "overlay": "visit-handling-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=damage-continue-disabled",
+      "file": "design/04-build/captures/install-flow--damage-continue-disabled--visit-handling-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "damage-hold",
+      "url": "/install-flow?state=damage-hold",
+      "file": "design/04-build/captures/install-flow--damage-hold.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "install-stopped",
+      "url": "/install-flow?state=install-stopped",
+      "file": "design/04-build/captures/install-flow--install-stopped.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos",
+      "url": "/install-flow?state=before-photos",
+      "file": "design/04-build/captures/install-flow--before-photos.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos-incomplete",
+      "url": "/install-flow?state=before-photos-incomplete",
+      "file": "design/04-build/captures/install-flow--before-photos-incomplete.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "before-photos-guide",
+      "url": "/install-flow?state=before-photos-guide",
+      "file": "design/04-build/captures/install-flow--before-photos-guide.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "after-photos",
+      "url": "/install-flow?state=after-photos",
+      "file": "design/04-build/captures/install-flow--after-photos.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "after-photos-incomplete",
+      "url": "/install-flow?state=after-photos-incomplete",
+      "file": "design/04-build/captures/install-flow--after-photos-incomplete.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "video",
+      "url": "/install-flow?state=video",
+      "file": "design/04-build/captures/install-flow--video.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "submit-confirm",
+      "url": "/install-flow?state=submit-confirm",
+      "file": "design/04-build/captures/install-flow--submit-confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "submitted",
+      "url": "/install-flow?state=submitted",
+      "file": "design/04-build/captures/install-flow--submitted.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "submit-queued",
+      "url": "/install-flow?state=submit-queued",
+      "file": "design/04-build/captures/install-flow--submit-queued.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "overlay": "consent-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent--consent-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "overlay": "consent-qr-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent--consent-qr-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "overlay": "consent-sms-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent--consent-sms-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "overlay": "consent-assist-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent--consent-assist-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "overlay": "consent-decline-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent--consent-decline-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-consent",
+      "file": "design/04-build/captures/install-flow--as-consent--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-reused",
+      "url": "/install-flow?state=as-consent-reused",
+      "file": "design/04-build/captures/install-flow--as-consent-reused.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-reused",
+      "overlay": "consent-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=as-consent-reused",
+      "file": "design/04-build/captures/install-flow--as-consent-reused--consent-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-reused",
+      "overlay": "consent-decline-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-consent-reused",
+      "file": "design/04-build/captures/install-flow--as-consent-reused--consent-decline-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-waiting",
+      "url": "/install-flow?state=as-consent-waiting",
+      "file": "design/04-build/captures/install-flow--as-consent-waiting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-waiting",
+      "overlay": "consent-other-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=as-consent-waiting",
+      "file": "design/04-build/captures/install-flow--as-consent-waiting--consent-other-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-consent-waiting",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-consent-waiting",
+      "file": "design/04-build/captures/install-flow--as-consent-waiting--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-consent-pending",
+      "url": "/install-flow?state=as-photos-consent-pending",
+      "file": "design/04-build/captures/install-flow--as-photos-consent-pending.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-consent-pending",
+      "overlay": "consent-other-method-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=as-photos-consent-pending",
+      "file": "design/04-build/captures/install-flow--as-photos-consent-pending--consent-other-method-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-consent-pending",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=as-photos-consent-pending",
+      "file": "design/04-build/captures/install-flow--as-photos-consent-pending--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-written-record",
+      "url": "/install-flow?state=as-written-record",
+      "file": "design/04-build/captures/install-flow--as-written-record.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-symptom-note",
+      "url": "/install-flow?state=as-symptom-note",
+      "file": "design/04-build/captures/install-flow--as-symptom-note.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-before-photos",
+      "url": "/install-flow?state=as-before-photos",
+      "file": "design/04-build/captures/install-flow--as-before-photos.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-note",
+      "url": "/install-flow?state=as-note",
+      "file": "design/04-build/captures/install-flow--as-note.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-after-photos",
+      "url": "/install-flow?state=as-after-photos",
+      "file": "design/04-build/captures/install-flow--as-after-photos.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-incomplete",
+      "url": "/install-flow?state=as-photos-incomplete",
+      "file": "design/04-build/captures/install-flow--as-photos-incomplete.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-photos-partial",
+      "url": "/install-flow?state=as-photos-partial",
+      "file": "design/04-build/captures/install-flow--as-photos-partial.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-out-of-warranty",
+      "url": "/install-flow?state=as-out-of-warranty",
+      "file": "design/04-build/captures/install-flow--as-out-of-warranty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-out-of-warranty",
+      "overlay": "ops-check-handling-sheet",
+      "kind": "sheet",
+      "url": "/install-flow?state=as-out-of-warranty",
+      "file": "design/04-build/captures/install-flow--as-out-of-warranty--ops-check-handling-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-hold",
+      "url": "/install-flow?state=as-hold",
+      "file": "design/04-build/captures/install-flow--as-hold.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-submit-confirm",
+      "url": "/install-flow?state=as-submit-confirm",
+      "file": "design/04-build/captures/install-flow--as-submit-confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-submitted",
+      "url": "/install-flow?state=as-submitted",
+      "file": "design/04-build/captures/install-flow--as-submitted.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-offline-submit",
+      "url": "/install-flow?state=as-offline-submit",
+      "file": "design/04-build/captures/install-flow--as-offline-submit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "as-submit-queued",
+      "url": "/install-flow?state=as-submit-queued",
+      "file": "design/04-build/captures/install-flow--as-submit-queued.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "loading",
+      "url": "/install-flow?state=loading",
+      "file": "design/04-build/captures/install-flow--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "error",
+      "url": "/install-flow?state=error",
+      "file": "design/04-build/captures/install-flow--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline",
+      "url": "/install-flow?state=offline",
+      "file": "design/04-build/captures/install-flow--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline-consent",
+      "url": "/install-flow?state=offline-consent",
+      "file": "design/04-build/captures/install-flow--offline-consent.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline-consent",
+      "overlay": "consent-paper-dialog",
+      "kind": "dialog",
+      "url": "/install-flow?state=offline-consent",
+      "file": "design/04-build/captures/install-flow--offline-consent--consent-paper-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "install-flow",
+      "state": "offline-submit",
+      "url": "/install-flow?state=offline-submit",
+      "file": "design/04-build/captures/install-flow--offline-submit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "default",
+      "url": "/opk-camera?state=default",
+      "file": "design/04-build/captures/opk-camera--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "loading",
+      "url": "/opk-camera?state=loading",
+      "file": "design/04-build/captures/opk-camera--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "error",
+      "url": "/opk-camera?state=error",
+      "file": "design/04-build/captures/opk-camera--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "locked",
+      "url": "/opk-camera?state=locked",
+      "file": "design/04-build/captures/opk-camera--locked.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "storage-full",
+      "url": "/opk-camera?state=storage-full",
+      "file": "design/04-build/captures/opk-camera--storage-full.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "processing",
+      "url": "/opk-camera?state=processing",
+      "file": "design/04-build/captures/opk-camera--processing.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "mask-failed",
+      "url": "/opk-camera?state=mask-failed",
+      "file": "design/04-build/captures/opk-camera--mask-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "review",
+      "url": "/opk-camera?state=review",
+      "file": "design/04-build/captures/opk-camera--review.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "review",
+      "overlay": "mask-popover",
+      "kind": "popover",
+      "url": "/opk-camera?state=review",
+      "file": "design/04-build/captures/opk-camera--review--mask-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "video-recording",
+      "url": "/opk-camera?state=video-recording",
+      "file": "design/04-build/captures/opk-camera--video-recording.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "opk-camera",
+      "state": "offline",
+      "url": "/opk-camera?state=offline",
+      "file": "design/04-build/captures/opk-camera--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "default",
+      "url": "/schedule?state=default",
+      "file": "design/04-build/captures/schedule--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "default",
+      "overlay": "month-picker-sheet",
+      "kind": "sheet",
+      "url": "/schedule?state=default",
+      "file": "design/04-build/captures/schedule--default--month-picker-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "loading",
+      "url": "/schedule?state=loading",
+      "file": "design/04-build/captures/schedule--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "empty",
+      "url": "/schedule?state=empty",
+      "file": "design/04-build/captures/schedule--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "error",
+      "url": "/schedule?state=error",
+      "file": "design/04-build/captures/schedule--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "offline",
+      "url": "/schedule?state=offline",
+      "file": "design/04-build/captures/schedule--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "pre-approval",
+      "url": "/schedule?state=pre-approval",
+      "file": "design/04-build/captures/schedule--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "schedule",
+      "state": "rest-day",
+      "url": "/schedule?state=rest-day",
+      "file": "design/04-build/captures/schedule--rest-day.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "default",
+      "url": "/job-list?state=default",
+      "file": "design/04-build/captures/job-list--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "default",
+      "overlay": "filter-sheet",
+      "kind": "sheet",
+      "url": "/job-list?state=default",
+      "file": "design/04-build/captures/job-list--default--filter-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "loading",
+      "url": "/job-list?state=loading",
+      "file": "design/04-build/captures/job-list--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "empty",
+      "url": "/job-list?state=empty",
+      "file": "design/04-build/captures/job-list--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "tab-done",
+      "url": "/job-list?state=tab-done",
+      "file": "design/04-build/captures/job-list--tab-done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "tab-gave-up",
+      "url": "/job-list?state=tab-gave-up",
+      "file": "design/04-build/captures/job-list--tab-gave-up.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "error",
+      "url": "/job-list?state=error",
+      "file": "design/04-build/captures/job-list--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "offline",
+      "url": "/job-list?state=offline",
+      "file": "design/04-build/captures/job-list--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "job-list",
+      "state": "pre-approval",
+      "url": "/job-list?state=pre-approval",
+      "file": "design/04-build/captures/job-list--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "default",
+      "url": "/settlement?state=default",
+      "file": "design/04-build/captures/settlement--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "default",
+      "overlay": "period-sheet",
+      "kind": "sheet",
+      "url": "/settlement?state=default",
+      "file": "design/04-build/captures/settlement--default--period-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "default",
+      "overlay": "pay-rule-popover",
+      "kind": "popover",
+      "url": "/settlement?state=default",
+      "file": "design/04-build/captures/settlement--default--pay-rule-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "on-hold",
+      "url": "/settlement?state=on-hold",
+      "file": "design/04-build/captures/settlement--on-hold.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "company",
+      "url": "/settlement?state=company",
+      "file": "design/04-build/captures/settlement--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "loading",
+      "url": "/settlement?state=loading",
+      "file": "design/04-build/captures/settlement--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "empty",
+      "url": "/settlement?state=empty",
+      "file": "design/04-build/captures/settlement--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "error",
+      "url": "/settlement?state=error",
+      "file": "design/04-build/captures/settlement--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "offline",
+      "url": "/settlement?state=offline",
+      "file": "design/04-build/captures/settlement--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement",
+      "state": "pre-approval",
+      "url": "/settlement?state=pre-approval",
+      "file": "design/04-build/captures/settlement--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "default",
+      "url": "/settlement-detail?state=default",
+      "file": "design/04-build/captures/settlement-detail--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "default",
+      "overlay": "deduction-popover",
+      "kind": "popover",
+      "url": "/settlement-detail?state=default",
+      "file": "design/04-build/captures/settlement-detail--default--deduction-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "paid",
+      "url": "/settlement-detail?state=paid",
+      "file": "design/04-build/captures/settlement-detail--paid.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "on-hold",
+      "url": "/settlement-detail?state=on-hold",
+      "file": "design/04-build/captures/settlement-detail--on-hold.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "company",
+      "url": "/settlement-detail?state=company",
+      "file": "design/04-build/captures/settlement-detail--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "loading",
+      "url": "/settlement-detail?state=loading",
+      "file": "design/04-build/captures/settlement-detail--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "error",
+      "url": "/settlement-detail?state=error",
+      "file": "design/04-build/captures/settlement-detail--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "settlement-detail",
+      "state": "offline",
+      "url": "/settlement-detail?state=offline",
+      "file": "design/04-build/captures/settlement-detail--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "onboarding",
+      "state": "default",
+      "url": "/onboarding?state=default",
+      "file": "design/04-build/captures/onboarding--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "onboarding",
+      "state": "step-2",
+      "url": "/onboarding?state=step-2",
+      "file": "design/04-build/captures/onboarding--step-2.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "onboarding",
+      "state": "step-3",
+      "url": "/onboarding?state=step-3",
+      "file": "design/04-build/captures/onboarding--step-3.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "splash",
+      "url": "/login?state=splash",
+      "file": "design/04-build/captures/login--splash.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "default",
+      "url": "/login?state=default",
+      "file": "design/04-build/captures/login--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "default",
+      "overlay": "login-help-sheet",
+      "kind": "sheet",
+      "url": "/login?state=default",
+      "file": "design/04-build/captures/login--default--login-help-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "code-sent",
+      "url": "/login?state=code-sent",
+      "file": "design/04-build/captures/login--code-sent.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "code-sent",
+      "overlay": "resend-toast",
+      "kind": "toast",
+      "url": "/login?state=code-sent",
+      "file": "design/04-build/captures/login--code-sent--resend-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "code-failed",
+      "url": "/login?state=code-failed",
+      "file": "design/04-build/captures/login--code-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "not-registered",
+      "url": "/login?state=not-registered",
+      "file": "design/04-build/captures/login--not-registered.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "loading",
+      "url": "/login?state=loading",
+      "file": "design/04-build/captures/login--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "error",
+      "url": "/login?state=error",
+      "file": "design/04-build/captures/login--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "login",
+      "state": "offline",
+      "url": "/login?state=offline",
+      "file": "design/04-build/captures/login--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "terms",
+      "url": "/signup-review?state=terms",
+      "file": "design/04-build/captures/signup-review--terms.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "default",
+      "url": "/signup-review?state=default",
+      "file": "design/04-build/captures/signup-review--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "business",
+      "url": "/signup-review?state=business",
+      "file": "design/04-build/captures/signup-review--business.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "business",
+      "overlay": "upload-source-sheet",
+      "kind": "sheet",
+      "url": "/signup-review?state=business",
+      "file": "design/04-build/captures/signup-review--business--upload-source-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "verifying",
+      "url": "/signup-review?state=verifying",
+      "file": "design/04-build/captures/signup-review--verifying.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "verify-failed",
+      "url": "/signup-review?state=verify-failed",
+      "file": "design/04-build/captures/signup-review--verify-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "verify-failed",
+      "overlay": "upload-source-sheet",
+      "kind": "sheet",
+      "url": "/signup-review?state=verify-failed",
+      "file": "design/04-build/captures/signup-review--verify-failed--upload-source-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "training",
+      "url": "/signup-review?state=training",
+      "file": "design/04-build/captures/signup-review--training.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "training",
+      "overlay": "upload-source-sheet",
+      "kind": "sheet",
+      "url": "/signup-review?state=training",
+      "file": "design/04-build/captures/signup-review--training--upload-source-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "account",
+      "url": "/signup-review?state=account",
+      "file": "design/04-build/captures/signup-review--account.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "account",
+      "overlay": "bank-sheet",
+      "kind": "sheet",
+      "url": "/signup-review?state=account",
+      "file": "design/04-build/captures/signup-review--account--bank-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "company-member",
+      "url": "/signup-review?state=company-member",
+      "file": "design/04-build/captures/signup-review--company-member.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "region",
+      "url": "/signup-review?state=region",
+      "file": "design/04-build/captures/signup-review--region.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "region",
+      "overlay": "region-sheet",
+      "kind": "sheet",
+      "url": "/signup-review?state=region",
+      "file": "design/04-build/captures/signup-review--region--region-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "confirm",
+      "url": "/signup-review?state=confirm",
+      "file": "design/04-build/captures/signup-review--confirm.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "reviewing",
+      "url": "/signup-review?state=reviewing",
+      "file": "design/04-build/captures/signup-review--reviewing.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "needs-fix",
+      "url": "/signup-review?state=needs-fix",
+      "file": "design/04-build/captures/signup-review--needs-fix.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "needs-fix",
+      "overlay": "upload-source-sheet",
+      "kind": "sheet",
+      "url": "/signup-review?state=needs-fix",
+      "file": "design/04-build/captures/signup-review--needs-fix--upload-source-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "rejected",
+      "url": "/signup-review?state=rejected",
+      "file": "design/04-build/captures/signup-review--rejected.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "approved",
+      "url": "/signup-review?state=approved",
+      "file": "design/04-build/captures/signup-review--approved.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "loading",
+      "url": "/signup-review?state=loading",
+      "file": "design/04-build/captures/signup-review--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "error",
+      "url": "/signup-review?state=error",
+      "file": "design/04-build/captures/signup-review--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "signup-review",
+      "state": "offline",
+      "url": "/signup-review?state=offline",
+      "file": "design/04-build/captures/signup-review--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "permission-guide",
+      "state": "default",
+      "url": "/permission-guide?state=default",
+      "file": "design/04-build/captures/permission-guide--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "permission-guide",
+      "state": "default",
+      "overlay": "skip-warning-dialog",
+      "kind": "dialog",
+      "url": "/permission-guide?state=default",
+      "file": "design/04-build/captures/permission-guide--default--skip-warning-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "permission-guide",
+      "state": "denied",
+      "url": "/permission-guide?state=denied",
+      "file": "design/04-build/captures/permission-guide--denied.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "permission-guide",
+      "state": "denied",
+      "overlay": "skip-warning-dialog",
+      "kind": "dialog",
+      "url": "/permission-guide?state=denied",
+      "file": "design/04-build/captures/permission-guide--denied--skip-warning-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "default",
+      "url": "/app-gate?state=default",
+      "file": "design/04-build/captures/app-gate--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "maintenance",
+      "url": "/app-gate?state=maintenance",
+      "file": "design/04-build/captures/app-gate--maintenance.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "session-expired",
+      "url": "/app-gate?state=session-expired",
+      "file": "design/04-build/captures/app-gate--session-expired.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "account-suspended",
+      "url": "/app-gate?state=account-suspended",
+      "file": "design/04-build/captures/app-gate--account-suspended.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "account-suspended",
+      "overlay": "call-ops-popover",
+      "kind": "popover",
+      "url": "/app-gate?state=account-suspended",
+      "file": "design/04-build/captures/app-gate--account-suspended--call-ops-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "terms-update",
+      "url": "/app-gate?state=terms-update",
+      "file": "design/04-build/captures/app-gate--terms-update.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-gate",
+      "state": "terms-update",
+      "overlay": "terms-decline-dialog",
+      "kind": "dialog",
+      "url": "/app-gate?state=terms-update",
+      "file": "design/04-build/captures/app-gate--terms-update--terms-decline-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "default",
+      "url": "/training?state=default",
+      "file": "design/04-build/captures/training--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "default",
+      "overlay": "training-apply-sheet",
+      "kind": "sheet",
+      "url": "/training?state=default",
+      "file": "design/04-build/captures/training--default--training-apply-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "loading",
+      "url": "/training?state=loading",
+      "file": "design/04-build/captures/training--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "empty",
+      "url": "/training?state=empty",
+      "file": "design/04-build/captures/training--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "empty",
+      "overlay": "training-apply-sheet",
+      "kind": "sheet",
+      "url": "/training?state=empty",
+      "file": "design/04-build/captures/training--empty--training-apply-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "error",
+      "url": "/training?state=error",
+      "file": "design/04-build/captures/training--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "offline",
+      "url": "/training?state=offline",
+      "file": "design/04-build/captures/training--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "pre-approval",
+      "url": "/training?state=pre-approval",
+      "file": "design/04-build/captures/training--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "needs-fix",
+      "url": "/training?state=needs-fix",
+      "file": "design/04-build/captures/training--needs-fix.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "applied",
+      "url": "/training?state=applied",
+      "file": "design/04-build/captures/training--applied.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "applied",
+      "overlay": "apply-cancel-dialog",
+      "kind": "dialog",
+      "url": "/training?state=applied",
+      "file": "design/04-build/captures/training--applied--apply-cancel-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "training",
+      "state": "apply-done",
+      "url": "/training?state=apply-done",
+      "file": "design/04-build/captures/training--apply-done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "default",
+      "url": "/notifications?state=default",
+      "file": "design/04-build/captures/notifications--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "default",
+      "overlay": "notification-action-sheet",
+      "kind": "sheet",
+      "url": "/notifications?state=default",
+      "file": "design/04-build/captures/notifications--default--notification-action-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "loading",
+      "url": "/notifications?state=loading",
+      "file": "design/04-build/captures/notifications--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "empty",
+      "url": "/notifications?state=empty",
+      "file": "design/04-build/captures/notifications--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "error",
+      "url": "/notifications?state=error",
+      "file": "design/04-build/captures/notifications--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "offline",
+      "url": "/notifications?state=offline",
+      "file": "design/04-build/captures/notifications--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notifications",
+      "state": "pre-approval",
+      "url": "/notifications?state=pre-approval",
+      "file": "design/04-build/captures/notifications--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "default",
+      "url": "/issue-report?state=default",
+      "file": "design/04-build/captures/issue-report--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "loading",
+      "url": "/issue-report?state=loading",
+      "file": "design/04-build/captures/issue-report--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "empty",
+      "url": "/issue-report?state=empty",
+      "file": "design/04-build/captures/issue-report--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "error",
+      "url": "/issue-report?state=error",
+      "file": "design/04-build/captures/issue-report--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "offline",
+      "url": "/issue-report?state=offline",
+      "file": "design/04-build/captures/issue-report--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail",
+      "url": "/issue-report?state=as-detail",
+      "file": "design/04-build/captures/issue-report--as-detail.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail",
+      "overlay": "as-slot-sheet",
+      "kind": "sheet",
+      "url": "/issue-report?state=as-detail",
+      "file": "design/04-build/captures/issue-report--as-detail--as-slot-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "company-as-detail",
+      "url": "/issue-report?state=company-as-detail",
+      "file": "design/04-build/captures/issue-report--company-as-detail.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "company-as-detail",
+      "overlay": "as-slot-sheet",
+      "kind": "sheet",
+      "url": "/issue-report?state=company-as-detail",
+      "file": "design/04-build/captures/issue-report--company-as-detail--as-slot-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail-warranty",
+      "url": "/issue-report?state=as-detail-warranty",
+      "file": "design/04-build/captures/issue-report--as-detail-warranty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail-warranty",
+      "overlay": "as-slot-sheet",
+      "kind": "sheet",
+      "url": "/issue-report?state=as-detail-warranty",
+      "file": "design/04-build/captures/issue-report--as-detail-warranty--as-slot-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-accepting",
+      "url": "/issue-report?state=as-accepting",
+      "file": "design/04-build/captures/issue-report--as-accepting.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-accepted",
+      "url": "/issue-report?state=as-accepted",
+      "file": "design/04-build/captures/issue-report--as-accepted.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-fail-taken",
+      "url": "/issue-report?state=as-fail-taken",
+      "file": "design/04-build/captures/issue-report--as-fail-taken.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-form",
+      "url": "/issue-report?state=opinion-form",
+      "file": "design/04-build/captures/issue-report--opinion-form.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-form",
+      "overlay": "issue-type-sheet",
+      "kind": "sheet",
+      "url": "/issue-report?state=opinion-form",
+      "file": "design/04-build/captures/issue-report--opinion-form--issue-type-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-form",
+      "overlay": "leave-dialog",
+      "kind": "dialog",
+      "url": "/issue-report?state=opinion-form",
+      "file": "design/04-build/captures/issue-report--opinion-form--leave-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-submitted",
+      "url": "/issue-report?state=opinion-submitted",
+      "file": "design/04-build/captures/issue-report--opinion-submitted.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "default",
+      "url": "/my-page?state=default",
+      "file": "design/04-build/captures/my-page--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "default",
+      "overlay": "logout-dialog",
+      "kind": "dialog",
+      "url": "/my-page?state=default",
+      "file": "design/04-build/captures/my-page--default--logout-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "company",
+      "url": "/my-page?state=company",
+      "file": "design/04-build/captures/my-page--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "pre-approval",
+      "url": "/my-page?state=pre-approval",
+      "file": "design/04-build/captures/my-page--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "new-master",
+      "url": "/my-page?state=new-master",
+      "file": "design/04-build/captures/my-page--new-master.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "pending-submit",
+      "url": "/my-page?state=pending-submit",
+      "file": "design/04-build/captures/my-page--pending-submit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "pending-submit",
+      "overlay": "logout-pending-dialog",
+      "kind": "dialog",
+      "url": "/my-page?state=pending-submit",
+      "file": "design/04-build/captures/my-page--pending-submit--logout-pending-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "loading",
+      "url": "/my-page?state=loading",
+      "file": "design/04-build/captures/my-page--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "error",
+      "url": "/my-page?state=error",
+      "file": "design/04-build/captures/my-page--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "my-page",
+      "state": "offline",
+      "url": "/my-page?state=offline",
+      "file": "design/04-build/captures/my-page--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "default",
+      "url": "/activity-settings?state=default",
+      "file": "design/04-build/captures/activity-settings--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "loading",
+      "url": "/activity-settings?state=loading",
+      "file": "design/04-build/captures/activity-settings--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "empty",
+      "url": "/activity-settings?state=empty",
+      "file": "design/04-build/captures/activity-settings--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "error",
+      "url": "/activity-settings?state=error",
+      "file": "design/04-build/captures/activity-settings--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "offline",
+      "url": "/activity-settings?state=offline",
+      "file": "design/04-build/captures/activity-settings--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "pre-approval",
+      "url": "/activity-settings?state=pre-approval",
+      "file": "design/04-build/captures/activity-settings--pre-approval.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "region-edit",
+      "url": "/activity-settings?state=region-edit",
+      "file": "design/04-build/captures/activity-settings--region-edit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "region-edit",
+      "overlay": "leave-dialog",
+      "kind": "dialog",
+      "url": "/activity-settings?state=region-edit",
+      "file": "design/04-build/captures/activity-settings--region-edit--leave-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "region-edit",
+      "overlay": "save-toast",
+      "kind": "toast",
+      "url": "/activity-settings?state=region-edit",
+      "file": "design/04-build/captures/activity-settings--region-edit--save-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "rest-edit",
+      "url": "/activity-settings?state=rest-edit",
+      "file": "design/04-build/captures/activity-settings--rest-edit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "rest-edit",
+      "overlay": "leave-dialog",
+      "kind": "dialog",
+      "url": "/activity-settings?state=rest-edit",
+      "file": "design/04-build/captures/activity-settings--rest-edit--leave-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "rest-edit",
+      "overlay": "rest-overlap-dialog",
+      "kind": "dialog",
+      "url": "/activity-settings?state=rest-edit",
+      "file": "design/04-build/captures/activity-settings--rest-edit--rest-overlap-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "rest-edit",
+      "overlay": "save-toast",
+      "kind": "toast",
+      "url": "/activity-settings?state=rest-edit",
+      "file": "design/04-build/captures/activity-settings--rest-edit--save-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "notify-edit",
+      "url": "/activity-settings?state=notify-edit",
+      "file": "design/04-build/captures/activity-settings--notify-edit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "notify-edit",
+      "overlay": "leave-dialog",
+      "kind": "dialog",
+      "url": "/activity-settings?state=notify-edit",
+      "file": "design/04-build/captures/activity-settings--notify-edit--leave-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "notify-edit",
+      "overlay": "save-toast",
+      "kind": "toast",
+      "url": "/activity-settings?state=notify-edit",
+      "file": "design/04-build/captures/activity-settings--notify-edit--save-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-edit",
+      "url": "/activity-settings?state=account-edit",
+      "file": "design/04-build/captures/activity-settings--account-edit.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-edit",
+      "overlay": "bank-sheet",
+      "kind": "sheet",
+      "url": "/activity-settings?state=account-edit",
+      "file": "design/04-build/captures/activity-settings--account-edit--bank-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-edit",
+      "overlay": "leave-dialog",
+      "kind": "dialog",
+      "url": "/activity-settings?state=account-edit",
+      "file": "design/04-build/captures/activity-settings--account-edit--leave-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-identity",
+      "url": "/activity-settings?state=account-identity",
+      "file": "design/04-build/captures/activity-settings--account-identity.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-verifying",
+      "url": "/activity-settings?state=account-verifying",
+      "file": "design/04-build/captures/activity-settings--account-verifying.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-verify-failed",
+      "url": "/activity-settings?state=account-verify-failed",
+      "file": "design/04-build/captures/activity-settings--account-verify-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "company",
+      "url": "/activity-settings?state=company",
+      "file": "design/04-build/captures/activity-settings--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "default",
+      "url": "/legal-doc?state=default",
+      "file": "design/04-build/captures/legal-doc--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "loading",
+      "url": "/legal-doc?state=loading",
+      "file": "design/04-build/captures/legal-doc--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "error",
+      "url": "/legal-doc?state=error",
+      "file": "design/04-build/captures/legal-doc--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "legal-doc",
+      "state": "offline",
+      "url": "/legal-doc?state=offline",
+      "file": "design/04-build/captures/legal-doc--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notices",
+      "state": "default",
+      "url": "/notices?state=default",
+      "file": "design/04-build/captures/notices--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notices",
+      "state": "notice-detail",
+      "url": "/notices?state=notice-detail",
+      "file": "design/04-build/captures/notices--notice-detail.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notices",
+      "state": "loading",
+      "url": "/notices?state=loading",
+      "file": "design/04-build/captures/notices--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notices",
+      "state": "empty",
+      "url": "/notices?state=empty",
+      "file": "design/04-build/captures/notices--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notices",
+      "state": "error",
+      "url": "/notices?state=error",
+      "file": "design/04-build/captures/notices--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "notices",
+      "state": "offline",
+      "url": "/notices?state=offline",
+      "file": "design/04-build/captures/notices--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "default",
+      "url": "/support?state=default",
+      "file": "design/04-build/captures/support--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "default",
+      "overlay": "call-ops-popover",
+      "kind": "popover",
+      "url": "/support?state=default",
+      "file": "design/04-build/captures/support--default--call-ops-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "empty",
+      "url": "/support?state=empty",
+      "file": "design/04-build/captures/support--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-form",
+      "url": "/support?state=inquiry-form",
+      "file": "design/04-build/captures/support--inquiry-form.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-form",
+      "overlay": "inquiry-type-sheet",
+      "kind": "sheet",
+      "url": "/support?state=inquiry-form",
+      "file": "design/04-build/captures/support--inquiry-form--inquiry-type-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-form",
+      "overlay": "inquiry-job-sheet",
+      "kind": "sheet",
+      "url": "/support?state=inquiry-form",
+      "file": "design/04-build/captures/support--inquiry-form--inquiry-job-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-form",
+      "overlay": "leave-dialog",
+      "kind": "dialog",
+      "url": "/support?state=inquiry-form",
+      "file": "design/04-build/captures/support--inquiry-form--leave-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-submitted",
+      "url": "/support?state=inquiry-submitted",
+      "file": "design/04-build/captures/support--inquiry-submitted.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "inquiry-detail",
+      "url": "/support?state=inquiry-detail",
+      "file": "design/04-build/captures/support--inquiry-detail.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "loading",
+      "url": "/support?state=loading",
+      "file": "design/04-build/captures/support--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "error",
+      "url": "/support?state=error",
+      "file": "design/04-build/captures/support--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "offline",
+      "url": "/support?state=offline",
+      "file": "design/04-build/captures/support--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "support",
+      "state": "offline",
+      "overlay": "call-ops-popover",
+      "kind": "popover",
+      "url": "/support?state=offline",
+      "file": "design/04-build/captures/support--offline--call-ops-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "default",
+      "url": "/chat?state=default",
+      "file": "design/04-build/captures/chat--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "default",
+      "overlay": "quick-phrase-sheet",
+      "kind": "sheet",
+      "url": "/chat?state=default",
+      "file": "design/04-build/captures/chat--default--quick-phrase-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "empty",
+      "url": "/chat?state=empty",
+      "file": "design/04-build/captures/chat--empty.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "empty",
+      "overlay": "quick-phrase-sheet",
+      "kind": "sheet",
+      "url": "/chat?state=empty",
+      "file": "design/04-build/captures/chat--empty--quick-phrase-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "send-failed",
+      "url": "/chat?state=send-failed",
+      "file": "design/04-build/captures/chat--send-failed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "closed",
+      "url": "/chat?state=closed",
+      "file": "design/04-build/captures/chat--closed.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "loading",
+      "url": "/chat?state=loading",
+      "file": "design/04-build/captures/chat--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "error",
+      "url": "/chat?state=error",
+      "file": "design/04-build/captures/chat--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "offline",
+      "url": "/chat?state=offline",
+      "file": "design/04-build/captures/chat--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "chat",
+      "state": "offline",
+      "overlay": "call-popover",
+      "kind": "popover",
+      "url": "/chat?state=offline",
+      "file": "design/04-build/captures/chat--offline--call-popover.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "default",
+      "url": "/record-view?state=default",
+      "file": "design/04-build/captures/record-view--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "default",
+      "overlay": "photo-viewer-dialog",
+      "kind": "dialog",
+      "url": "/record-view?state=default",
+      "file": "design/04-build/captures/record-view--default--photo-viewer-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "install-record",
+      "url": "/record-view?state=install-record",
+      "file": "design/04-build/captures/record-view--install-record.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "install-record",
+      "overlay": "photo-viewer-dialog",
+      "kind": "dialog",
+      "url": "/record-view?state=install-record",
+      "file": "design/04-build/captures/record-view--install-record--photo-viewer-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "as-record",
+      "url": "/record-view?state=as-record",
+      "file": "design/04-build/captures/record-view--as-record.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "as-record",
+      "overlay": "photo-viewer-dialog",
+      "kind": "dialog",
+      "url": "/record-view?state=as-record",
+      "file": "design/04-build/captures/record-view--as-record--photo-viewer-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "written-only",
+      "url": "/record-view?state=written-only",
+      "file": "design/04-build/captures/record-view--written-only.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "loading",
+      "url": "/record-view?state=loading",
+      "file": "design/04-build/captures/record-view--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "error",
+      "url": "/record-view?state=error",
+      "file": "design/04-build/captures/record-view--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "record-view",
+      "state": "offline",
+      "url": "/record-view?state=offline",
+      "file": "design/04-build/captures/record-view--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-settings",
+      "state": "default",
+      "url": "/app-settings?state=default",
+      "file": "design/04-build/captures/app-settings--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-settings",
+      "state": "push-blocked",
+      "url": "/app-settings?state=push-blocked",
+      "file": "design/04-build/captures/app-settings--push-blocked.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-settings",
+      "state": "error",
+      "url": "/app-settings?state=error",
+      "file": "design/04-build/captures/app-settings--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "app-settings",
+      "state": "offline",
+      "url": "/app-settings?state=offline",
+      "file": "design/04-build/captures/app-settings--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "url": "/withdraw?state=default",
+      "file": "design/04-build/captures/withdraw--default.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "overlay": "withdraw-reason-sheet",
+      "kind": "sheet",
+      "url": "/withdraw?state=default",
+      "file": "design/04-build/captures/withdraw--default--withdraw-reason-sheet.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "overlay": "withdraw-confirm-dialog",
+      "kind": "dialog",
+      "url": "/withdraw?state=default",
+      "file": "design/04-build/captures/withdraw--default--withdraw-confirm-dialog.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked",
+      "url": "/withdraw?state=blocked",
+      "file": "design/04-build/captures/withdraw--blocked.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked-settlement",
+      "url": "/withdraw?state=blocked-settlement",
+      "file": "design/04-build/captures/withdraw--blocked-settlement.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "company",
+      "url": "/withdraw?state=company",
+      "file": "design/04-build/captures/withdraw--company.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "company",
+      "overlay": "notify-manager-toast",
+      "kind": "toast",
+      "url": "/withdraw?state=company",
+      "file": "design/04-build/captures/withdraw--company--notify-manager-toast.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "done",
+      "url": "/withdraw?state=done",
+      "file": "design/04-build/captures/withdraw--done.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "loading",
+      "url": "/withdraw?state=loading",
+      "file": "design/04-build/captures/withdraw--loading.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "error",
+      "url": "/withdraw?state=error",
+      "file": "design/04-build/captures/withdraw--error.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    },
+    {
+      "screen": "withdraw",
+      "state": "offline",
+      "url": "/withdraw?state=offline",
+      "file": "design/04-build/captures/withdraw--offline.png",
+      "viewport": "mobile",
+      "motion": "freeze"
+    }
+  ]
+}

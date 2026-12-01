@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "rv-82",
+  "phase": "after",
+  "screen": "job-detail",
+  "state": "as-scheduled",
+  "overlay": null,
+  "url": "/job-detail?state=as-scheduled",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:12a0f79010dd2680d631aa9284a9ae96d80113ea14b7564493d0643e7cfde8b4",
+  "measuredAt": "2026-11-12T02:42:24.935Z",
+  "screenshot": "design/04-build/evidence/rv-82--job-detail--as-scheduled--after.png",
+  "elements": [
+    {
+      "selector": ".b-vrow-text",
+      "index": 0,
+      "tag": "span.b-vrow-text",
+      "text": "주소 성남시 분당구 야탑동 45-6 야탑아파트 201동 702호",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 375,
+        "width": 294,
+        "height": 68
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 409
+          },
+          "rgb": "rgb(198, 199, 200)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 409
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.69
+      }
+    },
+    {
+      "selector": ".b-vrow-text",
+      "index": 1,
+      "tag": "span.b-vrow-text",
+      "text": "방문 날짜 11월 13일 금요일 오전 9시 ~ 12시",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 669,
+        "width": 294,
+        "height": 46
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".b-vrow-text",
+      "index": 2,
+      "tag": "span.b-vrow-text",
+      "text": "문 종류 여닫이문 1짝",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 824,
+        "width": 294,
+        "height": 46
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 847
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 847
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".b-vrow-text",
+      "index": 3,
+      "tag": "span.b-vrow-text",
+      "text": "문 크기 약 900×2100mm",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 884,
+        "width": 294,
+        "height": 46
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 907
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 907
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".b-vrow-text",
+      "index": 4,
+      "tag": "span.b-vrow-text",
+      "text": "요청 내용 문이 닫힐 때 아래쪽이 바닥에 끌려요",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 944,
+        "width": 294,
+        "height": 46
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 967
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 967
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".b-vrow-text",
+      "index": 5,
+      "tag": "span.b-vrow-text",
+      "text": "받는 돈 25,000원",
+      "disabled": false,
+      "rect": {
+        "x": 76,
+        "y": 1099,
+        "width": 294,
+        "height": 46
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 82,
+            "y": 1122
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 72,
+            "y": 1122
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

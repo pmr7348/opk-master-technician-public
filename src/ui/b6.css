@@ -1,0 +1,35 @@
+/* 6묶음(notices · support · chat · record-view · app-settings · withdraw · legal-doc) 보정 — 정본 시안 CSS 에 없는 것만. 모든 값은 SEED 토큰. */
+
+/* pv-109 화면별 불러오기 뼈대 — 실제 짜임(약관 글 · 말풍선 · 3열 사진)을 따른다 */
+.b6-skel { display: grid; gap: var(--seed-dimension-x4); padding: var(--seed-dimension-x3) var(--seed-dimension-x5) var(--seed-dimension-x4); }
+.b6-skel-note { margin: 0; }
+.b6-skel-block { display: grid; gap: var(--seed-dimension-x2); }
+.b6-skel-line { display: block; width: 100%; }
+.b6-skel-msgs { display: grid; gap: var(--seed-dimension-x3); }
+.b6-skel-msg { display: grid; justify-items: start; }
+.b6-skel-msg.is-mine { justify-items: end; }
+.b6-skel-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--seed-dimension-x2); }
+.b6-skel-cell { width: 100%; aspect-ratio: 1 / 1; }
+.b6-skel-rows { display: grid; gap: var(--seed-dimension-x3); }
+
+/* pv-117 전송 실패 — 노랑 칩(▲ 포함) + 다시 보내기 글자 버튼. 말풍선 선은 두르지 않는다 */
+.n-msg.is-fail .n-bubble { box-shadow: none; }
+
+/* pv-120 채팅 입력 안내 글자 — 좁은 화면에서 반쯤 잘리지 않고 말줄임으로 끝낸다 */
+.n-input-in { text-overflow: ellipsis; }
+.n-input-in::placeholder { text-overflow: ellipsis; }
+.n-quick { white-space: nowrap; }
+
+/* 채팅 상단 오른쪽 '고객에게 전화' 글자 버튼 */
+.n-chat-top .s-top-right { flex: none; }
+.n-chat-top .b-text-btn { padding-inline: var(--seed-dimension-x2); white-space: nowrap; }
+
+/* 설정 토글 줄 — 이름 · 설명 한 묶음, 토글은 묶음 세로 중앙 (정본 n-sw) */
+.n-sw .a-sw-t { flex: 1; }
+
+/* 고르는 줄 · 값 줄의 알약 오른쪽 정렬 */
+
+/* 사진 크게 보기 창 — 사진 · 제목 · 설명 + 가림 칩 */
+.b6-viewer img { background: var(--seed-color-bg-neutral-weak); }
+
+/* 기록 보기 사진 칸 — 칸 이름 줄 */

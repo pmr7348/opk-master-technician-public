@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-102",
+  "phase": "audit",
+  "screen": "measure-flow",
+  "state": "default",
+  "overlay": "consent-paper-dialog",
+  "url": "/measure-flow?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:45:18.625Z",
+  "screenshot": "design/04-build/evidence/rv-102--measure-flow--default--consent-paper-dialog--audit.png",
+  "elements": [
+    {
+      "selector": "[role=alertdialog] button, [role=dialog] button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "돌아가기",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 440.5,
+        "width": 82.8,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 468.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 468.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[role=alertdialog] button, [role=dialog] button",
+      "index": 1,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "종이로 동의 받기",
+      "disabled": false,
+      "rect": {
+        "x": 169.8,
+        "y": 440.5,
+        "width": 141.2,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(201, 72, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(201, 72, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 175.8,
+            "y": 468.5
+          },
+          "rgb": "rgb(201, 72, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 165.8,
+            "y": 468.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.75,
+        "surfaceOnBackdrop": 4.75,
+        "pixelSurfaceOnBackdrop": 4.75
+      }
+    }
+  ]
+}

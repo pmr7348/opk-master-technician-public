@@ -1,0 +1,336 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-31",
+  "phase": "audit",
+  "screen": "install-flow",
+  "state": "before-photos-incomplete",
+  "overlay": null,
+  "url": "/install-flow?state=before-photos-incomplete",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:07:10.554Z",
+  "screenshot": "design/04-build/evidence/fq-ui-31--install-flow--before-photos-incomplete--audit.png",
+  "elements": [
+    {
+      "selector": ".b-shot-media",
+      "index": 0,
+      "tag": "div.b-shot-media",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 142,
+        "width": 375.1,
+        "height": 211
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.b-shot-media",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.b-shot.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 247.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 247.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "img.b-guide-img",
+      "index": 0,
+      "tag": "img.b-guide-img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": -2.5,
+        "y": 129.3,
+        "width": 420.1,
+        "height": 236.3
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.b-guide-img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.b-shot.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 3.5,
+            "y": 247.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421.6,
+            "y": 247.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "img.b-guide-img",
+      "index": 1,
+      "tag": "img.b-guide-img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": -2.5,
+        "y": 129.3,
+        "width": 420.1,
+        "height": 236.3
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.b-guide-img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.b-shot.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 3.5,
+            "y": 247.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421.6,
+            "y": 247.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "img.b-guide-img",
+      "index": 2,
+      "tag": "img.b-guide-img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": -2.5,
+        "y": 129.3,
+        "width": 420.1,
+        "height": 236.3
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.b-guide-img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.b-shot.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 3.5,
+            "y": 247.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421.6,
+            "y": 247.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "img.b-guide-img",
+      "index": 3,
+      "tag": "img.b-guide-img.is-on",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": -2.5,
+        "y": 129.3,
+        "width": 420.1,
+        "height": 236.3
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.b-guide-img.is-on",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.b-shot.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 3.5,
+            "y": 247.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421.6,
+            "y": 247.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "img.b-guide-img",
+      "index": 4,
+      "tag": "img.b-guide-img",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": -2.5,
+        "y": 129.3,
+        "width": 420.1,
+        "height": 236.3
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.b-guide-img",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "section.b-shot.b-in"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 3.5,
+            "y": 247.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 421.6,
+            "y": 247.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".b-shot",
+      "index": 0,
+      "tag": "section.b-shot.b-in",
+      "text": "다음 차례 · 천장 문틀 위가 가운데 오게 올려다봐요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 142,
+        "width": 350,
+        "height": 285
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 284.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 284.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r20-rv135",
+  "phase": "audit",
+  "screen": "job-detail",
+  "state": "company-install-offer",
+  "overlay": "notify-manager-toast",
+  "url": "/job-detail?state=company-install-offer",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:a8e92c3ebb307afcea75d4a89d817143cc227128700607d283232236b2d6ea77",
+  "measuredAt": "2026-11-13T04:26:04.650Z",
+  "screenshot": "design/04-build/evidence/r20-rv135--job-detail--company-install-offer--notify-manager-toast--audit.png",
+  "elements": [
+    {
+      "selector": ".b-bar",
+      "index": 0,
+      "tag": "footer.b-bar.is-raised",
+      "text": "대신 수락하고 날짜 고르기 관리자에게 알리기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 696,
+        "width": 390,
+        "height": 148
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 770
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 770
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

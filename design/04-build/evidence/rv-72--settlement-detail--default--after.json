@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-72",
+  "phase": "after",
+  "screen": "settlement-detail",
+  "state": "default",
+  "overlay": null,
+  "url": "/settlement-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:b120a9305a8ba64e4d3c612e1b4cfe0037eb5374b438c9ab834ceebf5535c356",
+  "measuredAt": "2026-11-12T01:10:29.074Z",
+  "screenshot": "design/04-build/evidence/rv-72--settlement-detail--default--after.png",
+  "elements": [
+    {
+      "selector": ".s-who",
+      "index": 0,
+      "tag": "p.s-who",
+      "text": "시공 · 정자동 · 11월 8일 지급 예정",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 68,
+        "width": 350,
+        "height": 32
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 84
+          },
+          "rgb": "rgb(255, 220, 201)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 84
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    }
+  ]
+}

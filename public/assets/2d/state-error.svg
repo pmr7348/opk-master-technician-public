@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 168" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img"><title>연결에 문제가 있어요</title>
+<rect width="280" height="168" rx="20" fill="#EEF8EC"/>
+<ellipse cx="140" cy="146" rx="90" ry="8" fill="#DDF0D9"/>
+<path d="M92 112a26 26 0 0 1 4-51 38 38 0 0 1 72-8 32 32 0 0 1 20 59z" fill="#FFFFFF" stroke="#3D4143" stroke-width="6"/>
+<path d="M140 74v22" stroke="#2B8024" stroke-width="8"/>
+<circle cx="140" cy="111" r="4.500" fill="#2B8024"/>
+</svg>

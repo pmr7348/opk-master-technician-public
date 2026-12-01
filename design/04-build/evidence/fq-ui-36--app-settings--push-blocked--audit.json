@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-36",
+  "phase": "audit",
+  "screen": "app-settings",
+  "state": "push-blocked",
+  "overlay": null,
+  "url": "/app-settings?state=push-blocked",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:07:57.026Z",
+  "screenshot": "design/04-build/evidence/fq-ui-36--app-settings--push-blocked--audit.png",
+  "elements": [
+    {
+      "selector": "button:has-text('알림 설정 열기')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandOutline",
+      "text": "알림 설정 열기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 122,
+        "width": 350,
+        "height": 56
+      },
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "color": "rgb(201, 72, 15)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 150
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 150
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.75,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "script": "check-audit-output-preview",
+  "gate": "P3 audit preview",
+  "verdict": "FAIL",
+  "exitCode": 1,
+  "passed": 1,
+  "total": 4,
+  "failed": [
+    {
+      "label": "판정 파일 design/05-review/preview-review.md",
+      "errors": [
+        "없음 — ux-auditor 가 판정 파일을 쓰지 않고 끝남 (검수 미완료)"
+      ]
+    },
+    {
+      "label": "이번 실행에서 갱신",
+      "errors": [
+        "검사할 수 없음 — 판정 파일 없음"
+      ]
+    },
+    {
+      "label": "판정 줄",
+      "errors": [
+        "검사할 수 없음 — 판정 파일 없음"
+      ]
+    }
+  ],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-10T15:35:42+09:00"
+}

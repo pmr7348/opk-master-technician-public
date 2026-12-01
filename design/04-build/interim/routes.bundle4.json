@@ -1,0 +1,418 @@
+{
+  "baseUrl": "http://localhost:5331",
+  "routes": [
+    {
+      "screen": "onboarding",
+      "state": "default",
+      "url": "/onboarding?state=default",
+      "scenario": "onboarding.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "step-2",
+      "url": "/onboarding?state=step-2",
+      "scenario": "onboarding.step-2",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "step-3",
+      "url": "/onboarding?state=step-3",
+      "scenario": "onboarding.step-3",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "splash",
+      "url": "/login?state=splash",
+      "scenario": "login.splash",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "default",
+      "url": "/login?state=default",
+      "scenario": "login.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "login-help-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "login-help-button"
+              }
+            ],
+            "waitFor": "login-help-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "code-sent",
+      "url": "/login?state=code-sent",
+      "scenario": "login.code-sent",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "resend-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "resend-code-button"
+              }
+            ],
+            "waitFor": "resend-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "login",
+      "state": "code-failed",
+      "url": "/login?state=code-failed",
+      "scenario": "login.code-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "not-registered",
+      "url": "/login?state=not-registered",
+      "scenario": "login.not-registered",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "loading",
+      "url": "/login?state=loading",
+      "scenario": "login.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "error",
+      "url": "/login?state=error",
+      "scenario": "login.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login",
+      "state": "offline",
+      "url": "/login?state=offline",
+      "scenario": "login.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "terms",
+      "url": "/signup-review?state=terms",
+      "scenario": "signup-review.terms",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "default",
+      "url": "/signup-review?state=default",
+      "scenario": "signup-review.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "business",
+      "url": "/signup-review?state=business",
+      "scenario": "signup-review.business",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "upload-business-doc-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "verifying",
+      "url": "/signup-review?state=verifying",
+      "scenario": "signup-review.verifying",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "verify-failed",
+      "url": "/signup-review?state=verify-failed",
+      "scenario": "signup-review.verify-failed",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "reupload-doc-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "training",
+      "url": "/signup-review?state=training",
+      "scenario": "signup-review.training",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "upload-training-doc-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "account",
+      "url": "/signup-review?state=account",
+      "scenario": "signup-review.account",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "bank-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "bank-select-button"
+              }
+            ],
+            "waitFor": "bank-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "company-member",
+      "url": "/signup-review?state=company-member",
+      "scenario": "signup-review.company-member",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "region",
+      "url": "/signup-review?state=region",
+      "scenario": "signup-review.region",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "region-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "region-select-button"
+              }
+            ],
+            "waitFor": "region-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "confirm",
+      "url": "/signup-review?state=confirm",
+      "scenario": "signup-review.confirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "reviewing",
+      "url": "/signup-review?state=reviewing",
+      "scenario": "signup-review.reviewing",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "needs-fix",
+      "url": "/signup-review?state=needs-fix",
+      "scenario": "signup-review.needs-fix",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "upload-source-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "resubmit-upload-button"
+              }
+            ],
+            "waitFor": "upload-source-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "signup-review",
+      "state": "rejected",
+      "url": "/signup-review?state=rejected",
+      "scenario": "signup-review.rejected",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "approved",
+      "url": "/signup-review?state=approved",
+      "scenario": "signup-review.approved",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "loading",
+      "url": "/signup-review?state=loading",
+      "scenario": "signup-review.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "error",
+      "url": "/signup-review?state=error",
+      "scenario": "signup-review.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "signup-review",
+      "state": "offline",
+      "url": "/signup-review?state=offline",
+      "scenario": "signup-review.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "permission-guide",
+      "state": "default",
+      "url": "/permission-guide?state=default",
+      "scenario": "permission-guide.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "skip-warning-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "skip-permission-button"
+              }
+            ],
+            "waitFor": "skip-warning-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "permission-guide",
+      "state": "denied",
+      "url": "/permission-guide?state=denied",
+      "scenario": "permission-guide.denied",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "skip-warning-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "skip-permission-button"
+              }
+            ],
+            "waitFor": "skip-warning-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "app-gate",
+      "state": "default",
+      "url": "/app-gate?state=default",
+      "scenario": "app-gate.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "maintenance",
+      "url": "/app-gate?state=maintenance",
+      "scenario": "app-gate.maintenance",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "session-expired",
+      "url": "/app-gate?state=session-expired",
+      "scenario": "app-gate.session-expired",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "app-gate",
+      "state": "account-suspended",
+      "url": "/app-gate?state=account-suspended",
+      "scenario": "app-gate.account-suspended",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "call-ops-popover",
+          "kind": "popover",
+          "open": {
+            "steps": [
+              {
+                "click": "call-ops-button"
+              }
+            ],
+            "waitFor": "call-ops-popover"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "app-gate",
+      "state": "terms-update",
+      "url": "/app-gate?state=terms-update",
+      "scenario": "app-gate.terms-update",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "terms-decline-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "terms-decline-button"
+              }
+            ],
+            "waitFor": "terms-decline-dialog"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+ "base": "http://localhost:5331",
+ "flows": {
+  "F0": {
+   "pass": true,
+   "end": "permission-guide.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F1": {
+   "pass": true,
+   "end": "job-detail.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F1-b": {
+   "pass": true,
+   "end": "offer-preview.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F2": {
+   "pass": true,
+   "end": "measure-flow.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F3": {
+   "pass": true,
+   "end": "job-detail.quote-waiting",
+   "pageErrors": [],
+   "log": []
+  },
+  "F3-b": {
+   "pass": true,
+   "end": "measure-flow.measure-stopped",
+   "pageErrors": [],
+   "log": []
+  },
+  "F4": {
+   "pass": true,
+   "end": "job-detail.install-offer-expired",
+   "pageErrors": [],
+   "log": []
+  },
+  "F5": {
+   "pass": true,
+   "end": "job-detail.confirm-waiting",
+   "pageErrors": [],
+   "log": []
+  },
+  "F5-b": {
+   "pass": true,
+   "end": "install-flow.install-stopped",
+   "pageErrors": [],
+   "log": []
+  },
+  "F6": {
+   "pass": true,
+   "end": "home.pre-approval",
+   "pageErrors": [],
+   "log": []
+  },
+  "F7": {
+   "pass": true,
+   "end": "support.inquiry-form",
+   "pageErrors": [],
+   "log": []
+  },
+  "F8": {
+   "pass": true,
+   "end": "install-flow.as-before-photos",
+   "pageErrors": [],
+   "log": []
+  },
+  "F9": {
+   "pass": true,
+   "end": "my-page.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F10": {
+   "pass": true,
+   "end": "job-detail.arrival-day",
+   "pageErrors": [],
+   "log": []
+  },
+  "F11": {
+   "pass": true,
+   "end": "job-detail.abandoned",
+   "pageErrors": [],
+   "log": []
+  },
+  "F12": {
+   "pass": true,
+   "end": "job-detail.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F13": {
+   "pass": true,
+   "end": "support.inquiry-form",
+   "pageErrors": [],
+   "log": []
+  },
+  "F14": {
+   "pass": true,
+   "end": "withdraw.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F15": {
+   "pass": true,
+   "end": "support.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F16": {
+   "pass": true,
+   "end": "record-view.default",
+   "pageErrors": [],
+   "log": []
+  },
+  "F17": {
+   "pass": true,
+   "end": "offer-preview.offline",
+   "pageErrors": [],
+   "log": []
+  },
+  "F18": {
+   "pass": true,
+   "end": "home.default",
+   "pageErrors": [],
+   "log": []
+  }
+ },
+ "summary": {
+  "total": 22,
+  "pass": 22,
+  "fail": []
+ }
+}

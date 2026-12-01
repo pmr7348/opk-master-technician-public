@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "fq-ui-10",
+  "phase": "audit",
+  "screen": "activity-settings",
+  "state": "error",
+  "overlay": null,
+  "url": "/activity-settings?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:0f3a58d51757164950c48194faac4fdb0dfc9c3e4e8fe4e466d18119f792f6ad",
+  "measuredAt": "2026-11-11T08:06:58.727Z",
+  "screenshot": "design/04-build/evidence/fq-ui-10--activity-settings--error--audit.png",
+  "elements": [
+    {
+      "selector": "text=설정을 불러오지 못했어요",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "설정을 불러오지 못했어요",
+      "disabled": false,
+      "rect": {
+        "x": 89.6,
+        "y": 424,
+        "width": 210.7,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 95.6,
+            "y": 439
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 85.6,
+            "y": 439
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

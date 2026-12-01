@@ -1,0 +1,129 @@
+/* QA 3단계 (모션 · UI/GUI 디테일) — 전체 점검 ④ 지적 중 CSS 로 정리되는 것. 값은 모두 SEED 토큰.
+   앞 파일들(app · b · s2 · s3 · tune · seed-fit)이 정한 것을 이 파일이 마지막에 한 번 더 맞춘다 — 같은 선택자는 이 파일이 이긴다 */
+
+/* ───────── fq-ui-10 · 09 상태 화면 공통 틀 ─────────
+   그림 칸 160 · 위 여백 64 · 위쪽 정렬로 모든 상태 화면(오류 · 대기 · 막힘 · 거절 · 완료)의 제목이 스크롤 영역 위에서 같은 거리에 놓인다.
+   (그림이 120 · 160 · 스피너 48 로 달라도 칸이 160 이라 제목 위치가 안 변한다. 배지가 그림과 제목 사이에 끼는 화면은 위 여백을 배지 높이만큼 덜어 낸다) */
+.b-screen .b-scroll > :is(.s-empty, .k-pend, .a-ok, .i-wait, .t-done-hero, .b-lead.t-done-hero) {
+  align-content: start; justify-content: stretch; gap: var(--seed-dimension-x2);
+  padding-bottom: var(--seed-dimension-x6);
+}
+/* 위 여백 기준값 64 — 그림 칸이 그림과 제목 사이 배지가 끼는 화면(.s3-status · .t-done-hero)은 배지 높이(+간격)만큼 덜어 제목 위치를 맞춘다. 위 상단 줄이 없는 화면(앱 막힘 · 문의 접수 · 탈퇴 완료)은 상단 줄 높이 56 을 더한다. 낮은 화면(≤ 700)은 기준 32 */
+.b-screen .b-scroll > :is(.s-empty, .k-pend, .a-ok, .i-wait, .t-done-hero, .b-lead.t-done-hero) { padding-top: var(--seed-dimension-x16); }
+.b-screen .b-scroll > .s3-status:has(> .k-badge) { padding-top: calc(var(--seed-dimension-x16) - var(--seed-dimension-x10)); }
+.b-screen .b-scroll > .t-done-hero:has(> .k-badge) { padding-top: calc(var(--seed-dimension-x16) - var(--seed-dimension-x9)); }
+.b-screen:has(> .b-scroll:first-child) .b-scroll > :is(.s-empty, .k-pend, .a-ok, .i-wait, .t-done-hero) { padding-top: calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)); }
+.b-screen:has(> .b-scroll:first-child) .b-scroll > .s3-status:has(> .k-badge) { padding-top: calc(calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)) - var(--seed-dimension-x10)); }
+.b-screen:has(> .b-scroll:first-child) .b-scroll > .t-done-hero:has(> .k-badge) { padding-top: calc(calc(var(--seed-dimension-x16) + var(--seed-dimension-x14)) - var(--seed-dimension-x9)); }
+.b-screen .b-scroll > :is(.s-empty, .k-pend, .a-ok, .i-wait, .t-done-hero) > :is(img, .i-spin):first-child {
+  box-sizing: border-box; flex: none; width: calc(var(--seed-dimension-x16) * 2.5); height: calc(var(--seed-dimension-x16) * 2.5); margin: 0; object-fit: contain;
+}
+.b-screen .b-scroll > .i-wait > .i-spin:first-child { width: var(--seed-dimension-x12); height: var(--seed-dimension-x12); margin: var(--seed-dimension-x14) 0; }
+@media (max-height: 700px) {
+  .b-screen .b-scroll > :is(.s-empty, .k-pend, .a-ok, .i-wait, .t-done-hero, .b-lead.t-done-hero) { padding-top: var(--seed-dimension-x8); }
+  .b-screen .b-scroll > .s3-status:has(> .k-badge) { padding-top: calc(var(--seed-dimension-x8) - var(--seed-dimension-x10)); }
+  .b-screen .b-scroll > .t-done-hero:has(> .k-badge) { padding-top: calc(var(--seed-dimension-x8) - var(--seed-dimension-x9)); }
+  .b-screen:has(> .b-scroll:first-child) .b-scroll > :is(.s-empty, .k-pend, .a-ok, .i-wait, .t-done-hero) { padding-top: calc(var(--seed-dimension-x8) + var(--seed-dimension-x14)); }
+  .b-screen:has(> .b-scroll:first-child) .b-scroll > .s3-status:has(> .k-badge) { padding-top: calc(calc(var(--seed-dimension-x8) + var(--seed-dimension-x14)) - var(--seed-dimension-x10)); }
+  .b-screen:has(> .b-scroll:first-child) .b-scroll > .t-done-hero:has(> .k-badge) { padding-top: calc(calc(var(--seed-dimension-x8) + var(--seed-dimension-x14)) - var(--seed-dimension-x9)); }
+}
+
+/* ───────── fq-ui-20 · 심사 단계 세로 타임라인 (src/ui/steps.tsx) ───────── */
+.k-steps { list-style: none; margin: 0; padding: 0; display: grid; width: 100%; text-align: left; }
+.k-steps li { position: relative; display: flex; align-items: center; gap: var(--seed-dimension-x3); min-height: var(--seed-dimension-x14); }
+.k-steps li:not(:last-child)::before { content: ""; position: absolute; left: calc(var(--seed-dimension-x3) - var(--seed-dimension-x0_5) / 2); top: calc(50% + var(--seed-dimension-x3)); height: calc(100% - var(--seed-dimension-x6)); width: var(--seed-dimension-x0_5); background: var(--seed-color-palette-gray-300); border-radius: var(--seed-radius-full); }
+.k-steps li.is-done:not(:last-child)::before { background: var(--seed-color-palette-green-600); }
+.k-step-dot { position: relative; z-index: 1; flex: none; display: grid; place-items: center; width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-layer-default); box-shadow: inset 0 0 0 calc(var(--seed-dimension-x0_5) * 0.75) var(--seed-color-palette-gray-700); color: var(--seed-color-palette-gray-700); }
+.k-steps .is-done .k-step-dot { background: var(--seed-color-palette-green-600); box-shadow: none; color: var(--seed-color-palette-static-white); }
+.k-steps .is-cur .k-step-dot { background: var(--seed-color-palette-carrot-600); box-shadow: 0 0 0 var(--seed-dimension-x1) var(--seed-color-palette-carrot-100); color: var(--seed-color-palette-static-white); }
+.k-step-dot svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); stroke-width: 3; }
+.k-step-dot .seed-text { line-height: 1; }
+.k-step-state { margin-left: auto; flex: none; }
+.s3-steps { margin-top: var(--seed-dimension-x4); }
+
+/* ───────── fq-ui-19 · 줄바꿈 — 한국어 낱말 중간에서 꺾이지 않게 · 마지막 낱말 하나만 외톨이가 되지 않게 ───────── */
+.seed-text, .seed-dialog__title, .seed-dialog__description, .seed-page-banner__description, .seed-page-banner__title { word-break: keep-all; overflow-wrap: break-word; }
+p.seed-text { text-wrap: balance; } /* 한두 낱말만 다음 줄로 넘어가지 않게 줄 길이를 고르게 (Chrome 은 6줄까지, 그 위는 pretty 처럼) */
+span.seed-text:not(.num) { text-wrap: pretty; }
+h1.seed-text, h2.seed-text, h3.seed-text, .s-empty-h { text-wrap: balance; }
+[role="alertdialog"] .seed-text, [role="dialog"] .seed-text { word-break: keep-all; text-wrap: pretty; }
+[role="alertdialog"] h2.seed-text, [role="dialog"] h2.seed-text { text-wrap: balance; }
+
+/* ───────── fq-ui-31 · 촬영 안내 그림 — 카드 폭 안에서 가운데 · 높이 상한 240 (600 이상 폭에서도 목록이 첫 화면 밖으로 안 밀린다) ───────── */
+.b-shot-media { width: 100%; max-height: calc(var(--seed-dimension-x16) * 3.75); }
+.b-guide-img { object-position: center; }
+
+/* ───────── fq-ui-15 · 날짜 칩 줄 — 화면 끝까지 이어져 '넘길 수 있음'이 보인다 (첫 칩은 왼쪽 20 그대로) ───────── */
+.a-pick-chips { margin-inline: calc(var(--seed-dimension-x5) * -1); padding-inline: var(--seed-dimension-x5); scroll-padding-inline: var(--seed-dimension-x5); }
+
+/* ───────── fq-ui-16 · 한 줄 안내(소속 기업 · 점검비) 앞 그림 — 같은 화면 목록 줄 타일과 같은 44, 글자 시작선 x 76 ───────── */
+.m-co, .i-pay { gap: var(--seed-dimension-x3); }
+.m-co img, .i-pay img { width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); margin: 0; flex: none; }
+
+/* ───────── fq-ui-18 · 가는 곳 안내 문장도 글자 시작선 x 76 ───────── */
+.jd-face-note { padding-left: calc(calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)) + var(--seed-dimension-x3)); }
+
+/* ───────── fq-ui-21 · 날짜는 한 줄 고정 — 줄 안쪽 폭이 모자라면 칩이 아래 줄로 내려간다 ───────── */
+.k-pick-text > .seed-text:first-child { white-space: nowrap; }
+label.k-pick:has(> .k-badge) { flex-wrap: wrap; }
+label.k-pick:has(> .k-badge) > .k-badge { margin-left: auto; }
+
+/* ───────── fq-ui-24 · 알림 줄 오른쪽 — 꺾쇠(가운데) 하나 + 더보기(오른쪽 아래), 안 읽음 점은 제목 앞 8px ───────── */
+.n-title { display: flex; align-items: center; gap: var(--seed-dimension-x2); }
+.n-dot { width: var(--seed-dimension-x2); height: var(--seed-dimension-x2); background: var(--seed-color-palette-carrot-600); }
+.n-more { top: auto; bottom: 0; right: 0; place-items: center end; }
+.n-more svg { margin-right: 0; }
+
+/* ───────── fq-ui-38 · 영수증 면과 그 아래 버튼 사이 12 ───────── */
+.jd-face + .jd-gap { margin-top: var(--seed-dimension-x3); }
+
+/* ───────── fq-ui-05 · 화면 이동 첫 프레임 — 회색 바탕이 번쩍이지 않게 시작 바탕을 고정 ───────── */
+html[data-nav] { background: var(--seed-color-bg-layer-default); }
+html[data-nav="modal"] { background: var(--seed-color-palette-gray-1000); }
+
+/* ───────── fq-ui-33 · 가입 시작 — 그림 96 가운데, 칩은 제목 아래 줄, 단계 줄 시작 표시는 번호 원 하나 ───────── */
+.s3-intro { display: grid; justify-items: center; justify-content: center; padding: var(--seed-dimension-x6) var(--seed-dimension-x5) 0; }
+.s3-intro img { width: calc(var(--seed-dimension-x16) * 1.5); height: calc(var(--seed-dimension-x16) * 1.5); }
+.s3-intro-chip { margin: 0; padding: 0 var(--seed-dimension-x5) var(--seed-dimension-x2); display: flex; }
+
+/* ───────── fq-ui-30 · 제약 · 안내 한 줄 = 회색 상자 하나(안쪽 16 · r5) + 아이콘 20 (읽기만 · 채팅 종료 · 앱 설정 · 문의 사진 안내) ───────── */
+.n-note, .n-note.is-gate { align-items: flex-start; gap: var(--seed-dimension-x3); margin: var(--seed-dimension-x2) var(--seed-dimension-x5); padding: var(--seed-dimension-x4); border-radius: var(--seed-radius-r5); background: var(--seed-color-bg-neutral-weak); }
+.n-note svg { flex: none; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); margin-top: var(--seed-dimension-x0_5); color: var(--seed-color-fg-neutral-muted); }
+.m-gauge-head { gap: var(--seed-dimension-x3); }
+.m-gauge-head > svg { flex: none; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); color: var(--seed-color-fg-neutral-muted); }
+
+/* ───────── fq-ui-23 · 24 안 읽음 점 — 제목 앞 8px 원 · 흰 바탕 4.75:1 (#C9480F) ───────── */
+.n-unread { background: var(--seed-color-palette-carrot-600); }
+.s3-pick .s-row { min-height: var(--seed-dimension-x14); }
+
+/* ───────── fq-seed-16 · 분절 진행 막대 한 벌 (SegmentBar) — 높이 8 · 칸 사이 4 · 채움 그린 · 남은 칸 진한 회색(DR-42) ───────── */
+.seg-bar { display: flex; gap: var(--seed-dimension-x1); }
+.seg-bar i { position: relative; flex: 1 1 0; min-width: 0; height: var(--seed-dimension-x2); border-radius: var(--seed-radius-full); background: var(--seed-color-palette-gray-600); overflow: hidden; }
+.seg-bar i.on::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--seed-color-palette-green-700); }
+
+/* ───────── fq-ui-34 · 확인 창 버튼 — 한 줄에 들어가면 두 버튼 같은 폭, 안 들어가면 세로로 쌓기(주 버튼이 위) ───────── */
+div.k-dlg-btns { display: flex; flex-direction: row; flex-wrap: wrap-reverse; gap: var(--seed-dimension-x2); }
+div.k-dlg-btns > * { flex: 1 1 0; min-width: max-content; padding-inline: var(--seed-dimension-x3); }
+
+.seed-dialog__description, .seed-dialog__title { text-wrap: balance; }
+
+/* 촬영 안내 그림 확대 없음 — 카드 폭 안에 contain (fq-ui-31) */
+.b-guide-img { transform: none; }
+
+/* ───────── fq-ui-35 · 안 고른 체크 칸 — 바탕과 3:1 이상 (회색 선 gray-700 1px · gray-600 은 1:2.1 이라 모자람) ───────── */
+label.k-check div.seed-checkmark__root.seed-checkmark__root:not([data-checked]):not([data-indeterminate]) { border-color: var(--seed-color-palette-gray-700); }
+.k-pick .seed-radiomark__root:not([data-checked]) { border-color: var(--seed-color-palette-gray-700); }
+
+/* ───────── 확인 창 딤 · 위치도 시트와 같은 층(DR-67: 딤 30 · 창 31) — 하단 고정 영역(z 1) · 상단 줄(z 2)까지 덮는다 ───────── */
+.seed-dialog__backdrop { position: fixed; inset: 0; z-index: 30; }
+.seed-dialog__positioner { z-index: 31; }
+
+/* 로그인 약관 안내 — 이용약관 · 개인정보 처리방침 두 링크(글자 아래 밑줄) */
+.s3-legal-link { display: inline; padding: 0; border: 0; background: transparent; text-decoration: underline; text-underline-offset: var(--seed-dimension-x0_5); cursor: pointer; }
+.s3-legal-link .seed-text { text-decoration: inherit; }
+.jd-face-note.jd-date-note { padding-left: 0; }
+
+/* rv-50 · 보완 이유 묶음 — 다른 섹션과 같은 좌우 20 여백선(x5) 안에 둔다 */
+.n-qa.n-reject.n-fix-pad { width: auto; margin: var(--seed-dimension-x2) var(--seed-dimension-x5) 0; }
+/* rv-64 · 탭 이름 뒤 개수 — SEED 탭 안이 flex 라 공백이 사라지므로 왼쪽 간격을 둔다 */
+.s-tab-n { margin-left: var(--seed-dimension-x1); }

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "r20-rv135",
+  "phase": "audit",
+  "screen": "offer-preview",
+  "state": "default",
+  "overlay": null,
+  "url": "/offer-preview?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:a8e92c3ebb307afcea75d4a89d817143cc227128700607d283232236b2d6ea77",
+  "measuredAt": "2026-11-13T04:25:51.295Z",
+  "screenshot": "design/04-build/evidence/r20-rv135--offer-preview--default--audit.png",
+  "elements": [
+    {
+      "selector": ".b-bar",
+      "index": 0,
+      "tag": "footer.b-bar.is-raised",
+      "text": "수락하고 방문 날짜 고르기 다른 날짜를 제안할게요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 696,
+        "width": 390,
+        "height": 148
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.b-cta-label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 770
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 770
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

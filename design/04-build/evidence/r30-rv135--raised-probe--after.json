@@ -1,0 +1,736 @@
+{
+ "rows": [
+  {
+   "key": "offer-preview.accepting",
+   "raised": true,
+   "remain": 652
+  },
+  {
+   "key": "offer-preview.offline",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 738,
+   "scrollTop": 0
+  },
+  {
+   "key": "job-detail.measuring",
+   "raised": true,
+   "remain": 601
+  },
+  {
+   "key": "job-detail.quote-expired",
+   "raised": true,
+   "remain": 471
+  },
+  {
+   "key": "job-detail.submit-failed",
+   "raised": true,
+   "remain": 619
+  },
+  {
+   "key": "job-detail.submit-reconfirm",
+   "raised": true,
+   "remain": 653
+  },
+  {
+   "key": "job-detail.submit-cancelled",
+   "raised": true,
+   "remain": 306
+  },
+  {
+   "key": "job-detail.install-offer-expired",
+   "raised": true,
+   "remain": 296
+  },
+  {
+   "key": "job-detail.installing",
+   "raised": true,
+   "remain": 601
+  },
+  {
+   "key": "job-detail.install-submit-failed",
+   "raised": true,
+   "remain": 619
+  },
+  {
+   "key": "job-detail.install-submit-cancelled",
+   "raised": true,
+   "remain": 284
+  },
+  {
+   "key": "job-detail.done",
+   "raised": true,
+   "remain": 633
+  },
+  {
+   "key": "job-detail.company-done",
+   "raised": true,
+   "remain": 434
+  },
+  {
+   "key": "job-detail.as-in-progress",
+   "raised": true,
+   "remain": 601
+  },
+  {
+   "key": "job-detail.as-submit-failed",
+   "raised": true,
+   "remain": 619
+  },
+  {
+   "key": "job-detail.as-submit-cancelled",
+   "raised": true,
+   "remain": 284
+  },
+  {
+   "key": "job-detail.as-done",
+   "raised": true,
+   "remain": 633
+  },
+  {
+   "key": "job-detail.as-done-warranty",
+   "raised": true,
+   "remain": 434
+  },
+  {
+   "key": "job-detail.company-as-done",
+   "raised": true,
+   "remain": 434
+  },
+  {
+   "key": "job-detail.flag-dispute",
+   "raised": true,
+   "remain": 639
+  },
+  {
+   "key": "job-detail.flag-ops-check",
+   "raised": true,
+   "remain": 639
+  },
+  {
+   "key": "job-detail.flag-consent-refused",
+   "raised": true,
+   "remain": 639
+  },
+  {
+   "key": "job-detail.cancelled",
+   "raised": true,
+   "remain": 296
+  },
+  {
+   "key": "job-detail.offline-measuring",
+   "raised": true,
+   "remain": 643
+  },
+  {
+   "key": "job-detail.offline-installing",
+   "raised": true,
+   "remain": 643
+  },
+  {
+   "key": "job-detail.offline-as-in-progress",
+   "raised": true,
+   "remain": 643
+  },
+  {
+   "key": "measure-flow.photos",
+   "raised": true,
+   "remain": 126
+  },
+  {
+   "key": "measure-flow.photos-incomplete",
+   "raised": true,
+   "remain": 220
+  },
+  {
+   "key": "measure-flow.photos-partial",
+   "raised": true,
+   "remain": 150
+  },
+  {
+   "key": "install-flow.written-record",
+   "raised": true,
+   "remain": 30
+  },
+  {
+   "key": "install-flow.before-photos-partial",
+   "raised": true,
+   "remain": 128
+  },
+  {
+   "key": "install-flow.after-photos-partial",
+   "raised": true,
+   "remain": 60
+  },
+  {
+   "key": "install-flow.before-photos",
+   "raised": true,
+   "remain": 126
+  },
+  {
+   "key": "install-flow.before-photos-incomplete",
+   "raised": true,
+   "remain": 220
+  },
+  {
+   "key": "install-flow.before-photos-guide",
+   "raised": true,
+   "remain": 250
+  },
+  {
+   "key": "install-flow.after-photos",
+   "raised": true,
+   "remain": 36
+  },
+  {
+   "key": "install-flow.after-photos-incomplete",
+   "raised": true,
+   "remain": 152
+  },
+  {
+   "key": "settlement-detail.paid",
+   "raised": true,
+   "remain": 110
+  },
+  {
+   "key": "settlement-detail.on-hold",
+   "raised": true,
+   "remain": 150
+  },
+  {
+   "key": "settlement-detail.offline",
+   "raised": true,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "1",
+   "afterOpacity": "1",
+   "remain": 202,
+   "scrollTop": 0
+  },
+  {
+   "key": "signup-review.default",
+   "raised": true,
+   "remain": 69
+  }
+ ],
+ "none": [
+  {
+   "key": "offer-preview.loading",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.success",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.fail-taken",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.fail-limit",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.fail-resting",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.fail-region",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.fail-skill",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "offer-preview.expired",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.consent-agreed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.consent-partial",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.consent-refused",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.site-check-incomplete",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.dimensions-incomplete",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.written-record",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.submit-confirm",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.submit-reconfirm",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.submitted",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.submit-queued",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.measure-stopped",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.offline",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "measure-flow.offline-submit",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.consent-agreed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.consent-partial",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.consent-refused",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.product-damage",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.damage-hold",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.install-stopped",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.video",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.submit-confirm",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.submitted",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.submit-queued",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-written-record",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-symptom-note",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-before-photos",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-note",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-after-photos",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-photos-incomplete",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-photos-partial",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-hold",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-submit-confirm",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-submitted",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-offline-submit",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.as-submit-queued",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.offline",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "install-flow.offline-submit",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "opk-camera.error",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "opk-camera.locked",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "opk-camera.storage-full",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "opk-camera.mask-failed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "settlement-detail.company",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "onboarding.default",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "onboarding.step-2",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "onboarding.step-3",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "login.code-failed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "login.not-registered",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "login.offline",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.terms",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.company-member",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.confirm",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.reviewing",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.rejected",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.approved",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "signup-review.offline",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "app-gate.default",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "app-gate.maintenance",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "app-gate.session-expired",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "training.offline",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "training.needs-fix",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "training.apply-done",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "issue-report.as-accepting",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "issue-report.as-accepted",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "issue-report.as-fail-taken",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "issue-report.opinion-submitted",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "activity-settings.account-identity",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "activity-settings.account-verifying",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "activity-settings.account-verify-failed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "legal-doc.default",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "legal-doc.offline",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "notices.notice-detail",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "support.inquiry-submitted",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "support.inquiry-detail",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "chat.send-failed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "chat.closed",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "withdraw.blocked",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "withdraw.blocked-settlement",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  },
+  {
+   "key": "withdraw.done",
+   "remain": 0,
+   "boxShadow": "rgba(0, 0, 0, 0.063) 0px -1px 0px 0px",
+   "beforeOpacity": "0"
+  }
+ ],
+ "bottom": null
+}

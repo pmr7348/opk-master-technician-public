@@ -1,0 +1,10 @@
+import { nb, joinDateTime, splitSeconds, NBSP } from "./format.ts";
+const eq = (a, b, n) => console.log(JSON.stringify(a) === JSON.stringify(b) ? "ok  " : "FAIL", n, JSON.stringify(a));
+eq(nb("오전 10시"), `오전${NBSP}10시`, "nb");
+eq(joinDateTime("11월 14일 금요일", "오전 10시"), `11월 14일 금요일 오전${NBSP}10시`, "dateTime");
+eq(splitSeconds(872), { h: 0, m: 14, s: 32 }, "872s");
+eq(splitSeconds(60), { h: 0, m: 1, s: 0 }, "60s");
+eq(splitSeconds(45), { h: 0, m: 0, s: 45 }, "45s");
+eq(splitSeconds(3725), { h: 1, m: 2, s: 5 }, "3725s");
+eq(splitSeconds(-3), { h: 0, m: 0, s: 0 }, "neg");
+eq(splitSeconds(179.9), { h: 0, m: 2, s: 59 }, "179.9");

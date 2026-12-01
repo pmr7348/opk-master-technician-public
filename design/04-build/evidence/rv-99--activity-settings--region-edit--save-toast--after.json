@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-99",
+  "phase": "after",
+  "screen": "activity-settings",
+  "state": "region-edit",
+  "overlay": "save-toast",
+  "url": "/activity-settings?state=region-edit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:21:55.247Z",
+  "screenshot": "design/04-build/evidence/rv-99--activity-settings--region-edit--save-toast--after.png",
+  "elements": [
+    {
+      "selector": ".b-toast",
+      "index": 0,
+      "tag": "div.b-toast.is-low",
+      "text": "활동 지역을 저장했어요",
+      "disabled": false,
+      "rect": {
+        "x": 89,
+        "y": 708,
+        "width": 212.1,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 95,
+            "y": 732
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 85,
+            "y": 732
+          },
+          "rgb": "rgb(247, 247, 247)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    }
+  ]
+}

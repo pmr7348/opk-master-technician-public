@@ -1,0 +1,164 @@
+/* 라운드 25 · 시각 다듬기 — fix-list r14 (A1 ~ A12 · B · C).
+   앞 파일들이 정한 것을 이 파일이 마지막에 한 번 더 맞춘다 (qa3.css 뒤에 불러옴). 값은 모두 SEED 토큰. */
+
+/* ───────── A1 · 여러 줄 줄의 정렬 (rv-90, 사용자 지적) ─────────
+   두 줄 이상인 줄 = 위 정렬. 제목 첫 줄보다 큰 앞 요소(타일 · 번호 원)는 윗변을 첫 줄 윗변에 맞추고,
+   작은 요소(라디오 · 체크 · 꺾쇠 · 칩 · 금액)는 첫 줄 세로 중심에 둔다. 한 줄짜리 줄은 가운데(기존 그대로).
+   첫 줄 높이 = 제목 t6 줄 높이(24). 값 줄(k-set)은 위 이름(t5 = 22)이 첫 줄. (프로젝트 변수는 쓰지 않는다 — lint-tokens) */
+.s-row:has(.s-row-text > :nth-child(2)) { align-items: flex-start; }
+.s-row:has(.s-row-text > :nth-child(2)) > .s-chev { align-self: flex-start; margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x5)) / 2); }
+.s-row.k-set:has(.s-row-text > :nth-child(2)) > .s-chev { margin-top: calc((var(--seed-line-height-t5) - var(--seed-dimension-x5)) / 2); }
+.s-row:has(.s-row-text > :nth-child(2)) > .s-row-end { align-self: flex-start; align-items: center; height: var(--seed-line-height-t6); }
+.s-row.k-set:has(.s-row-text > :nth-child(2)) > .s-row-end { height: var(--seed-line-height-t5); }
+.s-row:has(.s-row-text > :nth-child(2)) > .s-row-end:has(> .s-amt-col) { height: auto; align-items: flex-start; }
+.s-row:has(.s-row-text > :nth-child(2)) > .s-row-end .s-amt-col > :first-child { line-height: var(--seed-line-height-t6); }
+
+/* 라디오 줄 — 두 줄이면 위 정렬 · 동그라미는 제목 첫 줄 중심 */
+label.k-pick:has(.k-pick-text > :nth-child(2)) { align-items: flex-start; padding-block: var(--seed-dimension-x2); --radiomark-margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x6)) / 2); }
+label.k-pick:has(.k-pick-text > .seed-text--textStyle_t5Bold:first-child):has(.k-pick-text > :nth-child(2)) { --radiomark-margin-top: calc((var(--seed-line-height-t5) - var(--seed-dimension-x6)) / 2); }
+label.k-pick:has(.k-pick-text > :nth-child(2)) > .k-badge { align-self: flex-start; margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x7)) / 2); }
+label.k-pick:has(.k-pick-text > .seed-text--textStyle_t5Bold:first-child):has(.k-pick-text > :nth-child(2)) > .k-badge { margin-top: calc((var(--seed-line-height-t5) - var(--seed-dimension-x7)) / 2); }
+
+/* 체크 줄 — 글자가 두 줄이 되어도 네모는 첫 줄 중심 */
+label.k-check { align-items: flex-start; padding-block: calc((var(--seed-dimension-x14) - var(--seed-line-height-t6)) / 2); --checkmark-margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x6)) / 2); }
+label.k-check .k-check-text { align-items: flex-start; min-height: var(--seed-line-height-t6); }
+label.k-check .k-check-text > * { line-height: var(--seed-line-height-t6); }
+label.k-check:has(.seed-text--textStyle_t7Bold) { padding-block: calc((var(--seed-dimension-x14) - var(--seed-line-height-t7)) / 2); --checkmark-margin-top: calc((var(--seed-line-height-t7) - var(--seed-dimension-x6)) / 2); }
+label.k-check:has(.seed-text--textStyle_t7Bold) .k-check-text { min-height: var(--seed-line-height-t7); }
+label.k-check:has(.seed-text--textStyle_t7Bold) .k-check-text > * { line-height: var(--seed-line-height-t7); }
+.n-term { align-items: flex-start; }
+
+/* 가입 단계 줄 — 번호 원(32) · 제목 · 칩 · 꺾쇠의 윗선이 한 줄. 번호 원 윗변 = 제목 첫 줄 윗변, 칩 · 꺾쇠 = 첫 줄 중심 */
+.s3-sl-card { align-items: flex-start; padding-top: var(--seed-dimension-x3); padding-bottom: var(--seed-dimension-x3); }
+.s3-sl-top { align-items: flex-start; }
+.s3-sl-top > span:first-child { line-height: var(--seed-line-height-t6); }
+.s3-sl-top > .k-badge { margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x7)) / 2); }
+.s3-sl-card > .s-chev { align-self: flex-start; margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x5)) / 2); }
+
+/* 알림 줄 — 꺾쇠 없음. 안 읽음 점은 줄 오른쪽(첫 줄 중심) · 더보기 44×44 가 첫 줄 높이 (C2 · B1) */
+.n-li { position: relative; }
+.n-row { padding-right: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); }
+.n-row .n-dot { align-self: flex-start; margin-top: calc((var(--seed-line-height-t6) - var(--seed-dimension-x2)) / 2); margin-left: var(--seed-dimension-x1); }
+.n-row > .n-dot + * { margin-left: 0; }
+.n-li > .n-more { top: calc(var(--seed-dimension-x2) + (var(--seed-line-height-t6) - var(--seed-dimension-x10) - var(--seed-dimension-x1)) / 2); right: calc(var(--seed-dimension-x2) * -1); bottom: auto; width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); place-items: center; }
+
+/* ───────── A2 · 안 고른 라디오 줄에도 회색 선 1px (rv-91) ───────── */
+.k-pick-wrap { box-shadow: inset 0 0 0 1px var(--seed-color-palette-gray-600); }
+
+/* ───────── A3 · 시트 설명 단어 줄바꿈 (rv-92) ───────── */
+.seed-bottom-sheet__description, .seed-bottom-sheet__title { word-break: keep-all; overflow-wrap: break-word; text-wrap: pretty; }
+.seed-bottom-sheet__title { text-wrap: balance; }
+
+/* ───────── A4 · 토스트 한 줄 알약 (rv-99) — 폭은 글자만큼, 하단 버튼 · 탭 바 위 x4 ───────── */
+.b-toast { width: max-content; max-width: calc(100% - var(--seed-dimension-x5) * 2); }
+/* 짧은 토스트는 max-content 한 줄 알약 · 긴 토스트(25~32자)는 max-width 안에서 두 줄 (rv-121) */
+.b-toast { white-space: normal; }
+.b-toast .seed-text { white-space: normal; word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; min-width: 0; }
+.b-toast-check { flex: none; }
+.b-toast.is-low { bottom: calc(var(--seed-dimension-x16) + var(--seed-dimension-x4)); } /* 기본 자리 — ToastPill 이 하단 영역 높이를 재서 그 위 x4 로 덮어쓴다 */
+
+/* ───────── A6 · 끊김 띠 하나로 — 제목 위 · 설명 아래 두 줄 쌓음 (rv-100) ───────── */
+div.k-banner .seed-page-banner__content { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; justify-content: flex-start; gap: var(--seed-dimension-x0_5); }
+div.k-banner .seed-page-banner__description, div.k-banner .seed-page-banner__title { width: 100%; max-width: none; word-break: keep-all; text-wrap: pretty; }
+
+/* ───────── A7 · ▲ 아이콘 뒤 띄움 (rv-101) ───────── */
+.k-badge-ico { margin-right: var(--seed-dimension-x1); }
+
+/* ───────── A8 · 확인 창 버튼 — 짧으면 나란히 같은 폭, 길면 위아래 전폭(주 버튼 위) (rv-102) ───────── */
+div.k-dlg-btns > * { flex: 1 1 calc(50% - var(--seed-dimension-x1_5)); min-width: max-content; }
+
+/* ───────── A9 · 눌림 색이 남지 않게 (rv-105) — 평소 색은 지나가도 유지, 누르는 동안만 진하게 ───────── */
+@media (hover: hover) and (pointer: fine) {
+  .seed-action-button--variant_brandSolid:is(:hover, [data-hover]):not(:active, [data-active], :disabled, [data-loading]) { background: var(--seed-color-bg-brand-solid); }
+}
+.seed-action-button--variant_brandSolid:is(:active, [data-active]):not(:disabled) { background: var(--seed-color-bg-brand-solid-pressed); }
+.cta-56:focus:not(:focus-visible) { outline: none; }
+
+/* ───────── A11 · 좁은 열 외톨이 꺾임 (rv-111) ───────── */
+.s-empty p, .k-pend p, .a-ok p, .i-wait p, .t-done-hero p { text-wrap: balance; word-break: keep-all; max-width: none; }
+.s-row-meta, .s-meta-g { word-break: keep-all; text-wrap: pretty; }
+.s-meta-g { text-wrap: balance; }
+.k-banner .seed-page-banner__description { max-width: none; }
+
+/* ───────── B1 · 안 읽음 점 — 제목 시작선은 읽은 줄 · 안 읽은 줄 모두 x76 (rv-95) ───────── */
+.n-title { gap: 0; }
+
+/* ───────── B3 · 안심 안내 면 걷기 (rv-93) ───────── */
+.n-note.is-plain { background: transparent; padding: var(--seed-dimension-x2) 0; margin-inline: var(--seed-dimension-x5); align-items: flex-start; }
+.n-note.is-plain svg { width: var(--seed-dimension-x4); height: var(--seed-dimension-x4); margin-top: calc((var(--seed-line-height-t5) - var(--seed-dimension-x4)) / 2); }
+.n-note.is-plain .seed-text { text-align: left; }
+
+/* ───────── B4 · 교육 범위 두 칸 — 설명 한 줄 nowrap · 높이 같게 · 시공 칸 아래 문 이름 칩 (rv-94) ───────── */
+.t-scope { grid-template-rows: auto auto; align-items: stretch; row-gap: var(--seed-dimension-x2); }
+.t-scope-i p.seed-text.t-scope-desc { white-space: nowrap; word-break: keep-all; }
+.t-scope-chips { grid-column: 2; display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x1); margin: 0; padding: 0; list-style: none; min-width: 0; }
+.t-scope-chips li { display: flex; min-width: 0; }
+
+/* 공지 안 읽음 점 — 줄 오른쪽 끝(꺾쇠 왼쪽) · 제목 시작선은 읽은 줄과 같다 */
+.s-row-end > .n-unread { flex: none; margin-right: 0; margin-left: var(--seed-dimension-x2); vertical-align: baseline; }
+.s-row-end > .n-unread:first-child { margin-left: 0; }
+
+/* ───────── B2 · 채팅 입력 줄 (DR-74) — 빠른 문구 알약 칩 줄 + 전폭 알약 입력칸(안 오른쪽에 보내기 아이콘 44) (rv-96) ───────── */
+.n-input.b-bar { display: grid; gap: var(--seed-dimension-x2); }
+.n-quick-row { display: flex; gap: var(--seed-dimension-x2); }
+.n-quick { flex: none; border-radius: var(--seed-radius-full); }
+.n-input-wrap { position: relative; display: block; }
+.n-input-wrap .n-input-row { width: 100%; border-radius: var(--seed-radius-full); padding-right: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1) + var(--seed-dimension-x2)); }
+.n-input-wrap .n-send { position: absolute; top: 50%; right: var(--seed-dimension-x1); width: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); min-width: 0; height: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1)); padding: 0; border-radius: var(--seed-radius-full); transform: translateY(-50%); }
+.n-input-wrap .n-send svg { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+
+/* ───────── C6 · 금액 바뀜 AmountCompare — 두 화면 같은 짜임: 이전 → 지금 한 줄, 아래 차이 한 줄 (rv-106) ───────── */
+.jd-compare { gap: var(--seed-dimension-x1); }
+.jd-compare-row { align-items: baseline; }
+.jd-compare-row > svg { align-self: center; }
+.jd-compare-row > svg { flex: none; color: var(--seed-color-fg-neutral-muted); }
+.jd-compare-diff { margin: 0; }
+
+/* C5 · 확인 목록 견적 금액 — 굵은 숫자, 자릿수 맞춤, 오른쪽 20 선 (rv-108) */
+.s-amt-bold { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* C8 · QR 칸은 창 가운데 (rv-109) — 창 폭 안에서 좌우 자동 여백 */
+.s3-qr { margin: var(--seed-dimension-x2) auto; justify-self: auto; }
+
+/* C10 · 계정 확인 중 칩 — 줄 글 시작선(x76)에 (rv-112) */
+.s-sub-line.is-indent { padding-left: calc(var(--seed-dimension-x10) + var(--seed-dimension-x1) + var(--seed-dimension-x3)); }
+
+/* C13 · 글자 버튼 — 보이는 글자 시작이 20 선에 (버튼 안쪽 여백 16 만큼 왼쪽으로) (rv-117) */
+.s3-decline { margin-left: calc(var(--seed-dimension-x4) * -1); }
+
+/* C1 · 구역 제목 ↔ 첫 고르는 줄 간격 12 (rv-97 · DR-75) */
+.s-sec-h + .k-radios { margin-top: var(--seed-dimension-x3); }
+
+/* A11 · 일정 첫 줄 '다음 일정' 칩 = 제목 줄 오른쪽 (메타 폭이 다른 줄과 같게 · rv-111) */
+.s-title-chip { display: inline-flex; align-items: center; gap: var(--seed-dimension-x2); max-width: 100%; }
+.s-title-chip > .k-badge, .s-title-chip > span:not(:first-child) { flex: none; }
+
+/* 사진 칸 안내는 세 칸 아래 한 번 — 칸이 글자 폭으로 늘지 않게 (rv-119) */
+.n-grid li { min-width: 0; }
+.n-ph-note { margin: 0 0 var(--seed-dimension-x3); word-break: keep-all; text-wrap: pretty; }
+
+/* ───────── 카메라 로딩 — 어두운 바탕 뼈대 (rv-122) ───────── */
+.c-load { display: grid; place-content: center; justify-items: center; gap: var(--seed-dimension-x3); }
+.c-load-note { margin: 0; text-align: center; word-break: keep-all; }
+.c-load-shutter.is-blank { visibility: hidden; }
+.c-load-shutter { width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x3)); height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x3)); border-radius: var(--seed-radius-full); border: var(--seed-dimension-x1) solid var(--seed-color-palette-static-white-alpha-300); box-sizing: border-box; }
+
+/* ───────── home.empty 기준선 하나 — 그림도 제목과 같은 왼쪽 선, 그림 그릇 160 정사각 (rv-120) ───────── */
+.h-art { width: calc(var(--seed-dimension-x16) * 2.5); height: calc(var(--seed-dimension-x16) * 2.5); object-fit: contain; object-position: left center; margin: var(--seed-dimension-x4) 0 0 var(--seed-dimension-x5); }
+
+/* 가림 상자 추가 — 기존 상자와 같은 모양 · 살짝 어긋난 자리 · 짧은 등장 */
+.c-blur.is-x { width: 24%; height: 14%; }
+.c-blur.is-x0 { left: 46%; top: 24%; }
+.c-blur.is-x1 { left: 73%; top: 24%; }
+.c-blur.is-x2 { left: 12%; top: 68%; }
+@keyframes c-blur-in { from { opacity: 0; transform: scale(0.88); } to { opacity: 1; transform: none; } }
+.c-blur-new { animation: c-blur-in var(--seed-duration-d4) cubic-bezier(0.2, 0, 0, 1) backwards; }
+@media (prefers-reduced-motion: reduce) { .c-blur-new { animation: none; } }
+
+/* ── 라운드 27 · 어두운 카메라 화면 조작 — SEED ghost 버튼 기본 글자색이 inherit 를 이겨 닫기(X)가 바탕과 같아지던 것 (rv-124) ── */
+.c-cam button.k-iconbtn.c-x, .c-cam button.k-iconbtn.c-x svg { color: var(--seed-color-palette-static-white); }
+.c-cam button.k-iconbtn.c-x svg { stroke: var(--seed-color-palette-static-white); }
+.c-cam button.k-iconbtn.c-x:active { background: var(--seed-color-palette-static-white-alpha-200); }
+/* 로딩 뼈대의 셔터 이름 자리 — 켜진 화면과 같은 높이로 (rv-125) */
+.c-shutter-l.is-ghost { visibility: hidden; }
+.s3-up img.is-shot { object-fit: cover; border-radius: var(--seed-radius-r3); }

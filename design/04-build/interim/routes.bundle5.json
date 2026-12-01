@@ -1,0 +1,652 @@
+{
+  "baseUrl": "http://localhost:5331",
+  "routes": [
+    {
+      "screen": "training",
+      "state": "default",
+      "url": "/training?state=default",
+      "scenario": "training.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "training-apply-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "apply-training-button"
+              }
+            ],
+            "waitFor": "training-apply-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "training",
+      "state": "loading",
+      "url": "/training?state=loading",
+      "scenario": "training.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "empty",
+      "url": "/training?state=empty",
+      "scenario": "training.empty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "training-apply-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "apply-training-button"
+              }
+            ],
+            "waitFor": "training-apply-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "training",
+      "state": "error",
+      "url": "/training?state=error",
+      "scenario": "training.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "offline",
+      "url": "/training?state=offline",
+      "scenario": "training.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "pre-approval",
+      "url": "/training?state=pre-approval",
+      "scenario": "training.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "needs-fix",
+      "url": "/training?state=needs-fix",
+      "scenario": "training.needs-fix",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "training",
+      "state": "applied",
+      "url": "/training?state=applied",
+      "scenario": "training.applied",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "apply-cancel-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-apply-button"
+              }
+            ],
+            "waitFor": "apply-cancel-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "training",
+      "state": "apply-done",
+      "url": "/training?state=apply-done",
+      "scenario": "training.apply-done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "default",
+      "url": "/notifications?state=default",
+      "scenario": "notifications.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "notification-action-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "notification-more-button"
+              }
+            ],
+            "waitFor": "notification-action-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "notifications",
+      "state": "loading",
+      "url": "/notifications?state=loading",
+      "scenario": "notifications.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "empty",
+      "url": "/notifications?state=empty",
+      "scenario": "notifications.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "error",
+      "url": "/notifications?state=error",
+      "scenario": "notifications.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "offline",
+      "url": "/notifications?state=offline",
+      "scenario": "notifications.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notifications",
+      "state": "pre-approval",
+      "url": "/notifications?state=pre-approval",
+      "scenario": "notifications.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "default",
+      "url": "/issue-report?state=default",
+      "scenario": "issue-report.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "loading",
+      "url": "/issue-report?state=loading",
+      "scenario": "issue-report.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "empty",
+      "url": "/issue-report?state=empty",
+      "scenario": "issue-report.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "error",
+      "url": "/issue-report?state=error",
+      "scenario": "issue-report.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "offline",
+      "url": "/issue-report?state=offline",
+      "scenario": "issue-report.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail",
+      "url": "/issue-report?state=as-detail",
+      "scenario": "issue-report.as-detail",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "as-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "as-accept-button"
+              }
+            ],
+            "waitFor": "as-slot-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "company-as-detail",
+      "url": "/issue-report?state=company-as-detail",
+      "scenario": "issue-report.company-as-detail",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "as-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "as-accept-button"
+              }
+            ],
+            "waitFor": "as-slot-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-detail-warranty",
+      "url": "/issue-report?state=as-detail-warranty",
+      "scenario": "issue-report.as-detail-warranty",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "as-slot-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "as-accept-button"
+              }
+            ],
+            "waitFor": "as-slot-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-accepting",
+      "url": "/issue-report?state=as-accepting",
+      "scenario": "issue-report.as-accepting",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-accepted",
+      "url": "/issue-report?state=as-accepted",
+      "scenario": "issue-report.as-accepted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "as-fail-taken",
+      "url": "/issue-report?state=as-fail-taken",
+      "scenario": "issue-report.as-fail-taken",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-form",
+      "url": "/issue-report?state=opinion-form",
+      "scenario": "issue-report.opinion-form",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "issue-type-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "issue-type-select"
+              }
+            ],
+            "waitFor": "issue-type-sheet"
+          }
+        },
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "opinion-input",
+                "value": "메모"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "issue-report",
+      "state": "opinion-submitted",
+      "url": "/issue-report?state=opinion-submitted",
+      "scenario": "issue-report.opinion-submitted",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "default",
+      "url": "/my-page?state=default",
+      "scenario": "my-page.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "logout-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "logout-button"
+              }
+            ],
+            "waitFor": "logout-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "my-page",
+      "state": "company",
+      "url": "/my-page?state=company",
+      "scenario": "my-page.company",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "pre-approval",
+      "url": "/my-page?state=pre-approval",
+      "scenario": "my-page.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "new-master",
+      "url": "/my-page?state=new-master",
+      "scenario": "my-page.new-master",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "pending-submit",
+      "url": "/my-page?state=pending-submit",
+      "scenario": "my-page.pending-submit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "logout-pending-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "logout-button"
+              }
+            ],
+            "waitFor": "logout-pending-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "my-page",
+      "state": "loading",
+      "url": "/my-page?state=loading",
+      "scenario": "my-page.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "error",
+      "url": "/my-page?state=error",
+      "scenario": "my-page.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-page",
+      "state": "offline",
+      "url": "/my-page?state=offline",
+      "scenario": "my-page.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "default",
+      "url": "/activity-settings?state=default",
+      "scenario": "activity-settings.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "loading",
+      "url": "/activity-settings?state=loading",
+      "scenario": "activity-settings.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "empty",
+      "url": "/activity-settings?state=empty",
+      "scenario": "activity-settings.empty",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "error",
+      "url": "/activity-settings?state=error",
+      "scenario": "activity-settings.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "offline",
+      "url": "/activity-settings?state=offline",
+      "scenario": "activity-settings.offline",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "pre-approval",
+      "url": "/activity-settings?state=pre-approval",
+      "scenario": "activity-settings.pre-approval",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "region-edit",
+      "url": "/activity-settings?state=region-edit",
+      "scenario": "activity-settings.region-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "region-district-pick"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        },
+        {
+          "id": "save-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "region-district-pick"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "save-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "rest-edit",
+      "url": "/activity-settings?state=rest-edit",
+      "scenario": "activity-settings.rest-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-date-pick"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        },
+        {
+          "id": "rest-overlap-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-date-pick-busy"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "rest-overlap-dialog"
+          }
+        },
+        {
+          "id": "save-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "rest-date-pick"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "save-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "notify-edit",
+      "url": "/activity-settings?state=notify-edit",
+      "scenario": "activity-settings.notify-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-time-pick"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        },
+        {
+          "id": "save-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "notify-time-pick"
+              },
+              {
+                "click": "save-button"
+              }
+            ],
+            "waitFor": "save-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-edit",
+      "url": "/activity-settings?state=account-edit",
+      "scenario": "activity-settings.account-edit",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "bank-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "bank-select-button"
+              }
+            ],
+            "waitFor": "bank-sheet"
+          }
+        },
+        {
+          "id": "leave-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "fill": "account-number-input",
+                "value": "110123456789"
+              },
+              {
+                "click": "back-button"
+              }
+            ],
+            "waitFor": "leave-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-identity",
+      "url": "/activity-settings?state=account-identity",
+      "scenario": "activity-settings.account-identity",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-verifying",
+      "url": "/activity-settings?state=account-verifying",
+      "scenario": "activity-settings.account-verifying",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "account-verify-failed",
+      "url": "/activity-settings?state=account-verify-failed",
+      "scenario": "activity-settings.account-verify-failed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "activity-settings",
+      "state": "company",
+      "url": "/activity-settings?state=company",
+      "scenario": "activity-settings.company",
+      "viewport": "mobile"
+    }
+  ]
+}

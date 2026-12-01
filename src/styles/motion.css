@@ -1,0 +1,165 @@
+/* ───────────────────────────────────────────────────────────────
+   모션 · 인터랙션 공통 층 (design/rules/motion.project.md 가 기준)
+   - 길이 · easing 은 아래 변수 한 곳. SEED duration(d2~d6)이 맞는 자리는 SEED 값을 그대로 쓴다.
+   - transform · opacity 만 움직인다 (레이아웃 값 · 색 직접값 없음). 이동 거리 · 색은 SEED 토큰.
+   - 정지 캡처(?state= 직접 진입 · __HARNESS_CAPTURE__ 가 애니메이션 길이를 0 으로)에서는 끝 상태가 그대로 보이게,
+     채움 방식은 backwards(시작 전만 적용)로 둔다. 무한 반복은 시작 값이 곧 보통 모양이다.
+   - prefers-reduced-motion: 이동 · 확대 · 반복을 끄고 페이드만 남긴다 (파일 맨 아래).
+   ─────────────────────────────────────────────────────────────── */
+/* 값 표 (SEED 검사가 프로젝트 변수를 허용하지 않아 아래 값을 각 규칙에 직접 쓴다 · 같은 의미 = 같은 값)
+   누름 100ms(d2) scale .97 (넓은 줄 .98) · 토글 · 포커스 · 색 150ms(d3) · 퇴장 200ms(d4) · 등장 250ms(d5) · 화면 전환 · 시트 300ms(d6)
+   강조 600ms · easing: 마이크로 (0.2,0,0,1) · 등장 (0.05,0.7,0.1,1) · 퇴장 (0.3,0,0.8,0.15) · 전환 (0.32,0.72,0,1) · 바운스 (0.34,1.56,0.64,1)
+   순차 간격 40ms(6개까지) · 페이업 거리 8px(x2) · 화면 좌우 8% · 작은 스케일 .92 */
+
+@keyframes m-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes m-rise { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } to { opacity: 1; transform: none; } }
+@keyframes m-pop { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: none; } }
+@keyframes m-grow-x { from { transform: scaleX(0); } to { transform: none; } }
+@keyframes m-push { from { opacity: 0; transform: translateX(8%); } to { opacity: 1; transform: none; } }
+@keyframes m-back { from { opacity: 0; transform: translateX(calc(8% * -1)); } to { opacity: 1; transform: none; } }
+@keyframes m-modal { from { opacity: 0; transform: translateY(calc(8% * 0.75)); } to { opacity: 1; transform: none; } }
+@keyframes m-modal-out { from { opacity: 0; transform: translateY(calc(8% * -0.4)); } to { opacity: 1; transform: none; } }
+@keyframes m-shake { 0%, 100% { transform: none; } 15% { transform: translateX(calc(var(--seed-dimension-x2) * -1)); } 35% { transform: translateX(var(--seed-dimension-x2)); } 55% { transform: translateX(calc(var(--seed-dimension-x2) * -0.7)); } 75% { transform: translateX(calc(var(--seed-dimension-x2) * 0.7)); } }
+@keyframes m-draw { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+@keyframes m-float { 0%, 100% { transform: none; } 50% { transform: translateY(calc(var(--seed-dimension-x1) * -0.75)); } }
+@keyframes m-dot { 0%, 70%, 100% { opacity: 0; transform: scale(1); } 15% { opacity: 0.4; transform: scale(1); } 60% { opacity: 0; transform: scale(2.2); } }
+@keyframes m-toast { 0% { opacity: 0; transform: translate(-50%, calc(var(--seed-dimension-x4))); } 8% { opacity: 1; transform: translate(-50%, 0); } 93% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, calc(var(--seed-dimension-x2))); } }
+@keyframes m-pop-menu { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: none; } }
+@keyframes m-scrim { from { opacity: 0; } to { opacity: 1; } }
+@keyframes m-dialog { from { opacity: 0; transform: translateY(var(--seed-dimension-x3)) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes m-tab-pop { from { transform: scale(0.84); } to { transform: none; } }
+@keyframes m-line { from { transform: scaleX(0); } to { transform: none; } }
+
+/* ① 누름 피드백 — 모든 눌리는 요소가 같은 값 (scale 0.97 + 톤 100ms). SEED 버튼은 SEED 가 자체 눌림(scale)을 가진다 */
+:where(button, [role="button"], [role="radio"], [role="tab"], a[href], summary):where(:not(:disabled)) {
+  transition: transform var(--seed-duration-d2) cubic-bezier(0.2, 0, 0, 1), background-color var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1), color var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1), box-shadow var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1), opacity var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+:where(button, [role="button"], [role="radio"], [role="tab"], a[href], summary):where(:not(:disabled, .seed-action-button, .b-secondary, .b-cta)):active { transform: scale(0.97); }
+:is(.s-row, .b-card, .m-prof, .s3-sl-card).press:active { transform: scale(0.98); }
+:is(.s-row, .b-row-btn, .b-vrow, .b-pickrow):not(:disabled):active { background-color: var(--seed-color-bg-neutral-weak-pressed, var(--seed-color-bg-neutral-weak)); }
+.press:active { transform: scale(0.97); }
+.s3-otp-c, .t-scope-i { transition: background-color var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1), color var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1), box-shadow var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1), transform var(--seed-duration-d2) cubic-bezier(0.2, 0, 0, 1); }
+
+/* ② 화면 전환 — nav.ts 가 이동 직전에 html[data-nav] 를 단다(앱 안 이동만 · 직접 진입 · 캡처는 없음) */
+html[data-nav="push"] #root { animation: m-push var(--seed-duration-d6) cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+html[data-nav="back"] #root { animation: m-back var(--seed-duration-d6) cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+html[data-nav="modal"] #root { animation: m-modal var(--seed-duration-d6) cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+html[data-nav="modal-back"] #root { animation: m-modal-out var(--seed-duration-d6) cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+html[data-nav="tab"] .b-scroll { animation: m-fade var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1) backwards; }
+
+/* ④ 목록 · 카드 진입 — 위에서부터 순차 페이드업. 화면 하나에 지연 카운터 하나: 본문 직계 블록은 40ms 간격 · 6개까지(그 뒤는 200ms 고정).
+   섹션 제목이 먼저 오르고 그 섹션 줄들이 40ms 씩 뒤따른다 (줄 지연 = 그 섹션 지연 + 40ms × 줄 번호 · 최대 280ms). 제목 · 줄 · 카드 모두 같은 m-rise 250ms
+   (SEED 검사가 프로젝트 변수를 허용하지 않아 아래 지연값을 규칙마다 직접 쓴다 — 위치 N → D(N) = 0 · 40 · 80 · 120 · 160 · 200 ms) */
+.b-scroll > .b-in { animation: m-rise var(--seed-duration-d5) cubic-bezier(0.05, 0.7, 0.1, 1) backwards; }
+.b-scroll > .b-in:nth-child(1) { animation-delay: 0ms; }
+.b-scroll > .b-in:nth-child(2) { animation-delay: 40ms; }
+.b-scroll > .b-in:nth-child(3) { animation-delay: 80ms; }
+.b-scroll > .b-in:nth-child(4) { animation-delay: 120ms; }
+.b-scroll > .b-in:nth-child(5) { animation-delay: 160ms; }
+.b-scroll > .b-in:nth-child(n+6) { animation-delay: 200ms; }
+.b-scroll > .b-in:has(> .s-list) { animation: none; }
+.b-scroll > .b-in > .s-band, .b-scroll > .b-in > .s-sec-h { animation: m-rise var(--seed-duration-d5) cubic-bezier(0.05, 0.7, 0.1, 1) backwards; }
+.b-scroll > .b-in:nth-child(1) > .s-band, .b-scroll > .b-in:nth-child(1) > .s-sec-h { animation-delay: 0ms; }
+.b-scroll > .b-in:nth-child(2) > .s-band, .b-scroll > .b-in:nth-child(2) > .s-sec-h { animation-delay: 40ms; }
+.b-scroll > .b-in:nth-child(3) > .s-band, .b-scroll > .b-in:nth-child(3) > .s-sec-h { animation-delay: 80ms; }
+.b-scroll > .b-in:nth-child(4) > .s-band, .b-scroll > .b-in:nth-child(4) > .s-sec-h { animation-delay: 120ms; }
+.b-scroll > .b-in:nth-child(5) > .s-band, .b-scroll > .b-in:nth-child(5) > .s-sec-h { animation-delay: 160ms; }
+.b-scroll > .b-in:nth-child(n+6) > .s-band, .b-scroll > .b-in:nth-child(n+6) > .s-sec-h { animation-delay: 200ms; }
+.s-list > li { animation: m-rise var(--seed-duration-d5) cubic-bezier(0.05, 0.7, 0.1, 1) backwards; animation-delay: 280ms; }
+.b-row { animation-name: m-rise; animation-fill-mode: backwards; animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(1) .s-list > li:nth-child(1), .b-scroll > .b-in:nth-child(1) .b-row:nth-child(1) { animation-delay: 40ms; }
+.b-scroll > .b-in:nth-child(1) .s-list > li:nth-child(2), .b-scroll > .b-in:nth-child(1) .b-row:nth-child(2) { animation-delay: 80ms; }
+.b-scroll > .b-in:nth-child(1) .s-list > li:nth-child(3), .b-scroll > .b-in:nth-child(1) .b-row:nth-child(3) { animation-delay: 120ms; }
+.b-scroll > .b-in:nth-child(1) .s-list > li:nth-child(4), .b-scroll > .b-in:nth-child(1) .b-row:nth-child(4) { animation-delay: 160ms; }
+.b-scroll > .b-in:nth-child(1) .s-list > li:nth-child(5), .b-scroll > .b-in:nth-child(1) .b-row:nth-child(5) { animation-delay: 200ms; }
+.b-scroll > .b-in:nth-child(2) .s-list > li:nth-child(1), .b-scroll > .b-in:nth-child(2) .b-row:nth-child(1) { animation-delay: 80ms; }
+.b-scroll > .b-in:nth-child(2) .s-list > li:nth-child(2), .b-scroll > .b-in:nth-child(2) .b-row:nth-child(2) { animation-delay: 120ms; }
+.b-scroll > .b-in:nth-child(2) .s-list > li:nth-child(3), .b-scroll > .b-in:nth-child(2) .b-row:nth-child(3) { animation-delay: 160ms; }
+.b-scroll > .b-in:nth-child(2) .s-list > li:nth-child(4), .b-scroll > .b-in:nth-child(2) .b-row:nth-child(4) { animation-delay: 200ms; }
+.b-scroll > .b-in:nth-child(2) .s-list > li:nth-child(5), .b-scroll > .b-in:nth-child(2) .b-row:nth-child(5) { animation-delay: 240ms; }
+.b-scroll > .b-in:nth-child(3) .s-list > li:nth-child(1), .b-scroll > .b-in:nth-child(3) .b-row:nth-child(1) { animation-delay: 120ms; }
+.b-scroll > .b-in:nth-child(3) .s-list > li:nth-child(2), .b-scroll > .b-in:nth-child(3) .b-row:nth-child(2) { animation-delay: 160ms; }
+.b-scroll > .b-in:nth-child(3) .s-list > li:nth-child(3), .b-scroll > .b-in:nth-child(3) .b-row:nth-child(3) { animation-delay: 200ms; }
+.b-scroll > .b-in:nth-child(3) .s-list > li:nth-child(4), .b-scroll > .b-in:nth-child(3) .b-row:nth-child(4) { animation-delay: 240ms; }
+.b-scroll > .b-in:nth-child(3) .s-list > li:nth-child(5), .b-scroll > .b-in:nth-child(3) .b-row:nth-child(5) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(4) .s-list > li:nth-child(1), .b-scroll > .b-in:nth-child(4) .b-row:nth-child(1) { animation-delay: 160ms; }
+.b-scroll > .b-in:nth-child(4) .s-list > li:nth-child(2), .b-scroll > .b-in:nth-child(4) .b-row:nth-child(2) { animation-delay: 200ms; }
+.b-scroll > .b-in:nth-child(4) .s-list > li:nth-child(3), .b-scroll > .b-in:nth-child(4) .b-row:nth-child(3) { animation-delay: 240ms; }
+.b-scroll > .b-in:nth-child(4) .s-list > li:nth-child(4), .b-scroll > .b-in:nth-child(4) .b-row:nth-child(4) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(4) .s-list > li:nth-child(5), .b-scroll > .b-in:nth-child(4) .b-row:nth-child(5) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(5) .s-list > li:nth-child(1), .b-scroll > .b-in:nth-child(5) .b-row:nth-child(1) { animation-delay: 200ms; }
+.b-scroll > .b-in:nth-child(5) .s-list > li:nth-child(2), .b-scroll > .b-in:nth-child(5) .b-row:nth-child(2) { animation-delay: 240ms; }
+.b-scroll > .b-in:nth-child(5) .s-list > li:nth-child(3), .b-scroll > .b-in:nth-child(5) .b-row:nth-child(3) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(5) .s-list > li:nth-child(4), .b-scroll > .b-in:nth-child(5) .b-row:nth-child(4) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(5) .s-list > li:nth-child(5), .b-scroll > .b-in:nth-child(5) .b-row:nth-child(5) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(n+6) .s-list > li:nth-child(1), .b-scroll > .b-in:nth-child(n+6) .b-row:nth-child(1) { animation-delay: 240ms; }
+.b-scroll > .b-in:nth-child(n+6) .s-list > li:nth-child(2), .b-scroll > .b-in:nth-child(n+6) .b-row:nth-child(2) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(n+6) .s-list > li:nth-child(3), .b-scroll > .b-in:nth-child(n+6) .b-row:nth-child(3) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(n+6) .s-list > li:nth-child(4), .b-scroll > .b-in:nth-child(n+6) .b-row:nth-child(4) { animation-delay: 280ms; }
+.b-scroll > .b-in:nth-child(n+6) .s-list > li:nth-child(5), .b-scroll > .b-in:nth-child(n+6) .b-row:nth-child(5) { animation-delay: 280ms; }
+.b-sheet .s-list > li, .b-sheet .b-in { animation: none; }
+
+/* ⑤ 시트 · 다이얼로그 · 토스트 · 팝오버
+   시트: SEED BottomSheet 가 아래→위(300ms) + 딤 페이드를 이미 가진다 (닫힘은 SEED exit). */
+.b-pop { transform-origin: 20% 0; animation: m-pop-menu var(--seed-duration-d5) cubic-bezier(0.05, 0.7, 0.1, 1) backwards; }
+/* 토스트 — 위/아래에서 짧게 등장 → 머무름 → 사라짐. 3000ms 는 useOverlays 의 자동 닫힘 시간과 같다 */
+.b-toast.is-low.is-on { animation: m-toast 3000ms cubic-bezier(0.05, 0.7, 0.1, 1) backwards; }
+
+/* ⑥ 상태 전환 핵심 순간 (law:피크엔드)
+   완료: 2D 그림 등장 바운스(640ms · 기존) → 제목 · 문장이 이어서 페이드업, 상단 체크 표시는 그려진다 */
+/* 완료 화면 순서: 그림(강조 1개 · 바운스) → 제목 → 문장 → 금액 · 날짜 섹션. 감싸개는 움직이지 않고 안쪽만 움직인다 (이중 이동 방지) */
+.b-scroll > .t-done-hero.b-in { animation: none; }
+.t-done-hero > img { animation: b-done-pop 480ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+.t-done-hero > :is(p, h1, h2) { animation: m-rise var(--seed-duration-d5) cubic-bezier(0.05, 0.7, 0.1, 1) backwards; }
+.t-done-hero > :is(p, h1, h2):nth-of-type(1) { animation-delay: 80ms; }
+.t-done-hero > :is(p, h1, h2):nth-of-type(2) { animation-delay: 120ms; }
+.t-done-hero > :is(p, h1, h2):nth-of-type(3) { animation-delay: 160ms; }
+.b-scroll:has(> .t-done-hero) > .b-in:nth-child(2) { animation-delay: 160ms; }
+.b-scroll:has(> .t-done-hero) > .b-in:nth-child(3), .b-scroll:has(> .t-done-hero) > .b-in:nth-child(4) { animation-delay: 200ms; }
+.b-scroll:has(> .t-done-hero) > .b-in:nth-child(n+5) { animation-delay: 240ms; }
+.b-timer.b-fade-swap { animation: m-fade var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1) backwards; }
+/* 체크 드로잉 — 그리는 점이 한 규칙 (토스트 · 완료 표시 · 고른 줄 · 업로드 완료) */
+/* 실패: 짧은 좌우 흔들림 한 번 + 오류 문구 페이드인 (상태 id 는 ScreenPage 가 html[data-view] 로 단다) */
+html:is([data-view*="fail"], [data-view="rejected"], [data-view="error"], [data-view="verify-failed"], [data-view="code-failed"], [data-view="needs-fix"], [data-view="denied"]) .s-empty-art { animation: m-shake 420ms cubic-bezier(0.2, 0, 0, 1) 160ms 1; }
+.s3-otp.is-bad { animation: m-shake 420ms cubic-bezier(0.2, 0, 0, 1) 1; }
+
+/* ⑦ 진행 감각 — 분절 막대(.seg-bar 한 벌)는 채운 칸이 왼쪽에서 차례로 채워진다. 정산 흐름 막대는 같은 방식으로 왼쪽에서 */
+.seg-bar i.on::before { transform-origin: left center; animation: m-grow-x 600ms cubic-bezier(0.32, 0.72, 0, 1) backwards; }
+.seg-bar i.on:nth-child(2)::before { animation-delay: 80ms; }
+.seg-bar i.on:nth-child(3)::before { animation-delay: 160ms; }
+.seg-bar i.on:nth-child(4)::before { animation-delay: 240ms; }
+.seg-bar i.on:nth-child(n+5)::before { animation-delay: 320ms; }
+.s-flow-bar i { transform-origin: left center; animation: m-grow-x 600ms cubic-bezier(0.32, 0.72, 0, 1) 120ms backwards; }
+.s-flow-bar i:nth-child(2) { animation-delay: 200ms; }
+.s-flow-bar i:nth-child(3) { animation-delay: 280ms; }
+/* 사진 슬롯 썸네일 — 찍은 칸이 작게 튀어 오른다 */
+.b-row-img img.ph, .b-row-ok { animation: none; }
+/* 사진 단계의 강조는 '다음 차례 줄 링 맥박' 하나 — 안내 그림 떠 있음 · 썸네일 팝 · 체크 배지 팝은 줄 진입(m-rise)이 대신한다 (fq-ui-03) */
+.b-guide-float { animation: none; }
+/* 정보 화면 무한 반복 금지 — 작업 상세 지금 단계 후광 · 머리 종 점은 한 번 재생 후 정지 (fq-ui-06) */
+.stp-i.is-cur .stp-node::after { animation-iteration-count: 1; }
+
+/* ⑧ 마이크로 */
+/* 탭 밑줄 — 고른 탭 밑줄이 가운데서 번진다 · 아래 탭 바는 아이콘이 톡 튀어 오른다 */
+.s-tab.is-on.is-pop .s-tab-ico { animation: m-tab-pop var(--seed-duration-d5) cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+/* 입력 포커스 링 — 인증번호 칸 · 입력 상자가 부드럽게 바뀐다 */
+.s3-otp:focus-within .s3-otp-c.is-cur { transition: box-shadow var(--seed-duration-d3) cubic-bezier(0.2, 0, 0, 1); }
+/* 알림 점 — 한 번 숨 쉬듯 (과하지 않게 · 3초에 한 번) */
+
+/* ⑨ 2D 그림 미세 루프 — 빈 화면 · 온보딩 · 상태 그림 한 곳만, 2~3px · 3.6초. 목록 · 폼에는 넣지 않는다 */
+.s-empty-art, .h-art, .n-onb-art img { animation: m-float 3.6s ease-in-out 600ms infinite; }
+
+/* ⑩ 스켈레톤 shimmer — SEED Skeleton 의 slide-x(1.5초 반복)를 그대로 쓴다. 불러오는 중 문구 줄만 살짝 페이드 */
+.k-skel-note { animation: m-fade var(--seed-duration-d5) cubic-bezier(0.2, 0, 0, 1) backwards; }
+
+/* 움직임 줄이기 — 이동 · 확대 · 반복은 끄고, 나타나는 것은 페이드만 짧게 */
+@media (prefers-reduced-motion: reduce) {
+  :is(button, [role="button"], [role="radio"], [role="tab"], a[href], summary, .press, .s-row, .b-row-btn, .b-vrow, .b-card):active { transform: none !important; }
+  html[data-nav]:not([data-nav="tab"]) #root, html[data-nav="tab"] .b-scroll, .b-scroll > .b-in, .b-scroll > .b-in > .s-band, .b-scroll > .b-in > .s-sec-h, .s-list > li, .b-row, .b-pop, .t-done-hero > *, .b-toast.is-low.is-on {
+    animation-name: m-fade !important; animation-duration: var(--seed-duration-d4) !important; animation-iteration-count: 1 !important;
+  }
+  .t-done-hero > img { animation-name: m-fade !important; }
+  .s-empty-art, .h-art, .n-onb-art img, .s3-otp.is-bad { animation: none !important; }
+  .seg-bar i.on::before, .s-flow-bar i, .s-tab.is-on.is-pop .s-tab-ico { animation-name: m-fade !important; animation-duration: var(--seed-duration-d4) !important; }
+}

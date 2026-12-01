@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-111",
+  "phase": "audit",
+  "screen": "app-gate",
+  "state": "maintenance",
+  "overlay": null,
+  "url": "/app-gate?state=maintenance",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:8f98baa77f5fa5a7bc4f6295cabc8e743293b01e2411ed509118f2b7be4ff966",
+  "measuredAt": "2026-11-12T07:19:55.586Z",
+  "screenshot": "design/04-build/evidence/rv-111--app-gate--maintenance--audit.png",
+  "elements": [
+    {
+      "selector": "p",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t8Bold",
+      "text": "앱을 고치고 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 117.2,
+        "y": 288,
+        "width": 155.7,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t8Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 123.2,
+            "y": 303
+          },
+          "rgb": "rgb(27, 29, 33)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 113.2,
+            "y": 303
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 16.88
+      }
+    },
+    {
+      "selector": "p",
+      "index": 1,
+      "tag": "p.seed-text.seed-text--textStyle_t5Regular",
+      "text": "오늘 오후 11시 ~ 내일 오전 2시 동안 앱을 쓸 수 없어요. 끝나면 ",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 326,
+        "width": 350,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 348
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 348
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "p",
+      "index": 2,
+      "tag": "p.n-note.is-plain",
+      "text": "진행하던 작업과 보관한 기록은 기기에 그대로 남아 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 616,
+        "width": 350,
+        "height": 60
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Regular",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 646
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 646
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+ "route": "offer-preview.default",
+ "viewport": "390x844",
+ "note": "elementFromPoint 로 날짜 칸 가운데 · 위 · 아래를 눌렀을 때 맞는 요소. insideButton=false 면 그 자리를 눌러도 그 날짜가 선택되지 않음",
+ "page": {
+  "s1": {
+   "rect": [
+    36,
+    395,
+    318,
+    56
+   ],
+   "center": {
+    "insideButton": true,
+    "hitClass": "b-day-text",
+    "hitInSlot": "s1"
+   },
+   "top": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Bold se",
+    "hitInSlot": "s1"
+   },
+   "bottom": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s1"
+   }
+  },
+  "s2": {
+   "rect": [
+    36,
+    459,
+    318,
+    56
+   ],
+   "center": {
+    "insideButton": false,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s1"
+   },
+   "top": {
+    "insideButton": false,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s1"
+   },
+   "bottom": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s2"
+   }
+  },
+  "s3": {
+   "rect": [
+    36,
+    523,
+    318,
+    56
+   ],
+   "center": {
+    "insideButton": true,
+    "hitClass": "b-day-text",
+    "hitInSlot": "s3"
+   },
+   "top": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Bold se",
+    "hitInSlot": "s3"
+   },
+   "bottom": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s3"
+   }
+  }
+ },
+ "pageTap": [
+  {
+   "tap": "s2",
+   "checked": [
+    "false",
+    "false",
+    "false"
+   ]
+  }
+ ],
+ "slotSheet": {
+  "s1": {
+   "rect": [
+    36,
+    512,
+    318,
+    56
+   ],
+   "center": {
+    "insideButton": true,
+    "hitClass": "b-day-text",
+    "hitInSlot": "s1"
+   },
+   "top": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Bold se",
+    "hitInSlot": "s1"
+   },
+   "bottom": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s1"
+   }
+  },
+  "s2": {
+   "rect": [
+    36,
+    576,
+    318,
+    56
+   ],
+   "center": {
+    "insideButton": false,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s1"
+   },
+   "top": {
+    "insideButton": false,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s1"
+   },
+   "bottom": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s2"
+   }
+  },
+  "s3": {
+   "rect": [
+    36,
+    640,
+    318,
+    56
+   ],
+   "center": {
+    "insideButton": true,
+    "hitClass": "b-day-text",
+    "hitInSlot": "s3"
+   },
+   "top": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Bold se",
+    "hitInSlot": "s3"
+   },
+   "bottom": {
+    "insideButton": true,
+    "hitClass": "seed-text seed-text--textStyle_t5Regular",
+    "hitInSlot": "s3"
+   }
+  }
+ }
+}

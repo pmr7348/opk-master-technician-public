@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-69",
+  "phase": "after",
+  "screen": "install-flow",
+  "state": "default",
+  "overlay": null,
+  "url": "/install-flow?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:b120a9305a8ba64e4d3c612e1b4cfe0037eb5374b438c9ab834ceebf5535c356",
+  "measuredAt": "2026-11-12T01:10:22.534Z",
+  "screenshot": "design/04-build/evidence/rv-69--install-flow--default--after.png",
+  "elements": [
+    {
+      "selector": "main",
+      "index": 0,
+      "tag": "main.b-scroll",
+      "text": "제품이 맞게 왔는지 확인해요 수량과 파손 여부를 확인해 주세요. 파손이 ",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 76,
+        "width": 390,
+        "height": 576
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t9Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 364
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 364
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

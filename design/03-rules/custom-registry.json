@@ -1,0 +1,1954 @@
+{
+  "components": [
+    {
+      "name": "OpkIcon",
+      "reason": "SEED 아이콘 패키지(@karrotmarket/react-*-icon)가 이 프로젝트에 설치돼 있지 않고, 도어 · 사진 칸 · 가림 방패 같은 도메인 아이콘이 SEED 에 없다.",
+      "spec": {
+        "structure": "인라인 SVG 24px 라인 아이콘(currentColor · stroke 2 · round). 세트: back · close · camera · check · pin · calendar · door · ruler · shield · wifi-off · … · send(채팅 보내기 · 위 화살표) · chat(말풍선) · arrow-right(→ 이전 → 지금 금액 연결). 전체 이름은 src/components/custom/OpkIcon/index.tsx 의 OpkIconName. 사진 칸 5종(front · left · right · ceiling · floor)은 assets/01-claude-2d/icons/photo-slot-*.svg 를 <img> 로 쓴다.",
+        "props": {
+          "name": "icon 이름",
+          "size": "16 | 20 | 24",
+          "label": "아이콘만 있는 버튼이면 접근성 이름 필수(aria-label)"
+        },
+        "states": [
+          "default"
+        ],
+        "assets": [
+          "assets/01-claude-2d/icons/photo-slot-{front,left,right,ceiling,floor}.svg",
+          "assets/01-claude-2d/icons/door-{swing,folding,pocket,center-pivot,double-sliding,bi-parting-sliding,perfect-sliding,hanger-hidden,unknown}.svg (B2C 재사용)",
+          "public/assets/2d/ (앱용 사본)",
+          "assets/01-claude-2d/icons/tile-{work,door,size,demolish,place,schedule,photo,money,clock,shield}.svg (+ public/assets/2d/ 사본)"
+        ],
+        "variants": "line(24px 라인) · circle(동그란 연한 바탕 --seed-dimension-x8/x10 · bg-neutral-weak · tvis-09 리스트 앞 아이콘) · tile(44px 둥근 사각 아이콘 타일 — 연한 색 면 + 평면 글리프, 리스트 행 앞 · 항상 글자와 함께)"
+      },
+      "tokens": [
+        "--seed-dimension-x6",
+        "--seed-color-fg-neutral",
+        "--seed-color-bg-neutral-weak",
+        "--seed-radius-full",
+        "--seed-dimension-x8",
+        "--seed-dimension-x10",
+        "--seed-dimension-x1",
+        "--seed-radius-r3_5"
+      ],
+      "usedIn": [
+        "opk-camera.*(7개 상태)",
+        "opk-camera.default",
+        "opk-camera.locked",
+        "opk-camera.processing",
+        "opk-camera.mask-failed",
+        "opk-camera.review",
+        "opk-camera.video-recording",
+        "opk-camera.offline"
+      ]
+    },
+    {
+      "name": "StickyActionBar",
+      "reason": "SEED 에 화면 하단 고정 주 버튼 영역(safe-area · 56px 버튼 · 보조 버튼 거리 · 마감/상태 한 줄)이 없다.",
+      "spec": {
+        "structure": "하단 고정 영역(선 없음 · 흰 페이드 없음 — 면으로만 끊음). [상태 한 줄(선택, 예: 남은 시간)] → 주 버튼 1개(글자 --seed-font-size-t6 Bold · 배경 bg-brand-solid · 높이 --seed-dimension-x14, 전폭, 모서리 --seed-radius-r4) → 보조 버튼(선택, 주 버튼 아래 --seed-dimension-x4 간격, 연회색 약한 면(neutralWeak) + 진한 글자, 높이 --seed-dimension-x12 이상) 또는 텍스트 버튼([닫기] — 높이 x12, 가운데). 좌우 --seed-dimension-x5, 아래 safe-area.",
+        "props": {
+          "primary": "주 버튼(ActionButton)",
+          "secondary": "보조 버튼(선택)",
+          "meta": "상태 한 줄(선택)",
+          "disabledReason": "비활성이면 이유 한 줄(fg-neutral-muted · AA)"
+        },
+        "states": [
+          "default",
+          "primary-pending(버튼 안 진행 표시 · 중복 누름 막음)",
+          "primary-disabled(회색 면 + 진회색 글자 fg-neutral-muted · 문구가 남은 일/이유를 말함)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-dimension-x14",
+        "--seed-dimension-x12",
+        "--seed-dimension-x8",
+        "--seed-dimension-x5",
+        "--seed-dimension-x4",
+        "--seed-dimension-x3",
+        "--seed-radius-r4",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-bg-neutral-weak-pressed",
+        "--seed-color-fg-neutral",
+        "--seed-safe-area-bottom",
+        "--seed-font-size-t6",
+        "--seed-font-weight-bold",
+        "--seed-color-bg-brand-solid",
+        "--seed-color-bg-brand-solid-pressed"
+      ],
+      "usedIn": [
+        "login.*(5개 상태)",
+        "home.*(3개 상태)",
+        "offer-preview.*(10개 상태)",
+        "job-detail.*(33개 상태)",
+        "measure-flow.*(25개 상태)",
+        "install-flow.*(44개 상태)",
+        "signup-review.*(11개 상태)",
+        "schedule.*(4개 상태)",
+        "job-list.*(3개 상태)",
+        "settlement.*(3개 상태)",
+        "settlement-detail.*(6개 상태)",
+        "training.*(6개 상태)",
+        "notifications.*(3개 상태)",
+        "issue-report.*(9개 상태)",
+        "my-page.*(2개 상태)",
+        "activity-settings.*(9개 상태)",
+        "login.default",
+        "login.code-sent",
+        "login.code-failed",
+        "login.not-registered",
+        "login.error",
+        "home.empty",
+        "home.error",
+        "home.pre-approval",
+        "offer-preview.default",
+        "offer-preview.error",
+        "offer-preview.company",
+        "offer-preview.success",
+        "offer-preview.fail-taken",
+        "offer-preview.fail-limit",
+        "offer-preview.fail-resting",
+        "offer-preview.fail-region",
+        "offer-preview.fail-skill",
+        "offer-preview.expired",
+        "job-detail.arrival-day",
+        "job-detail.measuring",
+        "job-detail.submit-failed",
+        "job-detail.submit-reconfirm",
+        "job-detail.submit-cancelled",
+        "job-detail.install-offer",
+        "job-detail.install-offer-expired",
+        "job-detail.company-install-offer",
+        "job-detail.install-arrival-day",
+        "job-detail.install-scheduled-reschedule",
+        "job-detail.installing",
+        "job-detail.install-submit-failed",
+        "job-detail.install-submit-cancelled",
+        "job-detail.done",
+        "job-detail.company-done",
+        "job-detail.as-arrival-day",
+        "job-detail.as-in-progress",
+        "job-detail.as-submit-failed",
+        "job-detail.as-submit-cancelled",
+        "job-detail.as-done",
+        "job-detail.as-done-warranty",
+        "job-detail.company-as-done",
+        "job-detail.flag-reschedule",
+        "job-detail.flag-dispute",
+        "job-detail.flag-ops-check",
+        "job-detail.flag-consent-refused",
+        "job-detail.error",
+        "job-detail.offline-arrival-day",
+        "job-detail.offline-measuring",
+        "job-detail.offline-install-arrival-day",
+        "job-detail.offline-installing",
+        "job-detail.offline-as-arrival-day",
+        "job-detail.offline-as-in-progress",
+        "job-detail.quote-expired",
+        "job-detail.cancelled",
+        "measure-flow.default",
+        "measure-flow.consent-waiting",
+        "measure-flow.consent-agreed",
+        "measure-flow.consent-partial",
+        "measure-flow.consent-refused",
+        "measure-flow.site-check",
+        "measure-flow.site-check-incomplete",
+        "measure-flow.dimensions",
+        "measure-flow.dimensions-incomplete",
+        "measure-flow.dimension-warning",
+        "measure-flow.photos",
+        "measure-flow.photos-incomplete",
+        "measure-flow.photos-partial",
+        "measure-flow.photos-consent-pending",
+        "measure-flow.written-record",
+        "measure-flow.proposal",
+        "measure-flow.quote",
+        "measure-flow.submit-confirm",
+        "measure-flow.submit-reconfirm",
+        "measure-flow.submitted",
+        "measure-flow.submit-queued",
+        "measure-flow.error",
+        "measure-flow.offline",
+        "measure-flow.offline-consent",
+        "measure-flow.offline-submit",
+        "measure-flow.measure-stopped",
+        "install-flow.default",
+        "install-flow.consent-again",
+        "install-flow.consent-waiting",
+        "install-flow.consent-agreed",
+        "install-flow.consent-partial",
+        "install-flow.consent-refused",
+        "install-flow.written-record",
+        "install-flow.photos-consent-pending",
+        "install-flow.before-photos-partial",
+        "install-flow.after-photos-partial",
+        "install-flow.product-damage",
+        "install-flow.damage-reported",
+        "install-flow.damage-continue-disabled",
+        "install-flow.damage-hold",
+        "install-flow.before-photos",
+        "install-flow.before-photos-incomplete",
+        "install-flow.before-photos-guide",
+        "install-flow.after-photos",
+        "install-flow.after-photos-incomplete",
+        "install-flow.video",
+        "install-flow.submit-confirm",
+        "install-flow.submitted",
+        "install-flow.submit-queued",
+        "install-flow.as-consent",
+        "install-flow.as-consent-reused",
+        "install-flow.as-consent-waiting",
+        "install-flow.as-photos-consent-pending",
+        "install-flow.as-written-record",
+        "install-flow.as-symptom-note",
+        "install-flow.as-before-photos",
+        "install-flow.as-note",
+        "install-flow.as-after-photos",
+        "install-flow.as-photos-incomplete",
+        "install-flow.as-photos-partial",
+        "install-flow.as-out-of-warranty",
+        "install-flow.as-hold",
+        "install-flow.as-submit-confirm",
+        "install-flow.as-submitted",
+        "install-flow.as-offline-submit",
+        "install-flow.as-submit-queued",
+        "install-flow.error",
+        "install-flow.offline",
+        "install-flow.offline-consent",
+        "install-flow.offline-submit",
+        "install-flow.install-stopped",
+        "opk-camera.storage-full",
+        "signup-review.default",
+        "signup-review.business",
+        "signup-review.verify-failed",
+        "signup-review.training",
+        "signup-review.account",
+        "signup-review.company-member",
+        "signup-review.region",
+        "signup-review.confirm",
+        "signup-review.needs-fix",
+        "signup-review.approved",
+        "signup-review.error",
+        "signup-review.terms",
+        "signup-review.rejected",
+        "schedule.empty",
+        "schedule.error",
+        "schedule.pre-approval",
+        "schedule.rest-day",
+        "job-list.empty",
+        "job-list.error",
+        "job-list.pre-approval",
+        "settlement.empty",
+        "settlement.error",
+        "settlement.pre-approval",
+        "settlement-detail.default",
+        "settlement-detail.paid",
+        "settlement-detail.on-hold",
+        "settlement-detail.company",
+        "settlement-detail.error",
+        "settlement-detail.offline",
+        "training.default",
+        "training.empty",
+        "training.error",
+        "training.pre-approval",
+        "training.needs-fix",
+        "training.apply-done",
+        "training.applied",
+        "notifications.empty",
+        "notifications.error",
+        "notifications.pre-approval",
+        "issue-report.empty",
+        "issue-report.error",
+        "issue-report.as-detail",
+        "issue-report.company-as-detail",
+        "issue-report.as-detail-warranty",
+        "issue-report.as-accepted",
+        "issue-report.as-fail-taken",
+        "issue-report.opinion-form",
+        "issue-report.opinion-submitted",
+        "my-page.pre-approval",
+        "my-page.error",
+        "activity-settings.empty",
+        "activity-settings.error",
+        "activity-settings.region-edit",
+        "activity-settings.rest-edit",
+        "activity-settings.notify-edit",
+        "activity-settings.account-edit",
+        "activity-settings.account-identity",
+        "activity-settings.account-verifying",
+        "activity-settings.account-verify-failed",
+        "onboarding.default",
+        "onboarding.step-2",
+        "onboarding.step-3",
+        "permission-guide.default",
+        "permission-guide.denied",
+        "legal-doc.default",
+        "legal-doc.error",
+        "legal-doc.offline",
+        "app-gate.default",
+        "app-gate.maintenance",
+        "app-gate.session-expired",
+        "app-gate.account-suspended",
+        "app-gate.terms-update",
+        "notices.notice-detail",
+        "notices.empty",
+        "notices.error",
+        "support.default",
+        "support.empty",
+        "support.inquiry-form",
+        "support.inquiry-submitted",
+        "support.inquiry-detail",
+        "support.error",
+        "support.offline",
+        "chat.error",
+        "record-view.error",
+        "app-settings.error",
+        "withdraw.default",
+        "withdraw.blocked",
+        "withdraw.blocked-settlement",
+        "withdraw.company",
+        "withdraw.done",
+        "withdraw.error"
+      ]
+    },
+    {
+      "name": "ValueRow",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. SEED List/ListItem 은 prefix · suffix 슬롯 배치라 '라벨(회색) 왼쪽 + 값(진하게) 오른쪽 정렬 + 앞 동그란 아이콘 + 오른쪽 배지 + 선 없는 56px 행'(B′ tvis-03 · tvis-09 · tcmp-01 · tcmp-02)을 한 부품으로 만들 수 없고, 행 전체 누름 피드백 규칙도 맞출 수 없다.",
+      "spec": {
+        "structure": "선 없는 행(구분은 여백 · 섹션 띠). 최소 높이 --seed-dimension-x14(56px · 앞 아이콘이 있는 2줄 행은 x16). [앞 동그란 아이콘(x10 · bg-neutral-weak, 선택) | 라벨(회색, 왼쪽 x12 폭) | 값(오른쪽 정렬, 진하게) 또는 2줄(제목 t5 굵게 · 메타 t4 회색) | 오른쪽 Badge(선택)]. 좌우 여백 --seed-dimension-x6. 누를 수 있는 행은 행 전체가 누름 영역(행 안 작은 보조 버튼 없음).",
+        "props": {
+          "label": "문자열(선택)",
+          "title": "2줄 행의 1순위",
+          "value": "오른쪽 값(선택)",
+          "meta": "2줄 행의 둘째 줄(선택)",
+          "leading": "동그란 아이콘 또는 날짜 숫자(선택)",
+          "trailing": "Badge(선택)",
+          "onPress": "있으면 누름 행"
+        },
+        "states": [
+          "default",
+          "pressed(배경 neutral-weak-pressed + scale 0.97)",
+          "disabled",
+          "dimmed(내 일정과 겹침 등 — 글자 muted, 읽히는 회색)"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x14",
+        "--seed-dimension-x16",
+        "--seed-dimension-x10",
+        "--seed-dimension-x6",
+        "--seed-dimension-x4",
+        "--seed-font-size-t5",
+        "--seed-font-size-t4",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-bg-neutral-weak-pressed",
+        "--seed-radius-full"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "AmountHeader",
+      "reason": "금액 헤더(받는 돈 · 정산 합계)를 '회색 한 줄 라벨(+ 동그란 아이콘) → Display 금액(화면 최대 글자, 검정, tabular) → 회색 계산 한 줄'로 보이는 블록이 SEED 에 없다 (B′ tvis-02 · tvis-04 · ui-detail I: 부분의 합 = 전체). 어두운 면 없이 크기와 여백으로 위계를 만든다.",
+      "spec": {
+        "structure": "흰 면. 위→아래: [동그란 아이콘 x8 + 라벨 t4 회색 한 줄] → Display 금액 t14 굵게(검정, 처음 한 번 카운트업) → 계산 한 줄 t4 회색('고객 결제 100,000원 − 수수료 15,000원'). 한 화면에 Display 는 하나. 위 여백 x5 · 아래 여백 x6 · 라벨→금액 x2.",
+        "props": {
+          "label": "한 줄",
+          "amount": "숫자(원)",
+          "parts": "[{label, value}] 계산 줄",
+          "countUp": "true 기본(처음 한 번)"
+        },
+        "states": [
+          "default",
+          "count-up",
+          "masked(company-* — 금액 숨김)",
+          "reduced-motion(즉시 최종값)"
+        ]
+      },
+      "tokens": [
+        "--seed-font-size-t14",
+        "--seed-font-size-t4",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-bg-neutral-weak",
+        "--seed-radius-full",
+        "--seed-dimension-x2",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-dimension-x8",
+        "--seed-dimension-spacing-x-global-gutter"
+      ],
+      "usedIn": [
+        "home.*(6개 상태)",
+        "offer-preview.*(11개 상태)",
+        "settlement.*(6개 상태)",
+        "settlement-detail.*(5개 상태)",
+        "home.default",
+        "home.empty",
+        "home.offline",
+        "home.pre-approval",
+        "home.resting",
+        "home.company",
+        "offer-preview.default",
+        "offer-preview.accepting",
+        "offer-preview.offline",
+        "offer-preview.success",
+        "offer-preview.fail-taken",
+        "offer-preview.fail-limit",
+        "offer-preview.fail-resting",
+        "offer-preview.fail-region",
+        "offer-preview.fail-skill",
+        "offer-preview.expired",
+        "settlement.default",
+        "settlement.on-hold",
+        "settlement.company",
+        "settlement.empty",
+        "settlement.offline",
+        "settlement.pre-approval",
+        "settlement-detail.default",
+        "settlement-detail.paid",
+        "settlement-detail.on-hold",
+        "settlement-detail.company",
+        "settlement-detail.offline"
+      ]
+    },
+    {
+      "name": "DeadlineCountdown",
+      "reason": "마감까지 남은 시간을 1초 단위로 상단 고정 줄에 보이고 임박하면 주의색 · 주 버튼 문구로 알리는 부품이 SEED 에 없다.",
+      "spec": {
+        "structure": "변형 header(기본): 상단 고정 줄 오른쪽, 링(--seed-dimension-x5, 트랙 bg-neutral-weak · 호 palette-green-600(진행) · 3분 이하는 호 · 글자 fg-warning + 경고 ▲ 아이콘 병행) + 남은 시간 '14분 31초'(t5 굵게, 분 · 초 단위) + '남음'(t5). 알약 · 스낵바 모양 금지(지속 정보). 변형 in-button-urgent: 3분 이하이면 헤더 글자 fg-warning + 주 버튼 문구 뒤 '· 2분 남음'(3분 이상 올림 분 · 1분 미만 '45초 남음', 360px 에서 한 줄에 안 들어가면 '수락하기 · 2분 남음'). 1초 갱신, 흔들림 없음. role=timer.",
+        "props": {
+          "seconds": "남은 초",
+          "urgentBelow": "임박 기준 초(기본 300)"
+        },
+        "states": [
+          "header(default)",
+          "in-button-urgent",
+          "expired(주 버튼 비활성 · 카드 흐림 페이드)"
+        ]
+      },
+      "tokens": [
+        "--seed-font-size-t5",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-warning",
+        "--seed-color-bg-neutral-weak",
+        "--seed-dimension-x2",
+        "--seed-dimension-x5",
+        "--seed-color-palette-green-600"
+      ],
+      "usedIn": [
+        "offer-preview.*(11개 상태)",
+        "offer-preview.default",
+        "offer-preview.accepting",
+        "offer-preview.offline",
+        "offer-preview.company",
+        "offer-preview.success",
+        "offer-preview.fail-taken",
+        "offer-preview.fail-limit",
+        "offer-preview.fail-resting",
+        "offer-preview.fail-region",
+        "offer-preview.fail-skill",
+        "offer-preview.expired"
+      ]
+    },
+    {
+      "name": "CountUpNumber",
+      "reason": "숫자 카운트업(0 → 최종값)과 reduced-motion 시 즉시 최종값, tabular 숫자, 최종값 aria-label 을 한 부품으로 묶을 SEED 부품이 없다.",
+      "spec": {
+        "structure": "span.num(tabular-nums). requestAnimationFrame 으로 easeOutCubic 400~800ms. reduced-motion 이면 최종값부터. aria-label 은 최종값.",
+        "props": {
+          "value": "숫자",
+          "durationMs": "400~800",
+          "format": "ko-KR 천 단위"
+        },
+        "states": [
+          "default",
+          "reduced-motion"
+        ]
+      },
+      "tokens": [
+        "--seed-font-size-t14",
+        "--seed-font-size-t13",
+        "--seed-font-weight-bold",
+        "--seed-duration-d6",
+        "--seed-timing-function-enter-expressive"
+      ],
+      "usedIn": [
+        "offer-preview.success",
+        "job-detail.*(6개 상태)",
+        "measure-flow.submitted",
+        "install-flow.*(2개 상태)",
+        "signup-review.approved",
+        "job-list.tab-done",
+        "training.apply-done",
+        "issue-report.*(2개 상태)",
+        "job-detail.done",
+        "job-detail.company-done",
+        "job-detail.as-done",
+        "job-detail.as-done-warranty",
+        "job-detail.company-as-done",
+        "job-detail.abandoned",
+        "install-flow.submitted",
+        "install-flow.as-submitted",
+        "issue-report.as-accepted",
+        "issue-report.opinion-submitted"
+      ]
+    },
+    {
+      "name": "SegmentProgress",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. SEED 에 가로 진행 막대(단계 · 장수 분할)가 없다 (ProgressCircle 은 원형 하나뿐).",
+      "spec": {
+        "structure": "분절 막대 — 칸 = 단계(총 단계 7 이하). 높이 --seed-dimension-x1_5(6px) · 칸 사이 --seed-dimension-x1 · 칸마다 --seed-radius-full · 칸 최소 폭 --seed-dimension-x8 · 좌우 여백 --seed-dimension-x6(본문 정렬선) · 헤더 문장 아래 --seed-dimension-x2. 지난 칸 = 서브 그린 palette-green-700(진행 · 완료 그래픽, 흰 바탕 5.11:1 · 남은 칸 gray-600 과 구분) · 현재 칸 = 같은 색이되 왼쪽에서 600ms 채워짐(scaleX · enter-expressive · motion.project 단계 진행) · 남은 칸 = palette-gray-600(흰 바탕에서 비활성처럼 보이지 않는 현장 보정 · 주황 · 그래파이트 아님 — 진행은 그린 · DR-11). 총 단계 8 이상은 칸이 360 폭에서 32px 아래로 줄므로 칸을 나누지 않고 같은 높이 · 색의 연속 막대 하나로 바꾼다. 접근성: role=progressbar · aria-valuenow/max · aria-valuetext '{총}단계 중 {현재}단계'. 장수 분할('3 / 5장')로 쓸 때는 숫자 t6 굵게를 막대 위 섹션 머리 오른쪽에 둔다.",
+        "props": {
+          "done": "채운 칸 수",
+          "total": "전체 칸 수",
+          "label": "무엇의 진행인지(접근성 이름)"
+        },
+        "states": [
+          "default",
+          "all-done",
+          "reduced-motion(채움 애니 없이 즉시)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-green-700",
+        "--seed-color-bg-neutral-weak",
+        "--seed-dimension-x1",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x6",
+        "--seed-dimension-x8",
+        "--seed-color-palette-gray-600",
+        "--seed-radius-full",
+        "--seed-font-size-t6",
+        "--seed-font-weight-bold",
+        "--seed-duration-d6",
+        "--seed-timing-function-enter-expressive"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "PhotoSlotRow",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. 사진 칸 한 줄(썸네일 + 이름 + 상태 문장 + 찍은 줄 ›)을 세로 목록으로 보이는 부품이 SEED 에 없다. SEED ListItem 류는 앞 썸네일 · 상태 알약 · 안쪽 모서리 체크 배지 · 다음 차례 맥박 조합이 없고, AttachmentInput 은 파일 선택용이다.",
+      "spec": {
+        "structure": "세로 목록의 한 줄(전체가 누름 영역 · 줄 안 보조 버튼 없음). 높이 64px 이상(--seed-dimension-x16), 줄 사이 --seed-dimension-x1(1px 선 없음). 왼쪽 썸네일 48px(--seed-dimension-x12 · --seed-radius-r3): 찍음 = 사진 + 썸네일 안쪽 오른쪽 아래 모서리 20px 체크 칩(--seed-dimension-x5 · palette-green-600 · 흰 체크 · 밖으로 튀어나오지 않음) · 다음 차례 = 흰 면 + 안쪽 2px 그래파이트 테두리(stroke-neutral-contrast) + 바깥 링 맥박 · 안 찍음 = 회색 면(bg-neutral-weak) + 무채색 안내 아이콘. 가운데: 이름(t6 굵게, 한 줄) + 상태 문장(찍었어요 = fg-positive 그린 t5 굵게 / 다음 차례 / 남았어요 — 한 줄, 다음 차례는 bg-neutral-solid 알약 + 흰 글자). 오른쪽: 찍은 줄만 꺾쇠 ›(fg-neutral-muted, x5) — 누르면 미리보기 시트. 보는 줄(안 찍은 줄을 눌러 카드가 그 각도) = 줄 전체 bg-neutral-weak 면. 줄이 폭(360~390)에 따라 줄지 않는다.",
+        "props": {
+          "slot": "front | left | right | ceiling | floor | …",
+          "state": "done | next | empty | locked",
+          "focused": "boolean — 안 찍은 줄을 눌러 카드가 그 각도를 보여 주는 중",
+          "thumbnailUrl": "선택",
+          "onSelect": "찍은 줄 = 미리보기 시트 열기 · 안 찍은 줄 = 카드 각도 바꾸기 (촬영은 하단 주 버튼만)"
+        },
+        "states": [
+          "done",
+          "next(맥박)",
+          "empty",
+          "focused",
+          "locked(동의 대기)",
+          "pressed"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-bg-neutral-weak-pressed",
+        "--seed-color-bg-layer-default",
+        "--seed-color-stroke-neutral-contrast",
+        "--seed-color-bg-neutral-solid",
+        "--seed-color-fg-neutral-muted",
+        "--seed-radius-r3",
+        "--seed-radius-r4",
+        "--seed-radius-full",
+        "--seed-dimension-x1",
+        "--seed-dimension-x2",
+        "--seed-dimension-x3",
+        "--seed-dimension-x5",
+        "--seed-dimension-x12",
+        "--seed-dimension-x16",
+        "--seed-font-size-t5",
+        "--seed-font-size-t6",
+        "--seed-font-weight-bold",
+        "--seed-duration-d5",
+        "--seed-duration-d3",
+        "--seed-color-palette-green-600",
+        "--seed-color-fg-positive"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "NextShotCard",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. '다음 차례' 카드 — 큰 3D 촬영 안내 5컷 크로스페이드 + 제목 + 촬영 요령 한 줄을 연회색 큰 라운드 면 하나로 묶는 부품이 SEED 에 없다. SEED Card 류는 이미지 교체(크로스페이드) · 느린 떠오름이 없다.",
+      "spec": {
+        "structure": "연회색 면(--seed-color-bg-layer-basement) · 큰 라운드(--seed-radius-r6) · 1px 테두리 · 점선 없음. 위: 16:10 미디어 영역에 2D 안내 SVG(public/assets/2d-v2/guide-*.svg · 3D 폐기 2026-11-10)를 겹쳐 두고 보는 각도만 opacity 1(크로스페이드 --seed-duration-d6) · 4초 0→2px 떠오름. 아래: 제목(t6 굵게 '다음 차례 · 천장', 안 찍은 줄을 눌러 보는 중이면 '바닥 · 미리 보기') + 촬영 요령 한 줄(t5 · fg-neutral-muted · 줄바꿈 금지 — 16자 안팎). 2D 이미지는 aria 이름으로 '바닥의 원 안에 서서 폰을 천장 쪽으로 향해 문틀을 찍는 모습'.",
+        "props": {
+          "angle": "front | left | right | ceiling | floor — 지금 보여 주는 각도",
+          "isNext": "boolean — true 면 '다음 차례 · …', false 면 '… · 미리 보기'",
+          "tip": "촬영 요령 한 줄"
+        },
+        "states": [
+          "next",
+          "preview(다른 안 찍은 줄 보는 중)",
+          "reduced-motion(정지 · 페이드만)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-basement",
+        "--seed-radius-r6",
+        "--seed-dimension-x4",
+        "--seed-dimension-x5",
+        "--seed-dimension-x1",
+        "--seed-dimension-x0_5",
+        "--seed-font-size-t5",
+        "--seed-font-size-t6",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral-muted",
+        "--seed-duration-d6",
+        "--seed-timing-function-easing"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "TaskCardFrame",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. 작업 상세 맨 위 '할 일 카드' 틀 — 주 버튼 있음 / 대기 / 플래그 / 끊김 / 제출 대기·실패·취소 / 재확인 6가지 틀을 위치 고정 한 부품으로 묶어야 상태가 바뀌어도 카드 위치가 움직이지 않는다(precheck 참고). SEED Callout · PageBanner 는 주 버튼 포함 틀이 없다.",
+      "spec": {
+        "structure": "카드 1개 고정 위치. 틀 6종: action(제목 + 주 버튼) · waiting(제목 + 대기 이유, 버튼 없음) · flag(주의(노랑) 줄 + ▲ 아이콘 + 답할 일 + 기한) · offline(이유 + 가능한 일) · submit(제출 대기/실패/취소 — 성공 연출 금지) · reconfirm(AmountCompare 포함). 상태가 바뀌면 카드 내용만 크로스페이드.",
+        "props": {
+          "frame": "action | waiting | flag | offline | submit | reconfirm",
+          "title": "1순위",
+          "body": "3순위 줄",
+          "action": "ActionButton(선택)"
+        },
+        "states": [
+          "action",
+          "waiting",
+          "flag",
+          "offline",
+          "submit-pending",
+          "submit-failed",
+          "submit-cancelled",
+          "reconfirm"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-bg-layer-basement",
+        "--seed-radius-r5",
+        "--seed-dimension-x6"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "HandlingSheet",
+      "reason": "방문 처리 시트 두 곳(visit-handling-sheet · ops-check-handling-sheet)이 같은 틀(기본 '이번 방문 보류'가 골라진 채 열림 · 비활성 선택지 · 이유 한 줄)이라 한 컴포넌트로 묶는다. SEED BottomSheet + RadioSelectBox 조합만으로는 '기본 선택 · 비활성 선택지 이유 줄이 회색에 묻히지 않는' 규칙을 고정할 수 없다.",
+      "spec": {
+        "structure": "SEED BottomSheet 안에 선택지 목록. 선택지 = 라디오 행(최소 높이 x14). 기본 선택이 켜진 채 열림. 비활성 선택지는 '이유 한 줄'을 fg-neutral-muted(AA)로 아래에 붙이고 흐리게 하지 않는다. 하단 주 버튼 1개.",
+        "props": {
+          "options": "[{id, label, disabled, reason}]",
+          "defaultId": "기본 선택",
+          "onConfirm": "확정"
+        },
+        "states": [
+          "default",
+          "option-disabled(이유 줄)",
+          "confirming"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-radius-r6",
+        "--seed-dimension-x14",
+        "--seed-color-bg-neutral-weak",
+        "--seed-shadow-s3"
+      ],
+      "usedIn": [
+        "install-flow.*(5개 상태)",
+        "install-flow.damage-reported",
+        "install-flow.damage-continue-disabled",
+        "install-flow.as-out-of-warranty"
+      ]
+    },
+    {
+      "name": "AmountCompare",
+      "reason": "견적 재확인에서 이전 금액과 새 금액을 나란히 비교하는 숫자 모양이 SEED 에 없다 (ui-detail I · precheck 참고).",
+      "spec": {
+        "structure": "한 줄: [이전 금액(muted · 취소선 아님)] [→ OpkIcon arrow-right 20px · fg-neutral-muted · 꺾쇠 아님] [새 금액(t13 bold)] (baseline 정렬 · 화살표는 세로 가운데) + 아래 차이 한 줄(단위 포함 · 두 화면 같은 짜임, 간격 x1). 위에 한 줄 라벨 '거주자께 안내한 금액과 달라졌어요'(위계 1순위 아래, 금액보다 먼저 읽히지 않음). 차액은 부호 + fg-warning.",
+        "props": {
+          "before": "숫자",
+          "after": "숫자",
+          "label": "한 줄 설명",
+          "period": "기준 시점"
+        },
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-warning-weak",
+        "--seed-font-size-t13",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-fg-warning"
+      ],
+      "usedIn": [
+        "job-detail.submit-reconfirm",
+        "measure-flow.submit-reconfirm"
+      ]
+    },
+    {
+      "name": "StateIllustration",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. 빈 화면 · 오류 · 실패 · 마감 · 완료 같은 감정 순간에 쓰는 일러스트/3D 프레임. SEED ContentPlaceholder 는 일러스트 소스와 크기 규칙(280×168, 연한 면 바탕)을 정하지 않는다. 소스는 assets/requests.md.",
+      "spec": {
+        "structure": "연회색 면(bg-layer-basement) 가로 전폭 또는 280×168 라운드(--seed-radius-r5) 안에 2D SVG(3D 사용 안 함). 등장: 페이드업 + 3D 는 부드러운 바운스(400~800ms). reduced-motion 이면 페이드만. 대체 텍스트는 장식이면 빈 문자열. 빈 상태가 목록 안이면 회색 2D 아이콘 + 한 문장(tux-09). 촬영 안내(kind: guide)는 4:3 · --seed-radius-r6 · bg-layer-basement 면에 2D 안내 SVG(guide-*)를 둔다. 2D 안내 그림(photo-guide-*)은 3D 가 들어오기 전 임시이고, 2D 는 작은 아이콘 · 카메라 윤곽 오버레이 전용.",
+        "props": {
+          "kind": "empty | error | fail | expired | locked | success | review | guide",
+          "asset": "경로",
+          "decorative": "true 기본",
+          "source": "svg-2d | png-3d(GPT) | render-3d(Blender 4:3 정지 컷 또는 .webm 루프)"
+        },
+        "states": [
+          "default",
+          "reduced-motion"
+        ],
+        "assets": [
+          "assets/01-claude-2d/illustrations/state-{empty,error,offer-fail,expired,locked}.svg",
+          "assets/01-claude-2d/illustrations/photo-guide-door.svg",
+          "assets/02-gpt-3d-photo/3d-icons/*-3d-icon.png (B2C 재사용 · 투명 배경 재출력 요청 g-11 · g-13)",
+          "요청 중: assets/requests.md g-05 · g-07 · g-08 · g-09 · g-12 · g-14 · g-16",
+          "assets/01-claude-2d/illustrations/photo-guide-{ceiling,floor}.svg (B′ 촬영 안내 — 중성 회색 + 서브 그린 포인트)",
+          "3D 렌더 소스(Blender · g-23): 촬영 안내 5컷 + 시공 4컷 정지 렌더 4:3 png @2x (+ 선택 .webm 루프 · 자동 재생 · 무음 · reduced-motion 이면 정지 컷) — assets/03-blender-3d/"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-basement",
+        "--seed-radius-r5",
+        "--seed-radius-r6"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "StepTimeline",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. 가입 심사 · 작업 진행 단계를 세로/가로 타임라인으로 보이는 부품이 SEED 에 없다 (ux-14 · ux-20 근접 대체).",
+      "spec": {
+        "structure": "단계 점(완료 그린 채움(palette-green-600) / 현재 링 / 대기 회색 선) + 단계 이름 + 시각. 가로 5칸 이하 · 세로 목록 모두 같은 부품.",
+        "props": {
+          "steps": "[{label, state, at}]",
+          "orientation": "horizontal | vertical"
+        },
+        "states": [
+          "default",
+          "all-done"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-green-600",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-fg-neutral-muted"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "BottomTabBar",
+      "reason": "SEED React 에 하단 탭 바가 없다. 홈 · 일정 · 작업 · 정산 · 마이 5칸(가 값).",
+      "spec": {
+        "structure": "하단 5칸 균등(홈 · 일정 · 작업 · 정산 · 마이). 아이콘 x6 + 글자(t3) 항상 함께. 칸 높이 x14. 현재 탭 = 그래파이트 굵게 + 아이콘 선 2.4(주황 아님 — DR-11 누를 곳 한 군데). 위 1px 선 · safe-area-bottom. 한 화면 한 과업 화면에서는 숨김. 600 이상에서도 콘텐츠 폭(최대 600)에 맞춘다(DR-44). 정본 = src/preview/b/parts.tsx TabBar",
+        "props": {
+          "current": "home | schedule | jobs | settlement | my",
+          "badges": "탭별 알림 점"
+        },
+        "states": [
+          "default",
+          "hidden"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-shadow-s2",
+        "--seed-dimension-x14",
+        "--seed-color-fg-brand",
+        "--seed-color-fg-neutral-muted"
+      ],
+      "usedIn": [
+        "home.*(6개 상태)",
+        "schedule.*(5개 상태)",
+        "job-list.*(6개 상태)",
+        "settlement.*(6개 상태)",
+        "my-page.*(5개 상태)",
+        "home.default",
+        "home.empty",
+        "home.offline",
+        "home.pre-approval",
+        "home.resting",
+        "home.company",
+        "schedule.default",
+        "schedule.empty",
+        "schedule.offline",
+        "schedule.pre-approval",
+        "schedule.rest-day",
+        "job-list.default",
+        "job-list.empty",
+        "job-list.tab-done",
+        "job-list.tab-gave-up",
+        "job-list.offline",
+        "job-list.pre-approval",
+        "settlement.default",
+        "settlement.on-hold",
+        "settlement.company",
+        "settlement.empty",
+        "settlement.offline",
+        "settlement.pre-approval",
+        "my-page.default",
+        "my-page.company",
+        "my-page.pre-approval",
+        "my-page.new-master",
+        "my-page.offline"
+      ]
+    },
+    {
+      "name": "ScheduleCalendar",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. 날짜별 작업 점 표시 월 달력 — SEED DatePicker 계열은 날짜 '선택'용이라 날짜별 일정 점 · 휴무 칠 · 오늘 표시를 담을 수 없다.",
+      "spec": {
+        "structure": "월 7열 격자. 날짜 칸 최소 --seed-dimension-x12. 작업 있는 날은 점(최대 3), 휴무 기간은 연한 면, 오늘은 링, 선택일은 brand 면. 월 이동은 month-picker-sheet.",
+        "props": {
+          "month": "YYYY-MM",
+          "jobsByDate": "{날짜: 건수}",
+          "restRanges": "[시작, 끝]",
+          "selected": "날짜"
+        },
+        "states": [
+          "default",
+          "rest-day",
+          "empty-month"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-basement",
+        "--seed-color-bg-brand-weak",
+        "--seed-dimension-x12",
+        "--seed-color-bg-brand-solid"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "CameraViewfinder",
+      "reason": "앱 안 촬영 전용 화면(OPK 카메라) — 뷰파인더 · 도어 윤곽 가이드 오버레이 · 셔터 · 자동 가림 상태 · 영상 녹화는 SEED 에 없다.",
+      "spec": {
+        "structure": "전체 화면 카메라 면(어두운 면은 이 화면 한정). 도어 윤곽 SVG 가이드(assets 2D) · 하단 셔터(지름 --seed-dimension-x16) · 가림 처리 상태 줄 · 검토(review) 화면은 확인/다시 찍기. 영상은 녹화 시간 + 정지 버튼.",
+        "props": {
+          "mode": "photo | video",
+          "guide": "슬롯별 윤곽",
+          "maskState": "idle | processing | failed"
+        },
+        "states": [
+          "default",
+          "processing",
+          "mask-failed",
+          "review",
+          "video-recording",
+          "locked",
+          "error"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-neutral-solid",
+        "--seed-color-fg-neutral-inverted",
+        "--seed-dimension-x16",
+        "--seed-radius-full"
+      ],
+      "usedIn": [
+        "opk-camera.*(14개 상태)",
+        "opk-camera.default",
+        "opk-camera.error",
+        "opk-camera.locked",
+        "opk-camera.processing",
+        "opk-camera.mask-failed",
+        "opk-camera.review",
+        "opk-camera.video-recording",
+        "opk-camera.offline"
+      ]
+    },
+    {
+      "name": "SectionBand",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. SEED Divider 는 1px 선(thickness)뿐이라 야외에서 사라진다. 섹션 사이를 '전폭 연회색 띠(면)'로 끊는 요소(B′ tvis-03 · tvis-06)가 SEED 에 없다.",
+      "spec": {
+        "structure": "전폭 띠. 높이 --seed-dimension-x4, 배경 bg-layer-basement. 장식이라 aria-hidden. 띠 위아래 섹션 안 여백 x5 · 좌우 x6.",
+        "props": {},
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-basement",
+        "--seed-dimension-x4",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "CollapsingHeader",
+      "reason": "스크롤하면 제목 자리가 '이름 + 핵심 수치 한 줄'로 축약되는 상단 바(B′ tcmp-08)가 SEED 에 없다.",
+      "spec": {
+        "structure": "상단 56px(--seed-dimension-x14) 바. 가운데에 두 층: 기본 제목(t5 Medium) / 스크롤 150px 이후 2줄(위 t4 회색 '정자동 실측 · 14분 31초 남음' · 아래 t5 굵게 '받는 돈 85,000원'). 두 층은 opacity + translateY(x1) 로 교차(250~300ms). 뒤로 버튼 48px.",
+        "props": {
+          "title": "기본 제목",
+          "summary": "[작은 줄, 큰 줄]",
+          "threshold": "스크롤 px"
+        },
+        "states": [
+          "expanded",
+          "collapsed",
+          "reduced-motion(교차 페이드만)"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x14",
+        "--seed-dimension-x12",
+        "--seed-font-size-t5",
+        "--seed-font-size-t4",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-duration-d5",
+        "--seed-duration-d6",
+        "--seed-timing-function-enter-expressive"
+      ],
+      "usedIn": [
+        "offer-preview.*(13개 상태)",
+        "job-detail.*(47개 상태)",
+        "settlement-detail.*(7개 상태)",
+        "offer-preview.default",
+        "offer-preview.accepting",
+        "offer-preview.loading",
+        "offer-preview.error",
+        "offer-preview.offline",
+        "offer-preview.company",
+        "offer-preview.success",
+        "offer-preview.fail-taken",
+        "offer-preview.fail-limit",
+        "offer-preview.fail-resting",
+        "offer-preview.fail-region",
+        "offer-preview.fail-skill",
+        "offer-preview.expired",
+        "job-detail.default",
+        "job-detail.arrival-day",
+        "job-detail.measuring",
+        "job-detail.quote-waiting",
+        "job-detail.submit-pending",
+        "job-detail.submit-failed",
+        "job-detail.submit-reconfirm",
+        "job-detail.submit-cancelled",
+        "job-detail.install-offer",
+        "job-detail.install-offer-expired",
+        "job-detail.company-install-offer",
+        "job-detail.install-accepting",
+        "job-detail.product-preparing",
+        "job-detail.install-scheduled",
+        "job-detail.install-arrival-day",
+        "job-detail.install-scheduled-reschedule",
+        "job-detail.reschedule-requested",
+        "job-detail.installing",
+        "job-detail.confirm-waiting",
+        "job-detail.install-submit-pending",
+        "job-detail.install-submit-failed",
+        "job-detail.install-submit-cancelled",
+        "job-detail.done",
+        "job-detail.company-done",
+        "job-detail.as-scheduled",
+        "job-detail.as-arrival-day",
+        "job-detail.as-in-progress",
+        "job-detail.as-submit-pending",
+        "job-detail.as-submit-failed",
+        "job-detail.as-submit-cancelled",
+        "job-detail.as-done",
+        "job-detail.as-done-warranty",
+        "job-detail.company-as-done",
+        "job-detail.flag-reschedule",
+        "job-detail.flag-dispute",
+        "job-detail.flag-ops-check",
+        "job-detail.flag-consent-refused",
+        "job-detail.abandoned",
+        "job-detail.loading",
+        "job-detail.error",
+        "job-detail.offline",
+        "job-detail.offline-arrival-day",
+        "job-detail.offline-measuring",
+        "job-detail.offline-install-arrival-day",
+        "job-detail.offline-installing",
+        "job-detail.offline-as-arrival-day",
+        "job-detail.offline-as-in-progress",
+        "settlement-detail.default",
+        "settlement-detail.paid",
+        "settlement-detail.on-hold",
+        "settlement-detail.company",
+        "settlement-detail.loading",
+        "settlement-detail.error",
+        "settlement-detail.offline"
+      ]
+    },
+    {
+      "name": "FloatingSheet",
+      "reason": "SEED BottomSheet 는 화면 아래에 붙고 위쪽만 둥글다. B′ 는 좌우 · 아래 여백이 있는 사방 라운드 떠 있는 시트(핸들 + 질문 제목 + 내용 + 주 버튼/텍스트 닫기, 뒤 dim)로 통일한다(tux-03). SEED BottomSheet* 조각을 조합하고 위치 · 모서리만 정한다. (QA 2단계: 전화 걸기 call-popover · 가림 안내 mask-popover 도 같은 시트로 통일 — 행동 버튼이 있는 안내는 HelpBubble 이 아니라 FloatingSheet. src/ui/seed.tsx 가 Sheet · PickSheet 로 감싸 정의는 1벌)",
+      "spec": {
+        "structure": "SEED BottomSheetRoot/Backdrop/Positioner/Content/Header/Body/Footer 를 조합. 시트는 좌우 --seed-dimension-x2 · 아래 x2(+safe-area) 여백, 모서리 --seed-radius-r6 사방, 그림자 s3. 맨 위 핸들(너비 x8 · 높이 x1). 제목은 질문 문장(t8 굵게), 설명 t5 회색. 선택 행은 56~64px(x14~x16), 고른 행은 bg-neutral-weak 면. 푸터: 주 버튼 56px + 아래 텍스트 [닫기](높이 x12). 뒤 dim 은 SEED bg-overlay 그대로(옅게 하지 않음). 진입 300~350ms 스프링 느낌(cubic-bezier(0.32,0.72,0,1)).",
+        "props": {
+          "title": "질문 문장",
+          "description": "한 줄 설명",
+          "onClose": "닫기"
+        },
+        "states": [
+          "closed",
+          "open",
+          "reduced-motion(페이드만)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-bg-overlay",
+        "--seed-radius-r6",
+        "--seed-shadow-s3",
+        "--seed-dimension-x2",
+        "--seed-dimension-x8",
+        "--seed-dimension-x1",
+        "--seed-dimension-x14",
+        "--seed-dimension-x16",
+        "--seed-color-bg-neutral-weak",
+        "--seed-safe-area-bottom"
+      ],
+      "usedIn": [
+        "offer-preview.*(4개 상태)",
+        "job-detail.*(5개 상태)",
+        "measure-flow.*(7개 상태)",
+        "install-flow.*(10개 상태)",
+        "signup-review.*(6개 상태)",
+        "schedule.default",
+        "job-list.default",
+        "settlement.default",
+        "training.*(2개 상태)",
+        "notifications.default",
+        "issue-report.*(4개 상태)",
+        "activity-settings.account-edit",
+        "offer-preview.default",
+        "offer-preview.company",
+        "job-detail.default",
+        "job-detail.install-offer",
+        "job-detail.install-scheduled-reschedule",
+        "job-detail.flag-reschedule",
+        "measure-flow.default",
+        "measure-flow.consent-waiting",
+        "measure-flow.dimension-warning",
+        "measure-flow.photos-consent-pending",
+        "measure-flow.proposal",
+        "measure-flow.quote",
+        "install-flow.default",
+        "install-flow.consent-again",
+        "install-flow.consent-waiting",
+        "install-flow.photos-consent-pending",
+        "install-flow.as-consent",
+        "install-flow.as-consent-reused",
+        "install-flow.as-consent-waiting",
+        "install-flow.as-photos-consent-pending",
+        "signup-review.business",
+        "signup-review.verify-failed",
+        "signup-review.training",
+        "signup-review.account",
+        "signup-review.region",
+        "signup-review.needs-fix",
+        "training.default",
+        "training.empty",
+        "issue-report.as-detail",
+        "issue-report.company-as-detail",
+        "issue-report.as-detail-warranty",
+        "issue-report.opinion-form",
+        "app-gate.account-suspended",
+        "support.default",
+        "support.offline",
+        "chat.offline",
+        "opk-camera.review"
+      ]
+    },
+    {
+      "name": "ToastPill",
+      "reason": "SEED Snackbar 는 어두운 면 · 화면 아래에 뜬다. B′ 완료 토스트(tcmp-04)는 위에서 내려오는 흰 알약 + 그린 체크 원 + 그림자라 모양 · 위치가 다르다.",
+      "spec": {
+        "structure": "화면 안에 뜨는 알약. 흰 면(bg-layer-floating), 그림자 s3, 모서리 full. [그린 체크 원(x6, palette-green-600 + 흰 체크) + 한 문장 t5 Medium]. 폭은 글자만큼 한 줄 알약(width:max-content · max-width 화면폭 − x5×2 · 글자 줄바꿈 없음 · 위치는 하단 버튼 · 탭 바 위 x4, ToastPill 이 하단 영역 높이를 재서 지정). 2.6초 뒤 자동 사라짐(퇴장은 등장보다 짧게). role=status. 사라지는 알림이므로 끊김 · 업로드 대기 같은 지속 상태는 쓰지 않고 상태 줄(cmp-21)로 남긴다.",
+        "props": {
+          "message": "한 문장"
+        },
+        "states": [
+          "hidden",
+          "shown",
+          "reduced-motion(페이드만)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-floating",
+        "--seed-shadow-s3",
+        "--seed-radius-full",
+        "--seed-color-palette-green-600",
+        "--seed-color-palette-static-white",
+        "--seed-dimension-x6",
+        "--seed-dimension-x3",
+        "--seed-dimension-x5",
+        "--seed-font-size-t5",
+        "--seed-duration-d6",
+        "--seed-duration-d5"
+      ],
+      "usedIn": [
+        "login.code-sent",
+        "home.default",
+        "job-detail.company-install-offer",
+        "measure-flow.dimensions",
+        "activity-settings.*(3개 상태)",
+        "activity-settings.region-edit",
+        "activity-settings.rest-edit",
+        "activity-settings.notify-edit",
+        "withdraw.company"
+      ]
+    },
+    {
+      "name": "DayStrip",
+      "reason": "미사용(엔진 삭제) — 화면에 그려지는 코드에서 쓰이지 않는다(QA 2단계 fq-seed-24 · 엔진 ScreenView 삭제). 아래 이유는 등록 당시 기록. 주간 날짜 스트립(요일 작게 + 날짜 크게, 선택일 면, 일정 있는 날 점 ●)은 SEED WeekDatePicker 가 날짜 '선택'용이라 날짜별 일정 점 · 휴무 표시를 담지 못한다(B′ tux-06 · tcmp-10).",
+      "spec": {
+        "structure": "7칸 grid 스트립(화면 폭 균등 · 좌우 여백 x3). 칸 = 요일(t3 · 오늘은 '오늘') + 날짜(t8 Bold tabular) + 아래 점(x1_5 · 일정 있는 날만 carrot-500 로고 주황 — 그래픽). 칸 높이 x16 이상. 고른 날 = bg-neutral-solid(그래파이트) 면 + 흰 글자(radius-r4). 일정 없는 날은 날짜가 회색(muted). aria-pressed + '{d}일 {요일}, 일정 n건'. 정본 = src/preview/b/ScheduleB.tsx",
+        "props": {
+          "days": "7일",
+          "selected": "날짜",
+          "marked": "일정 있는 날 목록"
+        },
+        "states": [
+          "default",
+          "selected",
+          "marked",
+          "rest-day(휴무 — 글자 muted + '쉬는 날' 표기)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-neutral-solid",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-palette-carrot-500",
+        "--seed-dimension-x12",
+        "--seed-dimension-x14",
+        "--seed-dimension-x16",
+        "--seed-dimension-x2",
+        "--seed-dimension-x3",
+        "--seed-font-size-t3",
+        "--seed-font-size-t4",
+        "--seed-font-size-t7",
+        "--seed-font-size-t8",
+        "--seed-radius-r3",
+        "--seed-radius-r4"
+      ],
+      "usedIn": [],
+      "status": "unused"
+    },
+    {
+      "name": "TintSecondaryButton",
+      "reason": "[폐기 2026-11-10 · DR-64] 버튼 변형 체계(주 · 강조 보조 선 · 기본 보조 선 · 글자)로 대체 — 틴트 보조 버튼은 쓰지 않는다(사용자 결정). 이전 이유: SEED ActionButton neutralWeak 는 회색 면이라 주 버튼과 위계는 갈리나 브랜드 안의 '보조' 로 읽히지 않고, 글자만 있는 ghost 는 누르는 범위가 안 보인다(pv-02). SEED variant 에 연한 주황 tint 보조가 없어 ActionButton(neutralWeak, medium) 위에 색 두 개만 덮어쓴다 — 새 컴포넌트가 아니라 덮어쓰기 등록. [2026-11-10 브랜드 변경: 시안 · DR-7 의 보조 버튼은 neutralWeak 기본값이다 — 이 덮어쓰기는 쓰지 않는다. 쓴다면 연한 주황 tint(bg-brand-weak) + fg-brand-contrast(6.5:1) 이상으로만.]",
+      "spec": {
+        "structure": "SEED ActionButton variant=neutralWeak size=medium 에 className 으로 배경 · 글자색 · 모서리만 덮어씀. 높이 --seed-dimension-x12 이상, 주 버튼 아래 --seed-dimension-x4 간격",
+        "props": {
+          "base": "ActionButton neutralWeak medium"
+        },
+        "states": [
+          "default",
+          "pressed(--seed-color-bg-brand-weak-pressed)",
+          "disabled(SEED 기본)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-brand-weak",
+        "--seed-color-bg-brand-weak-pressed",
+        "--seed-color-fg-brand-contrast",
+        "--seed-radius-r4",
+        "--seed-dimension-x12",
+        "--seed-dimension-x4"
+      ],
+      "usedIn": []
+    },
+    {
+      "name": "StatusPill",
+      "reason": "상태 칩 4톤(brand · neutral · positive · warning)을 한 래퍼로 묶는다. 안쪽은 SEED Badge(variant weak · size large)이고, 글자 14(t4)와 톤별 면 · 글자색 매핑만 덮어쓴다(DR-69). SEED Badge 자체로는 4톤 + 주의 ▲ 조합을 한 번에 못 낸다.",
+      "spec": {
+        "structure": "SEED Badge variant=weak size=large 기반 · 글자 font-size t4 한 줄 덮어씀 · 4톤: brand · neutral · positive · warning(▲ + 주의색)",
+        "props": {
+          "tone": "brand | neutral | positive | warning"
+        },
+        "states": [
+          "brand",
+          "neutral",
+          "positive",
+          "warning"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-carrot-200",
+        "--seed-color-palette-carrot-700",
+        "--seed-color-bg-warning-weak",
+        "--seed-color-fg-warning-contrast",
+        "--seed-color-bg-positive-weak",
+        "--seed-color-fg-positive"
+      ],
+      "usedIn": [
+        "schedule.default",
+        "job-list.default",
+        "job-list.tab-done",
+        "settlement.on-hold",
+        "settlement-detail.default",
+        "job-detail.quote-expired",
+        "job-detail.cancelled",
+        "measure-flow.measure-stopped",
+        "install-flow.install-stopped",
+        "signup-review.terms",
+        "signup-review.rejected",
+        "training.default",
+        "settlement.default",
+        "settlement.company",
+        "settlement.empty",
+        "settlement.offline",
+        "settlement.pre-approval",
+        "settlement-detail.paid",
+        "settlement-detail.on-hold",
+        "settlement-detail.company",
+        "settlement-detail.offline",
+        "training.applied",
+        "permission-guide.denied",
+        "legal-doc.default",
+        "notices.default",
+        "notices.notice-detail",
+        "notices.offline",
+        "support.default",
+        "support.inquiry-detail",
+        "chat.send-failed",
+        "record-view.default",
+        "record-view.install-record",
+        "record-view.as-record",
+        "app-settings.default"
+      ]
+    },
+    {
+      "name": "ReceiptBreakdown",
+      "reason": "영수증 금액 분해 + 빼는 돈 펼침 + 톱니 경계(vis-10 · cmp-07)",
+      "spec": {
+        "structure": "연회색 면 · 행(라벨 muted 좌 · 값 우 tabular) · 빼는 돈 행은 흰 박스 안 펼침(grid-template-rows 0fr→1fr) · 합계 t8 Bold · 아래 끝 톱니(mask)",
+        "props": {},
+        "states": [
+          "collapsed",
+          "expanded"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-basement",
+        "--seed-color-bg-layer-default",
+        "--seed-dimension-x12",
+        "--seed-font-size-t8"
+      ],
+      "usedIn": [
+        "settlement-detail.default",
+        "settlement-detail.paid",
+        "settlement-detail.on-hold",
+        "settlement-detail.company",
+        "settlement-detail.offline"
+      ]
+    },
+    {
+      "name": "Stepper",
+      "reason": "SEED 에 가로 진행 단계(마디 + 트랙 + 날짜)가 없다 (ProgressCircle 은 원형 하나뿐 · SegmentProgress 는 막대만).",
+      "spec": {
+        "structure": "ol 한 줄: 트랙 4px(양끝 둥글게 · gray-300) + 채움(green-500 에서 green-700 그라데이션, scaleX 로 현재 단계까지 800ms) + 마디 열 N개(마디 20/24/14 · 이름 14 · 끝난 단계 날짜 14). 열 폭 = 카드 폭 나누기 N, 글자 가운데 정렬. aria: ol aria-label · 현재 aria-current=step",
+        "props": {
+          "steps": "{name, date?}[]",
+          "current": "현재 단계 index",
+          "label": "접근성 이름"
+        },
+        "states": [
+          "done(20 그린 원 + 흰 체크)",
+          "current(24 흰 원 + 주황 3px 테두리 + 점 + 후광 맥박)",
+          "todo(14 gray-400 원)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-green-500",
+        "--seed-color-palette-green-600",
+        "--seed-color-palette-green-700",
+        "--seed-color-palette-carrot-500",
+        "--seed-color-palette-gray-300",
+        "--seed-color-palette-gray-400",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-font-size-t4",
+        "--seed-radius-full"
+      ],
+      "usedIn": [
+        "issue-report.as-accepted",
+        "job-detail.default"
+      ]
+    },
+    {
+      "name": "UploadCard",
+      "reason": "SEED 에 서류 올리기 점선 칸(그림 + 한 줄 + 올린 뒤 체크)이 없다 — ActionButton 은 면 · 선 버튼이라 파일 상태를 담지 못한다.",
+      "spec": {
+        "structure": "button 한 줄: 점선 1.5px gray-500 · 모서리 r4 · 앞 2D 타일(44) · 제목 t6Bold(+올린 뒤 파일 이름 t5) · 끝 꺾쇠 또는 그린 체크 원. 높이 64 이상",
+        "props": {
+          "tile": "2d-v2 타일",
+          "label": "문구",
+          "done": "올렸는지",
+          "doneMeta": "파일 이름"
+        },
+        "states": [
+          "default(점선)",
+          "done(그린 실선 + 체크)",
+          "pressed(scale 0.97)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-gray-500",
+        "--seed-color-palette-green-600",
+        "--seed-radius-r4",
+        "--seed-dimension-x16",
+        "--seed-dimension-x3"
+      ],
+      "usedIn": [
+        "signup-review.business",
+        "signup-review.training",
+        "signup-review.verify-failed"
+      ]
+    },
+    {
+      "name": "OtpField",
+      "reason": "SEED TextField 는 한 칸 입력이라 인증번호 6칸(칸마다 숫자 · 현재 칸 표시 · 틀림 색)을 만들 수 없다.",
+      "spec": {
+        "structure": "라벨 위 + 6칸 grid(칸 높이 64 · 모서리 r3 · 연회색 면). 현재 칸 gray-900 2px 테두리 · 틀림 = 노랑 면 + 주의색 선. 실제 입력은 투명 input 하나가 받음(숫자 키패드 · autocomplete one-time-code)",
+        "props": {
+          "value": "입력한 숫자",
+          "bad": "틀림 여부"
+        },
+        "states": [
+          "empty",
+          "typing",
+          "bad"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r3",
+        "--seed-dimension-x16",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-bg-warning-weak",
+        "--seed-color-palette-gray-900"
+      ],
+      "usedIn": [
+        "login.code-sent",
+        "login.code-failed"
+      ]
+    },
+    {
+      "name": "PickSheet",
+      "reason": "SEED BottomSheet 를 줄을 누르면 바로 고름(확인 버튼 없음) 시트로 쓰는 조합 — 서류 가져올 곳 · 동의 받는 방법. 기존 FloatingSheet 는 확인 버튼이 필수라 별도.",
+      "spec": {
+        "structure": "FloatingSheet 틀(떠 있는 사방 라운드 · 핸들 · 제목 · 설명) + 줄 목록(2D 타일 + 제목 + 꺾쇠) + 닫기 글자 버튼. 확인 버튼 없음",
+        "props": {
+          "open": "열림",
+          "title": "제목",
+          "desc": "설명",
+          "close": "닫기 문구"
+        },
+        "states": [
+          "closed",
+          "open"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r6",
+        "--seed-shadow-s3",
+        "--seed-dimension-x3",
+        "--seed-color-bg-overlay"
+      ],
+      "usedIn": [
+        "signup-review.business",
+        "install-flow.consent-again",
+        "install-flow.consent-waiting",
+        "support.inquiry-form",
+        "chat.default",
+        "chat.empty",
+        "withdraw.default"
+      ]
+    },
+    {
+      "name": "QrConsentDialog",
+      "reason": "고객 휴대폰으로 찍는 QR 을 담는 확인 창 — SEED AlertDialog 는 글자 + 버튼만 담는다.",
+      "spec": {
+        "structure": "가운데 확인 창(k-dlg) 안에 QR 면(폭 192 · 흰 바탕 · 13x13 칸) + 설명 + 기본 보조 닫기 버튼",
+        "props": {
+          "title": "제목",
+          "description": "설명",
+          "close": "닫기"
+        },
+        "states": [
+          "open"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r6",
+        "--seed-color-palette-gray-1000",
+        "--seed-dimension-x16",
+        "--seed-color-bg-overlay"
+      ],
+      "usedIn": [
+        "install-flow.consent-again",
+        "install-flow.as-consent",
+        "install-flow.consent-waiting"
+      ]
+    },
+    {
+      "name": "BlurMaskBox",
+      "reason": "자동 가림 영역을 사진 위에 보이는 면(블러 + 흰 테두리 + 이름표)이 SEED 에 없다.",
+      "spec": {
+        "structure": "사진 위 절대 배치 button: 흰 2px 테두리 · backdrop-filter blur 14px · 위 왼쪽 이름표 알약(14 bold). 풀면 점선 테두리 · 블러 없음. 누르면 말풍선(k-pop) + 기본 보조 버튼 둘",
+        "props": {
+          "on": "가림 여부"
+        },
+        "states": [
+          "on",
+          "off(점선)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-static-white",
+        "--seed-color-palette-static-white-alpha-300",
+        "--seed-radius-r2"
+      ],
+      "usedIn": [
+        "opk-camera.review"
+      ]
+    },
+    {
+      "name": "MoneyFlowBar",
+      "reason": "SEED 에 비율 분할 막대(받은 · 예정 · 보류)가 없다.",
+      "spec": {
+        "structure": "한 줄 막대: 높이 12 · 둥근 끝 · 조각 사이 2px · flex-grow = 금액. 아래 범례(점 8 + 14 글자). 받은 green-600 · 지급 예정 gray-500 · 보류 노랑. role=img + 금액 세 개를 읽는 aria-label",
+        "props": {
+          "paid": "받은 돈",
+          "sched": "지급 예정",
+          "held": "보류"
+        },
+        "states": [
+          "default",
+          "no-hold(보류 조각 없음)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-green-600",
+        "--seed-color-palette-gray-500",
+        "--seed-dimension-x3",
+        "--seed-radius-full",
+        "--seed-font-size-t4"
+      ],
+      "usedIn": [
+        "settlement.default"
+      ]
+    },
+    {
+      "name": "NoteCard",
+      "reason": "SEED 에 '읽기만 하는 안내 면'(회색 면 + 앞 그림 + 문장) 이 없다. 회색 면은 정보 전용(DR-64).",
+      "spec": {
+        "structure": "기본 · 앞 그림 28 + 문장 · 면 안쪽 --seed-dimension-x4 · 누를 수 없음",
+        "props": {
+          "text": "문장",
+          "icon": "2d-v2 tile"
+        },
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-basement",
+        "--seed-radius-r4",
+        "--seed-dimension-x3",
+        "--seed-dimension-x4",
+        "--seed-font-size-t5",
+        "--seed-color-fg-neutral"
+      ],
+      "usedIn": [
+        "home.push-blocked",
+        "signup-review.rejected",
+        "my-page.pending-submit",
+        "app-gate.maintenance",
+        "app-gate.session-expired",
+        "support.inquiry-form",
+        "support.inquiry-detail",
+        "chat.closed",
+        "record-view.default",
+        "record-view.install-record",
+        "record-view.as-record",
+        "record-view.written-only",
+        "record-view.offline"
+      ]
+    },
+    {
+      "name": "PagerDots",
+      "reason": "SEED 에 점 3개 쪽 표시(현재 칸이 길어짐)가 없다.",
+      "spec": {
+        "structure": "점 8 · 현재 칸 24 길이 · 둥근 끝 · role=img + aria '3장 중 n장'",
+        "props": {
+          "total": "3",
+          "index": "0~2"
+        },
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-dimension-x2",
+        "--seed-dimension-x6",
+        "--seed-radius-full",
+        "--seed-color-palette-gray-300",
+        "--seed-color-palette-carrot-600"
+      ],
+      "usedIn": [
+        "onboarding.default",
+        "onboarding.step-2",
+        "onboarding.step-3"
+      ]
+    },
+    {
+      "name": "ChatBubble",
+      "reason": "SEED 에 대화 말풍선(내 것 오른쪽 주황 틴트 · 고객 왼쪽 회색) 이 없다.",
+      "spec": {
+        "structure": "말풍선 + 시각 + 읽음 · 한 모서리만 작은 반경 · 전송 실패는 ▲ 칩 + 다시 보내기",
+        "props": {
+          "mine": "boolean",
+          "failed": "boolean"
+        },
+        "states": [
+          "customer",
+          "mine",
+          "failed"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r4",
+        "--seed-radius-r1",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-palette-carrot-200",
+        "--seed-dimension-x3",
+        "--seed-font-size-t5",
+        "--seed-font-size-t4"
+      ],
+      "usedIn": [
+        "chat.default",
+        "chat.send-failed",
+        "chat.closed",
+        "chat.offline"
+      ]
+    },
+    {
+      "name": "PhotoThumb",
+      "reason": "SEED 에 정사각 사진 썸네일 + 가림 칸 수 칩 + 이름 구성이 없다.",
+      "spec": {
+        "structure": "정사각 · 둥근 r4 · 왼쪽 아래 칩(14) · 아래 이름 · 연결 전은 회색 자리표시",
+        "props": {
+          "masked": "number",
+          "remote": "boolean"
+        },
+        "states": [
+          "default",
+          "remote"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r4",
+        "--seed-color-bg-neutral-weak",
+        "--seed-dimension-x2",
+        "--seed-dimension-x1",
+        "--seed-font-size-t4"
+      ],
+      "usedIn": [
+        "record-view.default",
+        "record-view.install-record",
+        "record-view.as-record",
+        "record-view.offline"
+      ]
+    },
+    {
+      "name": "FaqItem",
+      "reason": "SEED 에 한 줄 질문이 열려 답이 펼쳐지는 면 목록이 없다.",
+      "spec": {
+        "structure": "질문 줄 56 + 꺾쇠 회전 · 펼침 시 답 문장",
+        "props": {
+          "open": "boolean"
+        },
+        "states": [
+          "closed",
+          "open"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r4",
+        "--seed-color-bg-layer-basement",
+        "--seed-dimension-x14",
+        "--seed-dimension-x4",
+        "--seed-font-size-t6",
+        "--seed-font-size-t5",
+        "--seed-color-fg-neutral-muted"
+      ],
+      "usedIn": [
+        "support.default"
+      ]
+    },
+    {
+      "name": "ListRow",
+      "reason": "SEED ListItem 은 줄 루트의 padding · gutter 가 우리 CSS 와 같은 우선순위에서 부딪히고, 앞 2D 타일 · 2줄 메타 묶음(DR-59) · 정산 배지 칸 슬롯이 없다(fq-seed-15). 줄 정의 11벌을 이것 하나로 합쳤다. 안쪽 글자는 SEED Text.",
+      "spec": {
+        "structure": "li > (누르면 button.s-row, 아니면 div) 한 줄: 앞 2D 타일(+TileBadge) · 제목(t6 굵게 · warn 이면 앞 ▲) · 메타(t5 · 점 구분) · 끝 슬롯 · 꺾쇠. set 모드 = 위 회색 이름 · 아래 굵은 값(DR-48). 높이 56 이상(DR-21)",
+        "props": {
+          "tile": "2d 타일",
+          "badge": "now | done | alert",
+          "title": "ReactNode",
+          "meta": "ReactNode | ReactNode[]",
+          "end": "ReactNode",
+          "sub": "ReactNode",
+          "warn": "boolean",
+          "set": "{ muted, soft }",
+          "chev": "boolean",
+          "onClick": "() => void"
+        },
+        "states": [
+          "default",
+          "pressed(scale 0.97)",
+          "warn",
+          "set",
+          "read-only(div)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-bg-layer-default-pressed",
+        "--seed-dimension-x14",
+        "--seed-font-size-t6",
+        "--seed-font-size-t5"
+      ],
+      "usedIn": [
+        "home.default",
+        "home.empty",
+        "home.offline",
+        "home.pre-approval",
+        "home.resting",
+        "home.company",
+        "home.push-blocked",
+        "offer-preview.default",
+        "offer-preview.accepting",
+        "offer-preview.offline",
+        "offer-preview.company",
+        "offer-preview.success",
+        "offer-preview.fail-taken",
+        "offer-preview.fail-limit",
+        "offer-preview.fail-resting",
+        "offer-preview.fail-region",
+        "offer-preview.fail-skill",
+        "offer-preview.expired",
+        "job-detail.default",
+        "job-detail.arrival-day",
+        "job-detail.measuring",
+        "job-detail.quote-waiting",
+        "job-detail.submit-pending",
+        "job-detail.submit-failed",
+        "job-detail.submit-reconfirm",
+        "job-detail.submit-cancelled",
+        "job-detail.install-offer",
+        "job-detail.install-offer-expired",
+        "job-detail.company-install-offer",
+        "job-detail.install-accepting",
+        "job-detail.product-preparing",
+        "job-detail.install-scheduled",
+        "job-detail.install-arrival-day",
+        "job-detail.install-scheduled-reschedule",
+        "job-detail.reschedule-requested",
+        "job-detail.installing",
+        "job-detail.confirm-waiting",
+        "job-detail.install-submit-pending",
+        "job-detail.install-submit-failed",
+        "job-detail.install-submit-cancelled",
+        "job-detail.done",
+        "job-detail.company-done",
+        "job-detail.as-scheduled",
+        "job-detail.as-arrival-day",
+        "job-detail.as-in-progress",
+        "job-detail.as-submit-pending",
+        "job-detail.as-submit-failed",
+        "job-detail.as-submit-cancelled",
+        "job-detail.as-done",
+        "job-detail.as-done-warranty",
+        "job-detail.company-as-done",
+        "job-detail.flag-reschedule",
+        "job-detail.flag-dispute",
+        "job-detail.flag-ops-check",
+        "job-detail.flag-consent-refused",
+        "job-detail.abandoned",
+        "job-detail.offline",
+        "job-detail.offline-arrival-day",
+        "job-detail.offline-measuring",
+        "job-detail.offline-install-arrival-day",
+        "job-detail.offline-installing",
+        "job-detail.offline-as-arrival-day",
+        "job-detail.offline-as-in-progress",
+        "schedule.default",
+        "schedule.empty",
+        "schedule.offline",
+        "schedule.pre-approval",
+        "schedule.rest-day",
+        "job-list.default",
+        "job-list.empty",
+        "job-list.tab-done",
+        "job-list.tab-gave-up",
+        "job-list.offline",
+        "job-list.pre-approval",
+        "settlement.default",
+        "settlement.on-hold",
+        "settlement.company",
+        "settlement.empty",
+        "settlement.offline",
+        "settlement.pre-approval",
+        "training.default",
+        "training.empty",
+        "training.offline",
+        "training.pre-approval",
+        "training.needs-fix",
+        "training.apply-done",
+        "training.applied",
+        "issue-report.default",
+        "issue-report.empty",
+        "issue-report.offline",
+        "issue-report.as-detail",
+        "issue-report.company-as-detail",
+        "issue-report.as-detail-warranty",
+        "issue-report.as-accepting",
+        "issue-report.as-accepted",
+        "issue-report.as-fail-taken",
+        "issue-report.opinion-form",
+        "issue-report.opinion-submitted",
+        "my-page.default",
+        "my-page.company",
+        "my-page.pre-approval",
+        "my-page.new-master",
+        "my-page.offline",
+        "my-page.pending-submit",
+        "activity-settings.default",
+        "activity-settings.empty",
+        "activity-settings.offline",
+        "activity-settings.pre-approval",
+        "activity-settings.region-edit",
+        "activity-settings.rest-edit",
+        "activity-settings.notify-edit",
+        "activity-settings.account-edit",
+        "activity-settings.account-identity",
+        "activity-settings.account-verifying",
+        "activity-settings.account-verify-failed",
+        "activity-settings.company",
+        "permission-guide.default",
+        "permission-guide.denied",
+        "notices.default",
+        "notices.offline",
+        "support.default",
+        "record-view.default",
+        "record-view.install-record",
+        "app-settings.default",
+        "app-settings.push-blocked",
+        "app-settings.offline",
+        "withdraw.default"
+      ]
+    },
+    {
+      "name": "NotificationRow",
+      "reason": "알림 한 줄은 읽음 · 안 읽음 면과 점, 끝 더보기 버튼이 한 줄에 같이 있어 ListRow 의 단일 button 구조와 다르다(줄 버튼 + 더보기 버튼 형제).",
+      "spec": {
+        "structure": "li 안 button.s-row.n-row(안 읽음 점 · 제목 · 시간 · 읽음이면 is-read 연한 글자) + 형제 button.n-more(ActionButton iconOnly 와 같은 터치 영역 48)",
+        "props": {
+          "unread": "boolean",
+          "title": "문구 키",
+          "time": "문구",
+          "onClick": "열기",
+          "onMore": "더보기 시트"
+        },
+        "states": [
+          "unread",
+          "read",
+          "pressed"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default-pressed",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-dimension-x14",
+        "--seed-color-bg-brand-solid"
+      ],
+      "usedIn": [
+        "notifications.default",
+        "notifications.empty",
+        "notifications.offline",
+        "notifications.pre-approval"
+      ]
+    },
+    {
+      "name": "CalendarDayCell",
+      "reason": "SEED WeekDatePicker · DatePicker 는 날짜 선택 입력용이라 날마다 '일 있음' 점과 고른 날 면, 쉬는 날 표시를 줄 수 없다.",
+      "spec": {
+        "structure": "button 한 칸(세로: 요일 t3 · 날짜 t6 굵게) · 고른 날 = 연한 주황 면 + 주황 선 · 일 있음 = 아래 점 · 높이 x14 · 모서리 r4",
+        "props": {
+          "day": "number",
+          "selected": "boolean",
+          "hasJob": "boolean",
+          "onClick": "() => void"
+        },
+        "states": [
+          "default",
+          "selected",
+          "has-job",
+          "pressed"
+        ]
+      },
+      "tokens": [
+        "--seed-color-fg-neutral",
+        "--seed-color-bg-brand-weak",
+        "--seed-color-stroke-brand-solid",
+        "--seed-radius-r4",
+        "--seed-dimension-x14"
+      ],
+      "usedIn": [
+        "schedule.default",
+        "schedule.empty",
+        "schedule.offline",
+        "schedule.pre-approval",
+        "schedule.rest-day"
+      ]
+    },
+    {
+      "name": "CameraShutterButton",
+      "reason": "카메라 셔터(촬영 · 녹화 정지)는 둥근 이중 링 모양이라 ActionButton 형태가 아니다. 촬영 화면 한 곳에서만 쓴다.",
+      "spec": {
+        "structure": "button 지름 x16 이상 원 · 흰 바깥 링 + 안쪽 흰 원(녹화 정지 is-stop = 둥근 네모) · aria-label 필수 · 눌림 scale 0.94",
+        "props": {
+          "label": "aria-label",
+          "onClick": "() => void",
+          "stop": "boolean"
+        },
+        "states": [
+          "default",
+          "pressed",
+          "stop"
+        ]
+      },
+      "tokens": [
+        "--seed-color-palette-static-white",
+        "--seed-color-stroke-neutral-solid",
+        "--seed-radius-full",
+        "--seed-dimension-x16"
+      ],
+      "usedIn": [
+        "opk-camera.default",
+        "opk-camera.video-recording",
+        "opk-camera.offline"
+      ]
+    },
+    {
+      "name": "SignupStepCard",
+      "reason": "가입 시작 화면의 단계 카드는 번호 배지 + 2D 타일 + 제목 · 힌트 + 꺾쇠를 한 번에 누르는 카드로, SEED List · ActionButton 으로는 번호 · 타일 칸을 못 만든다.",
+      "spec": {
+        "structure": "ol > li: 번호 배지(원) + button.s3-sl-card(2D 타일 · 제목 t6 굵게 · 힌트 t5 · 꺾쇠). 높이 64 이상 · 모서리 r4",
+        "props": {
+          "tile": "2d 타일",
+          "step": "number",
+          "title": "문구 키",
+          "hint": "문구 키",
+          "onClick": "단계 시작"
+        },
+        "states": [
+          "default",
+          "pressed"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r4",
+        "--seed-color-bg-layer-basement",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-dimension-x14"
+      ],
+      "usedIn": [
+        "signup-review.default"
+      ]
+    },
+    {
+      "name": "PhotoTileButton",
+      "reason": "고객이 올린 사진 줄 칸 — 누르면 사진 보기 창이 열리는 정사각 썸네일. SEED ImageFrame 은 누르는 버튼 · 확대 연결이 없고, PhotoThumb 는 가림 칩 · 이름 구성이라 다르다.",
+      "spec": {
+        "structure": "button 정사각 · 모서리 r4 · 안에 이미지(cover) · aria-label = 장소 이름 · 눌림 scale 0.97",
+        "props": {
+          "src": "이미지",
+          "place": "장소",
+          "onClick": "사진 보기"
+        },
+        "states": [
+          "default",
+          "pressed"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r4",
+        "--seed-color-bg-neutral-weak",
+        "--seed-dimension-x14"
+      ],
+      "usedIn": [
+        "offer-preview.default",
+        "offer-preview.accepting",
+        "offer-preview.offline",
+        "offer-preview.company",
+        "offer-preview.success",
+        "offer-preview.fail-taken",
+        "offer-preview.fail-limit",
+        "offer-preview.fail-resting",
+        "offer-preview.fail-region",
+        "offer-preview.fail-skill",
+        "offer-preview.expired"
+      ]
+    },
+    {
+      "name": "PhotoAddCell",
+      "reason": "A/S 의견서에 사진을 붙이는 점선 칸. SEED AttachmentInput 은 파일 선택 · 목록 구조라 지금 화면 연결(목업)에 맞지 않아 미적용(fq-seed-17) — 정리 필요 항목.",
+      "spec": {
+        "structure": "button 높이 x14 이상 · 점선 1.5px · 앞 카메라 아이콘(OpkIcon) + t4 문구 · 눌림 scale 0.97",
+        "props": {
+          "onClick": "사진 고르기"
+        },
+        "states": [
+          "default",
+          "pressed"
+        ]
+      },
+      "tokens": [
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-radius-r4",
+        "--seed-dimension-x14"
+      ],
+      "usedIn": [
+        "issue-report.opinion-form"
+      ]
+    }
+  ]
+}

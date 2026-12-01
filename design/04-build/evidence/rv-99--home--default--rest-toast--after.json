@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-99",
+  "phase": "after",
+  "screen": "home",
+  "state": "default",
+  "overlay": "rest-toast",
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:dc1ceebef945777ca25179a0cd1bcca94d92be2bd627151775f50f29176cba23",
+  "measuredAt": "2026-11-12T06:21:57.925Z",
+  "screenshot": "design/04-build/evidence/rv-99--home--default--rest-toast--after.png",
+  "elements": [
+    {
+      "selector": ".b-toast",
+      "index": 0,
+      "tag": "div.b-toast.is-low",
+      "text": "오늘은 쉬어요. 새 주문 알림은 멈춰요",
+      "disabled": false,
+      "rect": {
+        "x": 46.5,
+        "y": 723,
+        "width": 297,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 52.5,
+            "y": 747
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 42.5,
+            "y": 747
+          },
+          "rgb": "rgb(205, 234, 211)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.29
+      }
+    }
+  ]
+}

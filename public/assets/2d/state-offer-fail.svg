@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 168" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img"><title>이 주문은 수락할 수 없어요</title>
+<rect width="280" height="168" rx="20" fill="#EEF8EC"/>
+<ellipse cx="140" cy="146" rx="84" ry="8" fill="#DDF0D9"/>
+<path d="M102 142V34h76v108" stroke="#3D4143" stroke-width="7"/>
+<path d="M110 142V42h60v100z" fill="#FFFFFF"/>
+<path d="M126 80l28 28M154 80l-28 28" stroke="#2B8024" stroke-width="8"/>
+<path d="M70 142h140" stroke="#B8DFB1" stroke-width="4"/>
+</svg>

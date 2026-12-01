@@ -1,0 +1,67 @@
+/* QA 2단계 — SEED 부품 맞춤(덮어쓰기 최소). 입력 · 고르기 · 확인 창 · 배너 · 배지 · 아이콘 버튼 · 탭의 프로젝트 규칙만 여기 한 곳에 둔다.
+   '고름' = 브랜드 한 가지: 줄은 주황 선 + 연한 주황 면(DR-76 ④), 표시(체크 네모 · 라디오 동그라미)는 SEED tone="brand". 같은 값을 다른 파일에서 다시 덮지 않는다. */
+
+/* ── 입력칸 · 고르는 칸 (SEED TextField · FieldButton) ── */
+div.k-field { padding-block: var(--seed-dimension-x2); }
+div.k-field textarea { min-height: calc(var(--seed-dimension-x16) * 2); }
+
+/* ── 라디오 줄 (SEED RadioGroupItem) ── */
+.k-radios { display: grid; }
+.k-pick-wrap { display: grid; border-radius: var(--seed-radius-r4); transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), box-shadow var(--seed-duration-d3) var(--seed-timing-function-easing); }
+.k-pick-wrap:has(.k-pick[data-checked]) { background: var(--seed-color-palette-carrot-100); box-shadow: inset 0 0 0 calc(var(--seed-dimension-x0_5) * 0.75) var(--seed-color-palette-carrot-600); }
+label.k-pick { display: flex; align-items: center; width: 100%; min-height: var(--seed-dimension-x14); padding-inline: var(--seed-dimension-x4); gap: var(--seed-dimension-x3); --radiomark-margin-top: 0px; }
+.k-pick .k-pick-text { margin: 0; flex: 1; min-width: 0; display: grid; gap: var(--seed-dimension-x0_5); }
+.k-pick-wrap.is-locked label.k-pick { cursor: default; }
+.k-pick .seed-radiomark__root:not([data-checked]) { border-color: var(--seed-color-palette-gray-600); }
+/* 이유 펼침 — 고른 줄 안에서 높이가 열린다(DR §6 예외) */
+.k-pick-reason { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows var(--seed-duration-d5) var(--seed-timing-function-enter-expressive), opacity var(--seed-duration-d5) var(--seed-timing-function-easing); }
+.k-pick-reason > * { overflow: hidden; min-height: 0; margin: 0; padding-left: calc(var(--seed-dimension-x6) + var(--seed-dimension-x3) + var(--seed-dimension-x4)); padding-right: var(--seed-dimension-x4); }
+.k-pick-wrap:has(.k-pick[data-checked]) .k-pick-reason { grid-template-rows: 1fr; opacity: 1; }
+.k-pick-wrap:has(.k-pick[data-checked]) .k-pick-reason > * { padding-bottom: var(--seed-dimension-x3); }
+
+/* ── 체크 줄 (SEED Checkbox) ── */
+label.k-check { display: flex; align-items: center; width: 100%; min-height: var(--seed-dimension-x14); gap: var(--seed-dimension-x3); --checkmark-margin-top: 0px; }
+.k-check .k-check-text { margin: 0; flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--seed-dimension-x2); }
+.k-check .seed-checkmark__root:not([data-checked]):not([data-indeterminate]) { border-color: var(--seed-color-palette-gray-600); }
+label.k-check.is-row { padding-inline: var(--seed-dimension-x4); border-radius: var(--seed-radius-r4); background: var(--seed-color-bg-layer-default); box-shadow: inset 0 0 0 1px var(--seed-color-palette-gray-600); transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), box-shadow var(--seed-duration-d3) var(--seed-timing-function-easing); }
+label.k-check.is-row[data-checked] { background: var(--seed-color-palette-carrot-100); box-shadow: inset 0 0 0 calc(var(--seed-dimension-x0_5) * 0.75) var(--seed-color-palette-carrot-600); }
+.n-term label.k-check { flex: 1; }
+
+/* ── 칩 (SEED Chip) ── */
+.k-chips { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); }
+.k-chips-scroll .k-chip, .a-pick-chips .k-chip { flex: none; }
+button.k-chip[data-checked] { background: var(--seed-color-palette-carrot-100); color: var(--seed-color-fg-neutral); box-shadow: inset 0 0 0 calc(var(--seed-dimension-x0_5) * 0.75) var(--seed-color-palette-carrot-600); }
+
+/* ── 확인 창 (SEED Dialog) ── */
+div.k-dlg-btns { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seed-dimension-x2); }
+div.k-dlg-stack { display: grid; gap: var(--seed-dimension-x2); }
+.k-dlg-btns > *, .k-dlg-stack > * { border-radius: var(--seed-radius-r4); }
+
+/* ── 안내 배너 (SEED PageBanner) — 바깥 끝 = 좌우 여백선(DR-17) ── */
+div.k-banner { flex: none; width: auto; margin: var(--seed-dimension-x1) var(--seed-dimension-x5) var(--seed-dimension-x2); border-radius: var(--seed-radius-r4); text-wrap: balance; word-break: keep-all; }
+.k-banner + .jd-card { margin-top: var(--seed-dimension-x3); }
+
+/* ── 상태 배지 (SEED Badge) ── */
+span.k-badge { white-space: nowrap; max-width: none; font-size: var(--seed-font-size-t4); line-height: var(--seed-dimension-x5); } /* 상태 배지 글자 14 · 읽기 전용(DR-69 ③) — SEED 기본 12 보다 키움 */
+.k-badge-ico { width: var(--seed-dimension-x3_5); height: var(--seed-dimension-x3_5); flex: none; }
+.i-hero span.k-badge { justify-self: start; }
+.s3-status span.k-badge { margin-top: var(--seed-dimension-x1); }
+.s3-sl-card .k-badge, .s3-sl-top span.k-badge { flex: none; }
+.s3-video span.k-badge { position: absolute; left: var(--seed-dimension-x3); bottom: var(--seed-dimension-x3); }
+.n-ph-chip span.k-badge { background: var(--seed-color-palette-static-white); }
+
+/* ── 아이콘 버튼 (SEED ActionButton iconOnly) · 알림 점 (SEED NotificationBadge) ── */
+button.k-iconbtn { width: var(--seed-dimension-x12); height: var(--seed-dimension-x12); flex: none; position: relative; }
+button.k-iconbtn svg { width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); stroke-width: 2; }
+.s-infobtnbutton.k-iconbtn { width: var(--seed-dimension-x10); height: var(--seed-dimension-x10); }
+.s-infobtnbutton.k-iconbtn svg { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.s-top:has(> .k-iconbtn:first-child) { padding-left: var(--seed-dimension-x3); }
+.s-top:has(> .k-iconbtn) .s-top-title { font-size: var(--seed-font-size-t6) !important; line-height: var(--seed-dimension-x6) !important; font-weight: 700 !important; letter-spacing: calc(var(--seed-font-size-t8) * -0.02); color: var(--seed-color-fg-neutral); }
+.k-iconbtn .b-dot { position: absolute; top: var(--seed-dimension-x2_5); right: var(--seed-dimension-x2_5); overflow: visible; }
+.k-iconbtn .b-dot::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: inherit; opacity: 0; pointer-events: none; animation: m-dot 3.2s cubic-bezier(0.2, 0, 0, 1) 2s 1; }
+
+/* ── 글자 버튼 안 아이콘 · 탭 (SEED ActionButton ghost · Tabs) ── */
+.s-filterbtn svg { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+div.k-tabs { flex: none; margin: 0 var(--seed-dimension-x5); }
+
+@media (prefers-reduced-motion: reduce) { .k-iconbtn .b-dot::after { animation: none !important; } }

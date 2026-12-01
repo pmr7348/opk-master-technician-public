@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "rv-30",
+  "phase": "audit",
+  "screen": "measure-flow",
+  "state": "submit-reconfirm",
+  "overlay": null,
+  "url": "/measure-flow?state=submit-reconfirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:1c952564babdbf3b2c7249a45c6baf3c471c9df7484799034cb52d01ff274204",
+  "measuredAt": "2026-11-11T03:11:32.872Z",
+  "screenshot": "design/04-build/evidence/rv-30--measure-flow--submit-reconfirm--audit.png",
+  "elements": [
+    {
+      "selector": "main .s-list li >> nth=0",
+      "index": 0,
+      "tag": "li.s-li",
+      "text": "촬영 동의",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 317,
+        "width": 350,
+        "height": 64
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 349
+          },
+          "rgb": "rgb(227, 244, 229)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 349
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    }
+  ]
+}

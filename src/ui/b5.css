@@ -1,0 +1,35 @@
+/* 5묶음(notifications · training · issue-report · my-page · activity-settings) 보정 — 정본 시안 CSS 에 없는 것만. 모든 값은 SEED 토큰. */
+
+/* pv-78 꺾쇠 · 오른쪽 선 — 보이는 글리프 끝을 20px 여백선에 맞춘다 (아이콘 상자 안쪽 여백만큼 음수 여백). 5화면 안의 목록 줄 꺾쇠에만 */
+
+/* 알림 줄 — 줄 오른쪽 위 점 세 개 메뉴(길게 눌러도 열림). 꺾쇠 열과 같은 세로선 */
+.n-li { position: relative; }
+.n-more { position: absolute; top: 0; right: calc(var(--seed-dimension-x2_5) * -1); display: grid; place-items: center; width: var(--seed-dimension-x10); height: var(--seed-dimension-x10); padding: 0; border: 0; border-radius: var(--seed-radius-full); background: transparent; color: var(--seed-color-fg-neutral-muted); cursor: pointer; }
+.n-more svg { width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); }
+.n-more:active { background: var(--seed-color-bg-neutral-weak-pressed); }
+.n-none { padding: var(--seed-dimension-x8) var(--seed-dimension-x5); text-align: center; }
+
+/* pv-83 게이지 막대 남은 칸 — measure-flow 막대(DR-42)와 같은 진한 회색 */
+
+/* pv-84 연결이 끊기면 값 줄 · 스위치를 막힌 모양으로 (배너가 '연결이 필요해요'라고 하는 만큼) */
+.k-set.s-row.is-soft { opacity: .55; cursor: default; }
+.n-sw.is-lock .seed-switch__root { pointer-events: none; }
+
+/* pv-81 '구' 칩 줄 아래 섹션 여백 · 고른 지역 칩 줄 */
+.a-chips-gap { height: var(--seed-dimension-x2); }
+.k-chips.is-flat { padding: 0 0 var(--seed-dimension-x2); }
+
+/* 날짜 · 시간 고르기 칩 줄 — 가로로 밀어서 보는 한 줄 */
+.a-pick-chips { display: flex; flex-wrap: nowrap; gap: var(--seed-dimension-x2); overflow-x: auto; padding: var(--seed-dimension-x1) 0 var(--seed-dimension-x2); scrollbar-width: none; }
+.a-pick-chips::-webkit-scrollbar { display: none; }
+.a-dim { opacity: .5; }
+
+/* pv-82 안내 문장 줄바꿈 — 낱말 단위 + 균형 */
+.i-hero p, .s-holdnote .seed-text, .t-prog .seed-text, .n-note-balance { text-wrap: balance; word-break: keep-all; }
+
+/* 로그아웃 줄 — 꺾쇠 없는 회색 글자 행 */
+.m-logout .s-row { min-height: var(--seed-dimension-x16); }
+
+/* 의견 입력 칸 — 여러 줄 · 칸 안에서 넓게 */
+.n-area { width: 100%; min-height: calc(var(--seed-dimension-x16) * 2); border: 0; outline: none; resize: none; background: transparent; color: inherit; font: inherit; }
+.n-area::placeholder { color: var(--seed-color-fg-neutral-muted); }

@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "rv-50",
+  "phase": "after",
+  "screen": "signup-review",
+  "state": "needs-fix",
+  "overlay": null,
+  "url": "/signup-review?state=needs-fix",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:be4aaeb6f8bf566622f4152b30712783b71db5cc006e05d8f3e95fea5713ba4e",
+  "measuredAt": "2026-11-12T00:23:17.226Z",
+  "screenshot": "design/04-build/evidence/rv-50--signup-review--needs-fix--after.png",
+  "elements": [
+    {
+      "selector": ".n-qa.n-reject",
+      "index": 0,
+      "tag": "div.n-qa.n-reject",
+      "text": "운영팀 안내 교육 이수증의 이름이 흐리게 찍혀서 읽을 수 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 168,
+        "width": 350,
+        "height": 94
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 215
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 215
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".n-qa.n-reject p",
+      "index": 0,
+      "tag": "p.seed-text.seed-text--textStyle_t5Medium",
+      "text": "운영팀 안내",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 176,
+        "width": 350,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t5Medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 187
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 187
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".n-qa.n-reject p",
+      "index": 1,
+      "tag": "p.seed-text.seed-text--textStyle_t6Bold",
+      "text": "교육 이수증의 이름이 흐리게 찍혀서 읽을 수 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 206,
+        "width": 350,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 230
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 230
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

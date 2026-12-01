@@ -1,0 +1,13 @@
+{
+  "script": "check-audit-output-preview",
+  "gate": "P3 audit preview",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 4,
+  "total": 4,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-10T23:14:36+09:00"
+}

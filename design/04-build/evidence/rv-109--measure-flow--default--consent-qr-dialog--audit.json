@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "rv-109",
+  "phase": "audit",
+  "screen": "measure-flow",
+  "state": "default",
+  "overlay": "consent-qr-dialog",
+  "url": "/measure-flow?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "motion": "freeze",
+  "codeHash": "sha256:19f44097dd70b0ff7235c698081ab13ee58f7ea02c6c585477054a0fc81d9641",
+  "measuredAt": "2026-11-12T05:45:55.385Z",
+  "screenshot": "design/04-build/evidence/rv-109--measure-flow--default--consent-qr-dialog--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-dialog__content",
+      "index": 0,
+      "tag": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false",
+      "text": "고객님 휴대폰으로 QR 코드를 찍어 주세요 동의하면 자동으로 알려 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 59,
+        "y": 221,
+        "width": 272,
+        "height": 402
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_2_-title.seed-dialog__title.seed-dialog__title--skipAnimation_false",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.b-screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 65,
+            "y": 422
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 55,
+            "y": 422
+          },
+          "rgb": "rgb(139, 139, 139)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.41
+      }
+    },
+    {
+      "selector": ".s3-qr",
+      "index": 0,
+      "tag": "div.s3-qr",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 59,
+        "y": 331,
+        "width": 192,
+        "height": 192
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.s3-qr",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 65,
+            "y": 427
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 55,
+            "y": 427
+          },
+          "rgb": "rgb(139, 139, 139)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.41
+      }
+    }
+  ]
+}
